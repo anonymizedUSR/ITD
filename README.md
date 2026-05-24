@@ -129,8 +129,8 @@ section below lists the CSV(s) produced.
 ### Maintenance approaches × reuse strategies
 
 ```bash
-scripts/run_offline_grid.sh         # populates traces in itds/raw/
-scripts/run_online.sh               # populates traces in itds/online/
+scripts/run_offline_grid.sh         # evaluates against the pre-populated itds/raw/ (read-only)
+scripts/run_online.sh               # evaluates while building itds/online/<site>_<fmt>.db on the fly
 
 # Aggregate the two on-demand grids into Table-2 style CSVs:
 bash scripts/aggregate_results.sh   # → results/itd_table_offline.csv
