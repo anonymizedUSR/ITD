@@ -1,7 +1,6 @@
 # Interaction Trace Databases for Agent Experience Reuse
 
-Reference implementation of **Interaction Trace Databases (ITD)** — a
-structured database abstraction that stores agent experiences as persistent,
+A structured database abstraction that stores agent experiences as persistent,
 queryable objects under explicit lifecycle operators.
 
 The four relations defined:
