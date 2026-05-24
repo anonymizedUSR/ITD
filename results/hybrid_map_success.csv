@@ -1,0 +1,5 @@
+site,format,tasks,successes,success_rate
+map,examples,109,30,0.2752
+map,rules,109,29,0.2661
+map,reflections,109,25,0.2294
+map,all,109,25,0.2294

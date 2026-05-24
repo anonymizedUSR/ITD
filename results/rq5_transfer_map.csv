@@ -1,0 +1,6 @@
+reuse_format,self_good,self_total,self_sr_pct,transfer_good,transfer_total,transfer_sr_pct,online_good,online_total,online_sr_pct
+examples,0,0,0.0,0,0,0.0,0,0,0.0
+rules,0,0,0.0,0,0,0.0,0,0,0.0
+reflections,0,0,0.0,0,0,0.0,0,0,0.0
+all,0,0,0.0,0,0,0.0,0,0,0.0
+any_of_4,0,0,0.0,0,0,0.0,0,0,0.0

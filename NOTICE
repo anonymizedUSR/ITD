@@ -1,0 +1,33 @@
+This repository vendors third-party code under the Apache License 2.0.
+
+================================================================================
+1. src/agents/react_agent.py
+================================================================================
+Source: https://github.com/google-research/reasoning-bank
+File:   WebArena/agents/basic/agent.py
+Commit: ed80611788292ea739f1effd31f16c53823b8a0d
+Author: Google LLC
+License: Apache License, Version 2.0 (see LICENSE-APACHE-2.0 below)
+
+The file is included with its original Apache 2.0 header intact. No
+modifications were made to the agent logic; only the file path was changed
+to match this repository's layout.
+
+================================================================================
+2. third_party/webarena/
+================================================================================
+A patched copy of https://github.com/web-arena-x/webarena with eval-harness
+fixes credited to https://github.com/google-research/reasoning-bank
+(third_party/webarena/). The patched files are kept verbatim under
+third_party/webarena_patches/ and overlaid onto the upstream clone by
+scripts/setup_webarena.sh.
+
+================================================================================
+Apache License 2.0
+================================================================================
+
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+Full license text: https://www.apache.org/licenses/LICENSE-2.0

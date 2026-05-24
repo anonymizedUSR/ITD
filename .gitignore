@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtualenvs
+.venv/
+venv/
+env/
+
+# Secrets and local config
+.env
+.env.*
+*.pem
+.auth/
+
+# Generated artifacts
+logs/
+.tmp/
+webarena_data/
+
+# Upstream WebArena clone (recreated by scripts/setup_webarena.sh)
+third_party/webarena/
+
+# Sqlite
+*.db
+*.db-journal
+
+# to regenerate
+itds/
+!itds/README.md
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+cache/

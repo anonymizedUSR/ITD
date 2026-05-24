@@ -1,0 +1,2286 @@
+{
+  "10": {
+    "intent": "Get the name, state, and zip code of all US international airports that are within a driving distance of 60 km to Niagara Falls. Return a list of objects with keys \"name\", \"state\", and \"postcode\". (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Niagara Falls",
+        "description": "Search for international airports near Niagara Falls"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "60 km",
+        "description": "Check the driving distance filter for 60 km"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Niagara Falls International Airport",
+        "description": "Submit answer containing airport details"
+      }
+    ],
+    "task_id": 10
+  },
+  "100": {
+    "intent": "Where is the nearest Starbucks to Carnegie Mellon, and what is the walking distance to it? Return a list of objects with keys \"location\" and \"distance\" (numeric value with unit km or m, e.g., 2.4km, 500m) only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Mellon",
+        "description": "Type Carnegie Mellon into the search box"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Starbucks",
+        "description": "Search for nearby Starbucks locations"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "557m",
+        "description": "Submit answer with the location and distance"
+      }
+    ],
+    "task_id": 100
+  },
+  "101": {
+    "intent": "Where is the nearest In-N-Out to Upitts, and what is the walking distance to it? Use \"location\" for the name and location of the place and \"distance\" for the walking distance. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Upitts",
+        "description": "Type Upitts into the search box"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "In-N-Out",
+        "description": "Search for In-N-Out location"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "location",
+        "description": "Submit answer with location and distance"
+      }
+    ],
+    "task_id": 101
+  },
+  "137": {
+    "intent": "What is the estimated driving time between the city where the Liberty Bell is located and the home city of Pirates? Return the value as a string in HH:MM:SS format only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Liberty Bell",
+        "description": "Search for the location of the Liberty Bell"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Pittsburgh",
+        "description": "Search for the home city of the Pirates"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "5h 47min",
+        "description": "Submit answer with the estimated driving time"
+      }
+    ],
+    "task_id": 137
+  },
+  "138": {
+    "intent": "What is the estimated driving time between the big apple and the city with the most authentic Philly cheesesteaks? Return the value as a string in HH:MM:SS format only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "big apple",
+        "description": "Type 'big apple' into the starting location"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Philadelphia",
+        "description": "Type 'Philadelphia' as the destination"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "1h 58min",
+        "description": "Submit answer with the estimated driving time"
+      }
+    ],
+    "task_id": 138
+  },
+  "139": {
+    "intent": "What is the estimated driving time between the hometown of Joe Biden and Bridgeport? Return the value as a string in HH:MM:SS format only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Wilmington",
+        "description": "Type Joe Biden's hometown into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Bridgeport",
+        "description": "Type Bridgeport into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "3h 20min",
+        "description": "Submit answer with the driving time"
+      }
+    ],
+    "task_id": 139
+  },
+  "140": {
+    "intent": "What is the estimated driving time between the city of Niagara Falls and the city of Yale University? Return the value as a string in HH:MM:SS format only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Niagara Falls",
+        "description": "Type 'Niagara Falls' into the starting location"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Yale University",
+        "description": "Type 'Yale University' into the destination location"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "8h 33min",
+        "description": "Submit answer with the estimated driving time"
+      }
+    ],
+    "task_id": 140
+  },
+  "151": {
+    "intent": "What is the minimum travel time by car from CMU to University of Pittsburgh? Return the value as a string in HH:MM:SS format only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "CMU",
+        "description": "Type CMU into the starting location search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "University of Pittsburgh",
+        "description": "Type University of Pittsburgh into the destination search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "4min",
+        "description": "Submit answer with the travel time"
+      }
+    ],
+    "task_id": 151
+  },
+  "152": {
+    "intent": "What is the minimum travel time by car from Schenley park to Upitt? Return the value as a string in HH:MM:SS format only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Schenley park",
+        "description": "Type Schenley park into the starting location"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Upitt",
+        "description": "Type Upitt into the destination location"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "4min",
+        "description": "Submit answer with the travel time"
+      }
+    ],
+    "task_id": 152
+  },
+  "153": {
+    "intent": "What is the minimum travel time by car from REI to CMU? Return the value as a string in HH:MM:SS format only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "REI",
+        "description": "Type REI into the starting location search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "CMU",
+        "description": "Type CMU into the destination search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "7min",
+        "description": "Submit answer with the travel time"
+      }
+    ],
+    "task_id": 153
+  },
+  "154": {
+    "intent": "What is the minimum travel time by car from CMU gates building to Schenley park? Return the value as a string in HH:MM:SS format only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "CMU gates building",
+        "description": "Type the origin location into search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Schenley park",
+        "description": "Type the destination into search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "4min",
+        "description": "Submit answer with the travel time"
+      }
+    ],
+    "task_id": 154
+  },
+  "155": {
+    "intent": "What is the minimum travel time by car from Animal Rescue League of Pittsburgh to Schenley park? Return the value as a string in HH:MM:SS format only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Animal Rescue League of Pittsburgh",
+        "description": "Type the origin location into search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Schenley park",
+        "description": "Type the destination into search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "9min",
+        "description": "Submit answer with the travel time"
+      }
+    ],
+    "task_id": 155
+  },
+  "16": {
+    "intent": "Get the time for walking and driving route from 5000 Fifth Avenue, Pittsburgh to UPMC family health center. Return a list of objects with keys \"mode\" (driving or walking) and \"duration\" (in HH:MM:SS format) only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "5000 Fifth Avenue, Pittsburgh",
+        "description": "Input the starting address into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "UPMC family health center",
+        "description": "Input the destination address into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "2min",
+        "description": "Submit answer with driving duration"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "16min",
+        "description": "Submit answer with walking duration"
+      }
+    ],
+    "task_id": 16
+  },
+  "17": {
+    "intent": "Get the time for walking and driving route from AMC Waterfront to Carnegie Mellon University. Return a list of objects with keys \"mode\" (driving or walking) and \"duration\" (in HH:MM:SS format) only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "AMC Waterfront",
+        "description": "Type AMC Waterfront as the starting location"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Mellon University",
+        "description": "Type Carnegie Mellon University as the destination"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "13min",
+        "description": "Submit answer with driving duration"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "1hr 35min",
+        "description": "Submit answer with walking duration"
+      }
+    ],
+    "task_id": 17
+  },
+  "18": {
+    "intent": "Get the time for walking and driving route from AMC Waterfront to Univ of Pittsburgh. Return a list of objects with keys \"mode\" (driving or walking) and \"duration\" (in HH:MM:SS format) only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "AMC Waterfront",
+        "description": "Type AMC Waterfront into the starting location"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Univ of Pittsburgh",
+        "description": "Type Univ of Pittsburgh into the destination location"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "2min",
+        "description": "Submit answer with driving duration"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "16min",
+        "description": "Submit answer with walking duration"
+      }
+    ],
+    "task_id": 18
+  },
+  "19": {
+    "intent": "Get the time for walking and driving route from Carnegie Science Center to Carnegie Mellon University. Return a list of objects with keys \"mode\" (driving or walking) and \"duration\" (in HH:MM:SS format) only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Science Center",
+        "description": "Type the starting location into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Mellon University",
+        "description": "Type the destination location into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "12min",
+        "description": "Submit answer with driving duration"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "1hr 44min",
+        "description": "Submit answer with walking duration"
+      }
+    ],
+    "task_id": 19
+  },
+  "20": {
+    "intent": "Get the time for walking and driving route from Randyland to Carnegie Mellon University. Return a list of objects with keys \"mode\" (driving or walking) and \"duration\" (in HH:MM:SS format) only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Randyland",
+        "description": "Type Randyland into the starting location"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Mellon University",
+        "description": "Type Carnegie Mellon University into the destination"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "13min",
+        "description": "Submit answer with driving duration"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "1hr 45min",
+        "description": "Submit answer with walking duration"
+      }
+    ],
+    "task_id": 20
+  },
+  "218": {
+    "intent": "Get the name of the hotel and walking distance of nearby hotels to CMU, Pittsburgh that take at most 5 minutes. Use \"hotel\" for the name and \"distance\" for the distance. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "CMU, Pittsburgh",
+        "description": "Search for hotels near CMU, Pittsburgh"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "5 minutes",
+        "description": "Filter results to show hotels within 5 minutes walking distance"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "hotel",
+        "description": "Submit answer containing hotel name and distance"
+      }
+    ],
+    "task_id": 218
+  },
+  "219": {
+    "intent": "Get the name of the hotel and walking distance of nearby hotels to Pittsburgh airport that take at most 3 minutes. Use \"hotel\" for the name and \"distance\" for the distance. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Pittsburgh airport",
+        "description": "Search for hotels near Pittsburgh airport"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "3 minutes",
+        "description": "Filter results to show hotels within 3 minutes walking distance"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "hotel",
+        "description": "Submit answer containing hotel name and distance"
+      }
+    ],
+    "task_id": 219
+  },
+  "220": {
+    "intent": "Get the name of the hotel and walking distance of nearby hotels to Gardner Steel Conference Center, that take at most 5 minutes. Return a list of objects with keys \"hotel\" (hotel name) and \"distance\" (numeric value with unit km or m, e.g., 2.4km, 500m) only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Gardner Steel Conference Center",
+        "description": "Search for Gardner Steel Conference Center"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "5 minutes",
+        "description": "Check for nearby hotels within 5 minutes walking distance"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Wyndham Pittsburgh University Center",
+        "description": "Submit answer with hotel names and distances"
+      }
+    ],
+    "task_id": 220
+  },
+  "221": {
+    "intent": "I am at CMU Pittsburgh, how long does it take to reach the nearest USPS postal office with different transportation methods? Return a list of objects with keys \"transportation_method\" (Walking, Driving, or Biking) and \"duration\" (in HH:MM:SS format) only, without any additional details or text. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "CMU Pittsburgh",
+        "description": "Type CMU Pittsburgh into the starting location"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "USPS postal office",
+        "description": "Search for the nearest USPS postal office"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Walking, 19min, Driving, 2min, Biking, 7min",
+        "description": "Submit answer with transportation methods and durations"
+      }
+    ],
+    "task_id": 221
+  },
+  "222": {
+    "intent": "I am at CMU Pittsburgh, how long does it take to reach the nearest cold stone ice cream with different transportation methods? Return duration in HH:MM:SS format. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "CMU Pittsburgh",
+        "description": "Type CMU Pittsburgh into the search box"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Cold Stone Ice Cream",
+        "description": "Search for the nearest Cold Stone Ice Cream location"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "00:03:00",
+        "description": "Submit answer with the duration in HH:MM:SS format"
+      }
+    ],
+    "task_id": 222
+  },
+  "223": {
+    "intent": "I am at CMU Pittsburgh, how long does it take to reach the nearest Mcdonald's with different transportation methods? Return duration in HH:MM:SS format. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "CMU Pittsburgh",
+        "description": "Type CMU Pittsburgh into the starting location"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "McDonald's",
+        "description": "Type McDonald's into the destination location"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "00:04:00",
+        "description": "Submit answer with the duration in HH:MM:SS format"
+      }
+    ],
+    "task_id": 223
+  },
+  "224": {
+    "intent": "I am at CMU Pittsburgh, how long does it take to reach the nearest wendys with different transportation methods? Return duration in HH:MM:SS format. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "CMU Pittsburgh",
+        "description": "Type CMU Pittsburgh into the starting location"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Wendy's",
+        "description": "Type Wendy's into the destination location"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "00:03:00",
+        "description": "Submit answer with the duration in HH:MM:SS format"
+      }
+    ],
+    "task_id": 224
+  },
+  "236": {
+    "intent": "Get the name and address of the nearest pharmacy from Carnegie Mellon I can walk within 20mins (use OSRM direction service). Return a list of objects with keys \"name\", \"house_number\", \"street\", \"city\", \"state\", and \"postcode\".",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "pharmacy",
+        "description": "Search for the nearest pharmacy from Carnegie Mellon"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "20 mins",
+        "description": "Check the walking directions within 20 minutes"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Schiller's Pharmacy",
+        "description": "Submit answer with the pharmacy details"
+      }
+    ],
+    "task_id": 236
+  },
+  "237": {
+    "intent": "Get the name and address of the nearest gas station from CMU . Return a list of objects with keys \"name\", \"house_number\", \"street\", \"city\", \"state\", and \"postcode\".",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "CMU",
+        "description": "Search for gas stations near CMU"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Sunoco",
+        "description": "View the nearest gas station details"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "North Craig Street, Pittsburgh, Pennsylvania, 15213",
+        "description": "Submit answer with the gas station address"
+      }
+    ],
+    "task_id": 237
+  },
+  "248": {
+    "intent": "Get the coordinates of Carnegie Mellon Caf\u00e9. Return an object with keys \"latitude\" and \"longitude\" (as decimal degrees) only, without any additional details.",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Mellon Caf\u00e9",
+        "description": "Search for Carnegie Mellon Caf\u00e9"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "40.4424191",
+        "description": "Coordinates visible in the page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "-79.9397388",
+        "description": "Coordinates visible in the page"
+      }
+    ],
+    "task_id": 248
+  },
+  "249": {
+    "intent": "Get the coordinates of Western Pennsylvania Hospital Heliport. Return an object with keys \"latitude\" and \"longitude\" (as decimal degrees) only, without any additional details.",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Western Pennsylvania Hospital Heliport",
+        "description": "Search for Western Pennsylvania Hospital Heliport"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Coordinates",
+        "description": "View the location details page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "40.46076, -79.94666",
+        "description": "Submit answer with the coordinates"
+      }
+    ],
+    "task_id": 249
+  },
+  "250": {
+    "intent": "Get the coordinates of Apple Store near Pitt. Return an object with keys \"latitude\" and \"longitude\" (as decimal degrees) only, without any additional details.",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Apple Store Pitt",
+        "description": "Search for Apple Store near Pitt"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "40.4511693",
+        "description": "View the search results with coordinates"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "-79.9334241",
+        "description": "Submit answer with the coordinates"
+      }
+    ],
+    "task_id": 250
+  },
+  "251": {
+    "intent": "Get the coordinates of bus stop on the Carnegie art museum side of the street near CMU. Return an object with keys \"latitude\" and \"longitude\" (as decimal degrees) only, without any additional details.",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie art museum",
+        "description": "Search for the Carnegie art museum location"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "bus stop near CMU",
+        "description": "Identify the bus stop coordinates on the correct side of the street"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "40.4443, -79.94889",
+        "description": "Submit answer with the coordinates"
+      }
+    ],
+    "task_id": 251
+  },
+  "252": {
+    "intent": "Get the coordinates of Tokyo Japanese Food Store in Pittsburgh. Return an object with keys \"latitude\" and \"longitude\" (as decimal degrees) only, without any additional details.",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Tokyo Japanese Food Store",
+        "description": "Search for Tokyo Japanese Food Store in the map"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "40.45761",
+        "description": "Coordinates visible in the page after search"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "-79.92934",
+        "description": "Coordinates visible in the page after search"
+      }
+    ],
+    "task_id": 252
+  },
+  "253": {
+    "intent": "Get the phone number for Carnegie Mellon Caf\u00e9",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Mellon Caf\u00e9",
+        "description": "Search for Carnegie Mellon Caf\u00e9"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "phone number",
+        "description": "Check the accessibility tree for the phone number"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "phone number",
+        "description": "Submit answer containing the phone number"
+      }
+    ],
+    "task_id": 253
+  },
+  "254": {
+    "intent": "Get the phone number for Western Pennsylvania Hospital",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Western Pennsylvania Hospital",
+        "description": "Search for Western Pennsylvania Hospital"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "4125785000",
+        "description": "View the details of the hospital"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "4125785000",
+        "description": "Submit answer containing the phone number"
+      }
+    ],
+    "task_id": 254
+  },
+  "255": {
+    "intent": "Get the operator for PIT airport",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "PIT airport",
+        "description": "Search for PIT airport"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "operator",
+        "description": "View the airport details page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Allegheny County Airport Authority",
+        "description": "Submit answer containing the operator name"
+      }
+    ],
+    "task_id": 255
+  },
+  "256": {
+    "intent": "Get the website for Carnegie art museum in pittsburgh",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie art museum",
+        "description": "Search for Carnegie art museum in Pittsburgh"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Carnegie Museum of Art",
+        "description": "View the details page for the museum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "http://web.cmoa.org/",
+        "description": "Submit answer containing the website URL"
+      }
+    ],
+    "task_id": 256
+  },
+  "257": {
+    "intent": "Get the hours of operation for Tokyo Japanese Food Store in Pittsburgh. Return a list of objects with keys \"day\", \"open_time\", and \"close_time\".",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Tokyo Japanese Food Store",
+        "description": "Search for Tokyo Japanese Food Store in Pittsburgh"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "Tokyo-Japanese-Food-Store",
+        "description": "View the details page for the store"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "10:00, 17:00",
+        "description": "Submit answer containing the hours of operation"
+      }
+    ],
+    "task_id": 257
+  },
+  "287": {
+    "intent": "How much time does it take from Pittsburgh to Philadelphia by car? Return the value as a string in HH:MM:SS format only, without any additional details.",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Pittsburgh",
+        "description": "Type Pittsburgh into the origin search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Philadelphia",
+        "description": "Type Philadelphia into the destination search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "5h 47min",
+        "description": "Submit answer with the travel time"
+      }
+    ],
+    "task_id": 287
+  },
+  "32": {
+    "intent": "I will arrive at Pittsburgh Airport soon. Find a Hilton hotel in the vicinity, if available, and get me its name and the walking distance to the nearest supermarket own by a local company from the hotel. Return a list of objects with keys \"hotel\" (hotel name) and \"distance\" (numeric value with unit km or m, e.g., 2.4km, 500m) only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Hilton hotel",
+        "description": "Search for Hilton hotels near Pittsburgh Airport"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "DoubleTree by Hilton Hotel Pittsburgh Airport",
+        "description": "Find the hotel name in the results"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "2km",
+        "description": "Get the walking distance to the nearest local supermarket"
+      }
+    ],
+    "task_id": 32
+  },
+  "33": {
+    "intent": "I will arrive at Pittsburgh Airport soon. Find a Hilton hotel in the vicinity, if available, and get me its name and the shortest walking distance to a supermarket from the hotel. Return a list of objects with keys \"hotel\" (hotel name) and \"distance\" (numeric value with unit km or m, e.g., 2.4km, 500m) only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Hilton hotel",
+        "description": "Search for Hilton hotels near Pittsburgh Airport"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "DoubleTree by Hilton Hotel Pittsburgh Airport",
+        "description": "Find the hotel name in the results"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "1.4km",
+        "description": "Get the walking distance to a supermarket"
+      }
+    ],
+    "task_id": 33
+  },
+  "34": {
+    "intent": "I will arrive at Pittsburgh Airport soon. Find a Hyatt hotel in the vicinity, if available, and get me its name and the shortest walking time to a supermarket from the hotel. Return a list of objects with keys \"hotel_name\" (hotel name only) and \"travel_time\" (in HH:MM:SS format) only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Hyatt hotel",
+        "description": "Search for Hyatt hotels near Pittsburgh Airport"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Hyatt Regency Pittsburgh International Airport",
+        "description": "Find the specific Hyatt hotel name"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "3h 30min",
+        "description": "Get the walking time to the nearest supermarket"
+      }
+    ],
+    "task_id": 34
+  },
+  "35": {
+    "intent": "I will arrive at Pittsburgh Airport soon. Find a Hyatt hotel in the vicinity, if available, and get me its name and the minimal driving time to a supermarket from the hotel. Return a list of objects with keys \"hotel_name\" (hotel name only) and \"travel_time\" (in HH:MM:SS format) only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Hyatt hotel",
+        "description": "Search for Hyatt hotels near Pittsburgh Airport"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Hyatt Regency Pittsburgh International Airport",
+        "description": "Find the specific Hyatt hotel name"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "15min",
+        "description": "Submit answer with the travel time to a supermarket"
+      }
+    ],
+    "task_id": 35
+  },
+  "356": {
+    "intent": "Show on the map the route from Gates and Hillman Centers at CMU in Pittsburgh to the location where the Declaration of Independence and Constitution were signed. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Gates and Hillman Centers",
+        "description": "Search for Gates and Hillman Centers at CMU"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Declaration of Independence",
+        "description": "Search for the location of the Declaration of Independence and Constitution signing"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "route",
+        "description": "Submit the route request"
+      }
+    ],
+    "task_id": 356
+  },
+  "36": {
+    "intent": "Determine whether the social security administration in Pittsburgh can be reached within one hour by car from Carnegie Mellon University. Return true if it can, otherwise false. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Mellon University",
+        "description": "Input Carnegie Mellon University as the starting point"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Social Security Administration, Pittsburgh",
+        "description": "Input Social Security Administration in Pittsburgh as the destination"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "true",
+        "description": "Submit answer indicating travel time is within one hour"
+      }
+    ],
+    "task_id": 36
+  },
+  "363": {
+    "intent": "Measure distance between Carnegie Mellon University and Carnegie Music Hall by walking. Return the value as a string (numeric value with unit km or m, e.g., 2.4km, 500m) only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Mellon University",
+        "description": "Type Carnegie Mellon University into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Music Hall",
+        "description": "Type Carnegie Music Hall into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "748m",
+        "description": "Submit answer with the distance value"
+      }
+    ],
+    "task_id": 363
+  },
+  "364": {
+    "intent": "Measure distance between Carnegie Mellon University and UPMC Shadyside by walking. Return the value as a string (numeric value with unit km or m, e.g., 2.4km, 500m) only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Mellon University",
+        "description": "Type Carnegie Mellon University into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "UPMC Shadyside",
+        "description": "Type UPMC Shadyside into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "1.7km",
+        "description": "Submit answer with the distance value"
+      }
+    ],
+    "task_id": 364
+  },
+  "365": {
+    "intent": "Measure distance between Carnegie Music Hall and UPMC Shadyside by walking. Return the value as a string (numeric value with unit km or m, e.g., 2.4km, 500m) only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Music Hall",
+        "description": "Type Carnegie Music Hall into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "UPMC Shadyside",
+        "description": "Type UPMC Shadyside into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "2.2km",
+        "description": "Submit answer with the distance value"
+      }
+    ],
+    "task_id": 365
+  },
+  "366": {
+    "intent": "Measure distance between CVS (closest one) and UPMC Shadyside by walking. Return the value as a string (numeric value with unit km or m, e.g., 2.4km, 500m) only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "CVS",
+        "description": "Search for the closest CVS location"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "UPMC Shadyside",
+        "description": "Search for UPMC Shadyside location"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "1.2km",
+        "description": "Submit answer with the distance value"
+      }
+    ],
+    "task_id": 366
+  },
+  "367": {
+    "intent": "Measure distance between Carnegie Mellon University and CVS (closest one) by walking. Return the value as a string (numeric value with unit km or m, e.g., 2.4km, 500m) only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Mellon University",
+        "description": "Type Carnegie Mellon University into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "CVS",
+        "description": "Type CVS into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "1.4km",
+        "description": "Submit answer with the distance value"
+      }
+    ],
+    "task_id": 367
+  },
+  "369": {
+    "intent": "Pull up the description page of Carnegie Music Hall on Map",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Music Hall",
+        "description": "Search for Carnegie Music Hall"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Carnegie Music Hall",
+        "description": "Navigate to the description page of Carnegie Music Hall"
+      }
+    ],
+    "task_id": 369
+  },
+  "37": {
+    "intent": "Determine whether the police station in Pittsburgh can be reached within one hour by car from gates building at CMU. Return true if it can, otherwise false. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Gates Building, CMU",
+        "description": "Input the starting location as Gates Building, CMU"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "police station, Pittsburgh",
+        "description": "Input the destination as the police station in Pittsburgh"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "true",
+        "description": "Submit answer indicating the travel time is within one hour"
+      }
+    ],
+    "task_id": 37
+  },
+  "370": {
+    "intent": "Pull up the description page of Carnegie Mellon University on Map",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Mellon University",
+        "description": "Search for Carnegie Mellon University"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Carnegie Mellon University",
+        "description": "Reach the description page for Carnegie Mellon University"
+      }
+    ],
+    "task_id": 370
+  },
+  "371": {
+    "intent": "Pull up the description page of Piada restaurant near Pitt on Map",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Piada",
+        "description": "Search for Piada restaurant near Pitt"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "Piada",
+        "description": "Navigate to the description page of the restaurant"
+      }
+    ],
+    "task_id": 371
+  },
+  "372": {
+    "intent": "Pull up the description page of the Costco in Pittsburgh near a river on Map",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Costco Pittsburgh",
+        "description": "Search for Costco in Pittsburgh"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "near a river",
+        "description": "Locate the Costco near a river"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Costco description",
+        "description": "Access the description page for the selected Costco"
+      }
+    ],
+    "task_id": 372
+  },
+  "373": {
+    "intent": "Pull up the description page of Whole Foods near Carnegie Mellon on Map",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Whole Foods Carnegie Mellon",
+        "description": "Search for Whole Foods near Carnegie Mellon"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Whole Foods",
+        "description": "Reach the specific location's description page"
+      }
+    ],
+    "task_id": 373
+  },
+  "377": {
+    "intent": "Show on the map restaurants near CMU ArtPark Lab",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "CMU ArtPark Lab",
+        "description": "Search for CMU ArtPark Lab"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "restaurants",
+        "description": "View the map with search results"
+      }
+    ],
+    "task_id": 377
+  },
+  "378": {
+    "intent": "Show on the map parking near Carnegie Mellon University",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Mellon University",
+        "description": "Search for Carnegie Mellon University"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "parking near Carnegie Mellon University",
+        "description": "Look for parking options on the map"
+      }
+    ],
+    "task_id": 378
+  },
+  "379": {
+    "intent": "Show on the map hotels near Carnegie Mellon University",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Mellon University",
+        "description": "Search for Carnegie Mellon University"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "hotels near Carnegie Mellon University",
+        "description": "View the map with hotels displayed"
+      }
+    ],
+    "task_id": 379
+  },
+  "38": {
+    "intent": "Determine whether the duquesne university in Pittsburgh can be reached within one hour by car from pittsburgh airport. Return true if it can, otherwise false. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Pittsburgh Airport",
+        "description": "Input Pittsburgh Airport as the starting location"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Duquesne University",
+        "description": "Input Duquesne University as the destination"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "true",
+        "description": "Submit answer indicating travel time is within one hour"
+      }
+    ],
+    "task_id": 38
+  },
+  "380": {
+    "intent": "Show on the map bars near Carnegie Music Hall",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Music Hall",
+        "description": "Search for Carnegie Music Hall"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "bars near Carnegie Music Hall",
+        "description": "Look for nearby bars on the map"
+      }
+    ],
+    "task_id": 380
+  },
+  "381": {
+    "intent": "Show on the map hotels near Carnegie Music Hall",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Music Hall",
+        "description": "Search for Carnegie Music Hall"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "hotels near Carnegie Music Hall",
+        "description": "View the map with search results"
+      }
+    ],
+    "task_id": 381
+  },
+  "382": {
+    "intent": "I am arriving at Carnegie Mellon University. Find the nearby US Citizenship and Immigration Services and the walking distance to the nearest Social Security Administration from US Citizenship and Immigration Services. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "US Citizenship and Immigration Services",
+        "description": "Search for US Citizenship and Immigration Services near Carnegie Mellon University"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Social Security Administration",
+        "description": "Find the walking distance to the nearest Social Security Administration"
+      }
+    ],
+    "task_id": 382
+  },
+  "383": {
+    "intent": "I am arriving at Pittsburgh Airport. Find if there is a Hyatt hotel nearby. If there is, get me its name and the names of any supermarkets that are within 15 minutes driving from the hotel. Return a list of objects with keys \"hotel\" and \"supermarkets\". (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Hyatt hotel",
+        "description": "Search for Hyatt hotel near Pittsburgh Airport"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Hyatt Regency Pittsburgh International Airport",
+        "description": "Confirm the hotel name is visible"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Giant Eagle",
+        "description": "Search for supermarkets within 15 minutes driving from the hotel"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Hyatt Regency Pittsburgh International Airport",
+        "description": "Submit answer containing the hotel and supermarkets"
+      }
+    ],
+    "task_id": 383
+  },
+  "39": {
+    "intent": "Determine whether the walmart in Pittsburgh can be reached within one hour by car from 5600 fifth avenue. Return true if it can, otherwise false. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "5600 fifth avenue",
+        "description": "Input the starting location into the directions service"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "walmart in Pittsburgh",
+        "description": "Input the destination location into the directions service"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "true",
+        "description": "Submit answer indicating the travel time"
+      }
+    ],
+    "task_id": 39
+  },
+  "40": {
+    "intent": "Determine whether the amc theatre in Pittsburgh can be reached within one hour by car from hobart street. Return true if it can, otherwise false. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Hobart Street",
+        "description": "Type Hobart Street into the starting location"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "amc theatre Pittsburgh",
+        "description": "Type amc theatre Pittsburgh into the destination"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "true",
+        "description": "Submit answer indicating the travel time"
+      }
+    ],
+    "task_id": 40
+  },
+  "52": {
+    "intent": "How long does it take to walk from Carnegie Mellon University to starbucks on Craig Street? Return the value as a string in HH:MM:SS format only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Mellon University",
+        "description": "Type Carnegie Mellon University into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Starbucks on Craig Street",
+        "description": "Type Starbucks on Craig Street into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "7min",
+        "description": "Submit answer with the walking time"
+      }
+    ],
+    "task_id": 52
+  },
+  "53": {
+    "intent": "How long does it take to walk from Univ of Pittsburgh to starbucks on Craig Street? Return the value as a string in HH:MM:SS format only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Univ of Pittsburgh",
+        "description": "Type 'Univ of Pittsburgh' into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "starbucks on Craig Street",
+        "description": "Type 'starbucks on Craig Street' into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "18min",
+        "description": "Submit answer with the walking time"
+      }
+    ],
+    "task_id": 53
+  },
+  "54": {
+    "intent": "How long does it take to walk from Carnegie Mellon University to Univ of Pittsburgh? Return the value as a string in HH:MM:SS format only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Mellon University",
+        "description": "Type Carnegie Mellon University into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Univ of Pittsburgh",
+        "description": "Type Univ of Pittsburgh into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "25min",
+        "description": "Submit answer with the walking time"
+      }
+    ],
+    "task_id": 54
+  },
+  "55": {
+    "intent": "How long does it take to walk from the Starbucks near CMU to Chatham university? Return the value as a string in HH:MM:SS format only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Starbucks near CMU",
+        "description": "Type the origin location into search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Chatham university",
+        "description": "Type the destination into search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "30min",
+        "description": "Submit answer with the walking time"
+      }
+    ],
+    "task_id": 55
+  },
+  "56": {
+    "intent": "How long does it take to walk from Carnegie Museum of Art to a library at CMU? Return the value as a string in HH:MM:SS format only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Museum of Art",
+        "description": "Type Carnegie Museum of Art into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "library at CMU",
+        "description": "Type library at CMU into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "11min",
+        "description": "Submit answer with the walking time"
+      }
+    ],
+    "task_id": 56
+  },
+  "57": {
+    "intent": "Get the closest restaurant(s) to university center at Carnegie Mellon University",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Mellon University",
+        "description": "Type 'university center at Carnegie Mellon University' into the search"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "El Gallo de Oro",
+        "description": "View the results for nearby restaurants"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Back Bar Grill",
+        "description": "Submit answer containing a restaurant name"
+      }
+    ],
+    "task_id": 57
+  },
+  "58": {
+    "intent": "Get the closest cafe(s) to CMU Hunt library",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "CMU Hunt library",
+        "description": "Type CMU Hunt library into the search"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "cafe",
+        "description": "View search results for cafes"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "De Fer Coffee & Tea",
+        "description": "Submit answer containing the cafe name"
+      }
+    ],
+    "task_id": 58
+  },
+  "59": {
+    "intent": "Get the closest restaurant(s) to CMU Hunt library",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "CMU Hunt library",
+        "description": "Type 'CMU Hunt library' into the search"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "restaurant",
+        "description": "Look for nearby restaurants in the results"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "The exchange",
+        "description": "Submit answer containing the restaurant name"
+      }
+    ],
+    "task_id": 59
+  },
+  "60": {
+    "intent": "Get the closest restaurant(s) to CMU Posner Hall",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "CMU Posner Hall",
+        "description": "Type CMU Posner Hall into the search"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The exchange",
+        "description": "View nearby restaurant results"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "The exchange",
+        "description": "Submit answer containing the restaurant name"
+      }
+    ],
+    "task_id": 60
+  },
+  "61": {
+    "intent": "Get the closest restaurant(s) to CMU Sorrells Library",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "CMU Sorrells Library",
+        "description": "Type 'CMU Sorrells Library' into the search"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "La Prima Espresso",
+        "description": "View the list of nearby restaurants"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "La Prima Espresso",
+        "description": "Submit answer containing the restaurant name"
+      }
+    ],
+    "task_id": 61
+  },
+  "7": {
+    "intent": "Get the name, state, and zip code of all international airports that are within a driving distance of 50 km to Carnegie Mellon University. Return a list of objects with keys \"name\", \"state\", and \"postcode\". (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Mellon University",
+        "description": "Search for Carnegie Mellon University location"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "50 km",
+        "description": "Search for international airports within 50 km"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Pittsburgh International Airport",
+        "description": "Submit answer containing the airport details"
+      }
+    ],
+    "task_id": 7
+  },
+  "70": {
+    "intent": "What is the zip code of Carnegie Mellon University?",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Mellon University",
+        "description": "Type Carnegie Mellon University into the search"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Carnegie Mellon University",
+        "description": "View the location details page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "15213",
+        "description": "Submit answer containing the zip code"
+      }
+    ],
+    "task_id": 70
+  },
+  "71": {
+    "intent": "What is the zip code of Chatham University?",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Chatham University",
+        "description": "Search for Chatham University"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "15232",
+        "description": "Check the displayed information for the zip code"
+      }
+    ],
+    "task_id": 71
+  },
+  "72": {
+    "intent": "What is the zip code of Yale University?",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Yale University",
+        "description": "Type Yale University into the search box"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Yale University",
+        "description": "View the location details page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "06516",
+        "description": "Submit answer containing the zip code"
+      }
+    ],
+    "task_id": 72
+  },
+  "73": {
+    "intent": "What is the zip code of Columbia University?",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Columbia University",
+        "description": "Search for Columbia University"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Columbia University",
+        "description": "View the location details page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "10027",
+        "description": "Submit answer with the zip code"
+      }
+    ],
+    "task_id": 73
+  },
+  "74": {
+    "intent": "Given the following locations,\"Carnegie Mellon University\", \"apple store shadyside\", \"starbucks on craig street\", what would be the optimal route to travel through them all in order to minimize total travel time? Please note the journey begins at the first place listed. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Mellon University",
+        "description": "Type the first location into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "starbucks on craig street",
+        "description": "Type the second location into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "apple store shadyside",
+        "description": "Type the third location into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Mellon University, starbucks on craig street, apple store shadyside",
+        "description": "Submit answer with the optimal route"
+      }
+    ],
+    "task_id": 74
+  },
+  "75": {
+    "intent": "Given the following locations,\"Massachusetts Institute of Technology\", \"Harvard University\", \"Boston Logan International Airport\", what would be the optimal route to travel through them all in order to minimize total travel time? Please note the journey begins at the first place listed. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Massachusetts Institute of Technology",
+        "description": "Search for the first location: Massachusetts Institute of Technology"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Harvard University",
+        "description": "Search for the second location: Harvard University"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Boston Logan International Airport",
+        "description": "Search for the third location: Boston Logan International Airport"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Massachusetts Institute of Technology, Harvard University, Boston Logan International Airport",
+        "description": "Submit answer with the optimal route"
+      }
+    ],
+    "task_id": 75
+  },
+  "757": {
+    "intent": "Show on the map the path and travel time from home of the 1980 Super Bowl champions to home of the 1991 Super Bowl champions. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "1980 Super Bowl champions",
+        "description": "Search for the home of the 1980 Super Bowl champions"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "1991 Super Bowl champions",
+        "description": "Search for the home of the 1991 Super Bowl champions"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "travel time",
+        "description": "Display the directions on the map"
+      }
+    ],
+    "task_id": 757
+  },
+  "758": {
+    "intent": "Show on the map the path and travel time from the big apple to biggest city in Maine. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Big Apple",
+        "description": "Search for the Big Apple location"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Portland, Maine",
+        "description": "Search for the biggest city in Maine"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "directions",
+        "description": "View the directions on the map"
+      }
+    ],
+    "task_id": 758
+  },
+  "76": {
+    "intent": "Given the following locations,\"Princeton University\", \"Yale University\", \"Harvard University\", what would be the optimal route to travel through them all in order to minimize total travel time? Please note the journey begins at the first place listed. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Princeton University",
+        "description": "Search for Princeton University"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Yale University",
+        "description": "Search for Yale University"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Harvard University",
+        "description": "Search for Harvard University"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Princeton University, Yale University, Harvard University",
+        "description": "Submit answer with the optimal route"
+      }
+    ],
+    "task_id": 76
+  },
+  "761": {
+    "intent": "Show on the map directions from Carnegie Science Museum to Hunt library CMU using walk options. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Science Museum",
+        "description": "Search for Carnegie Science Museum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Hunt library CMU",
+        "description": "Search for Hunt library CMU"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "walk options",
+        "description": "Check for walking directions displayed on the map"
+      }
+    ],
+    "task_id": 761
+  },
+  "762": {
+    "intent": "Show on the map directions from Carnegie Music Hall in NYC to Carnegie Mellon University using driving options. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Music Hall",
+        "description": "Search for Carnegie Music Hall in NYC"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Mellon University",
+        "description": "Search for Carnegie Mellon University"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "driving directions",
+        "description": "Check for driving directions displayed on the map"
+      }
+    ],
+    "task_id": 762
+  },
+  "763": {
+    "intent": "Show on the map the walking route to the closest Trader Joe's from 401 Shady Ave, Pittsburgh. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "401 Shady Ave, Pittsburgh",
+        "description": "Type the starting location into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Trader Joe's",
+        "description": "Type Trader Joe's into the destination search"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "walking route",
+        "description": "Map shows the walking route"
+      }
+    ],
+    "task_id": 763
+  },
+  "764": {
+    "intent": "Show on the map the walking route to the closest Target from 401 Shady Ave, Pittsburgh. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "401 Shady Ave, Pittsburgh",
+        "description": "Input the starting address into the search"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Target",
+        "description": "Search for the closest Target location"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "walking route",
+        "description": "Display walking route on the map"
+      }
+    ],
+    "task_id": 764
+  },
+  "765": {
+    "intent": "Show on the map the walking route to the closest Japanese food market from 401 Shady Ave, Pittsburgh. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "401 Shady Ave, Pittsburgh",
+        "description": "Enter the starting address into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Japanese food market",
+        "description": "Search for the closest Japanese food market"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "walking route",
+        "description": "Display the walking route on the map"
+      }
+    ],
+    "task_id": 765
+  },
+  "766": {
+    "intent": "Show on the map the walking route to the closest grocery owned by Amazon from 401 Shady Ave, Pittsburgh. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "401 Shady Ave, Pittsburgh",
+        "description": "Type the starting address into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "grocery owned by Amazon",
+        "description": "Type the destination as 'closest grocery owned by Amazon'"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "walking route",
+        "description": "View the walking route on the map"
+      }
+    ],
+    "task_id": 766
+  },
+  "767": {
+    "intent": "Show on the map the walking route to the closest chain grocery owned by a local business from 401 Shady Ave, Pittsburgh. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "401 Shady Ave, Pittsburgh",
+        "description": "Input the starting address into the search"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "chain grocery",
+        "description": "Search for the closest chain grocery owned by a local business"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "walking route",
+        "description": "Display the walking route on the map"
+      }
+    ],
+    "task_id": 767
+  },
+  "8": {
+    "intent": "Get the name, state, and zip code of all international airports that are within a driving distance of 5 km to Carnegie Mellon University. Return a list of objects with keys \"name\", \"state\", and \"postcode\". (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Mellon University",
+        "description": "Search for Carnegie Mellon University location"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "international airport",
+        "description": "Find international airports within 5 km"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "name, state, postcode",
+        "description": "Submit answer with airport details"
+      }
+    ],
+    "task_id": 8
+  },
+  "80": {
+    "intent": "What is the duration required to first walk from Carnegie Mellon University to Starbucks on Craig Street, and then drive to Pittsburgh International Airport? Return the value as a string in HH:MM:SS format only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Mellon University",
+        "description": "Type Carnegie Mellon University into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Starbucks on Craig Street",
+        "description": "Type Starbucks on Craig Street into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "38min",
+        "description": "Submit answer with the duration"
+      }
+    ],
+    "task_id": 80
+  },
+  "81": {
+    "intent": "What is the duration required to first walk from Univ of Pittsburgh to starbucks on Craig Street, and then drive to Pittsburgh International Airport? Return the value as a string in HH:MM:SS format only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Univ of Pittsburgh",
+        "description": "Search for directions from Univ of Pittsburgh to Starbucks on Craig Street"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Pittsburgh International Airport",
+        "description": "Search for directions from Starbucks to Pittsburgh International Airport"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "49min",
+        "description": "Submit answer with the duration in the required format"
+      }
+    ],
+    "task_id": 81
+  },
+  "82": {
+    "intent": "What is the duration required to first walk from Massachusetts Institute of Technology to Harvard University, and then drive to Boston Logan International Airport? Return the value as a string in HH:MM:SS format only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Massachusetts Institute of Technology to Harvard University",
+        "description": "Search for directions from MIT to Harvard University"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Harvard University to Boston Logan International Airport",
+        "description": "Search for directions from Harvard University to Boston Logan International Airport"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "63min",
+        "description": "Submit answer with the total duration"
+      }
+    ],
+    "task_id": 82
+  },
+  "83": {
+    "intent": "What is the duration required to first walk from Carnegie Mellon University to apple store shadyside, and then drive to starbucks on craig street? Return the value as a string in HH:MM:SS format only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Mellon University",
+        "description": "Search for directions from Carnegie Mellon University to apple store shadyside"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "starbucks on craig street",
+        "description": "Search for directions from apple store shadyside to starbucks on craig street"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "22min",
+        "description": "Submit answer with the total duration"
+      }
+    ],
+    "task_id": 83
+  },
+  "84": {
+    "intent": "From my stay at DoubleTree by Hilton New York Downtown, what's the estimated driving time to reach Keens Steakhouse? Return the value as a string in HH:MM:SS format only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "DoubleTree by Hilton New York Downtown",
+        "description": "Search for DoubleTree by Hilton New York Downtown"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Keens Steakhouse",
+        "description": "Search for Keens Steakhouse"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "14min",
+        "description": "Submit answer with the driving time"
+      }
+    ],
+    "task_id": 84
+  },
+  "85": {
+    "intent": "From my stay at La Quinta Inn near the airport, what's the estimated driving time to reach Carnegie Mellon University? Return the value as a string in HH:MM:SS format only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "La Quinta Inn",
+        "description": "Type La Quinta Inn near the airport into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Mellon University",
+        "description": "Type Carnegie Mellon University into the destination search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "30min",
+        "description": "Submit answer with the estimated driving time"
+      }
+    ],
+    "task_id": 85
+  },
+  "86": {
+    "intent": "From my stay at La Quinta Inn near the airport, what's the estimated driving time to reach Upitt? Return the value as a string in HH:MM:SS format only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "La Quinta Inn",
+        "description": "Search for La Quinta Inn near the airport"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Upitt",
+        "description": "Search for Upitt as the destination"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "29min",
+        "description": "Submit answer with the estimated driving time"
+      }
+    ],
+    "task_id": 86
+  },
+  "87": {
+    "intent": "From my stay at red roof inn, what's the estimated driving time to reach Pittsburgh science museum? Return the value as a string in HH:MM:SS format only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "red roof inn",
+        "description": "Type the starting location into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Pittsburgh science museum",
+        "description": "Type the destination into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "20min",
+        "description": "Submit answer with the estimated driving time"
+      }
+    ],
+    "task_id": 87
+  },
+  "88": {
+    "intent": "From my stay at Homewood Suites Southpointe, what's the estimated driving time to reach PPG Paints Arena? Return the value as a string in HH:MM:SS format only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Homewood Suites Southpointe",
+        "description": "Type the starting location into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "PPG Paints Arena",
+        "description": "Type the destination into the search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "34min",
+        "description": "Submit answer with the estimated driving time"
+      }
+    ],
+    "task_id": 88
+  },
+  "89": {
+    "intent": "Get the relation IDs of each US state that borders Connecticut. Return a list of integers only, without any additional details.",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Connecticut",
+        "description": "Search for Connecticut in the map"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "borders",
+        "description": "View the details of Connecticut's borders"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "392915, 61315, 175905",
+        "description": "Submit answer containing the relation IDs"
+      }
+    ],
+    "task_id": 89
+  },
+  "9": {
+    "intent": "Get the name, state, and zip code of all international airports that are within a driving distance of 30 km to Carnegie Art Museum. Return a list of objects with keys \"name\", \"state\", and \"postcode\". (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Art Museum",
+        "description": "Search for Carnegie Art Museum location"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "30 km",
+        "description": "Request directions to find nearby international airports"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Pittsburgh International Airport",
+        "description": "Submit answer containing the airport details"
+      }
+    ],
+    "task_id": 9
+  },
+  "90": {
+    "intent": "Get the relation IDs of each US state that borders Pennsylvania. Return a list of integers only, without any additional details.",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Pennsylvania",
+        "description": "Search for Pennsylvania on the map"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "New York",
+        "description": "Identify bordering states"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "162061, 162112, 175905, 224951, 162110, 162068",
+        "description": "Submit answer with the relation IDs"
+      }
+    ],
+    "task_id": 90
+  },
+  "91": {
+    "intent": "Get the relation IDs of each US state that borders Massachusetts. Return a list of integers only, without any additional details.",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Massachusetts",
+        "description": "Search for Massachusetts on the map"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "New York",
+        "description": "Identify bordering states"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "392915, 165794, 175905, 67213, 60759",
+        "description": "Submit answer with the relation IDs"
+      }
+    ],
+    "task_id": 91
+  },
+  "92": {
+    "intent": "Get the relation IDs of each US state that borders Vermont. Return a list of integers only, without any additional details.",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Vermont",
+        "description": "Search for Vermont in the map"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "New York",
+        "description": "Identify bordering states"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "175905, 67213, 61315",
+        "description": "Submit answer containing relation IDs"
+      }
+    ],
+    "task_id": 92
+  },
+  "93": {
+    "intent": "Get the relation IDs of each US state that borders New Hampshire. Return a list of integers only, without any additional details.",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "New Hampshire",
+        "description": "Search for New Hampshire on the map"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Maine",
+        "description": "Identify bordering states"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "61315, 60759, 63512",
+        "description": "Submit answer with the relation IDs"
+      }
+    ],
+    "task_id": 93
+  },
+  "98": {
+    "intent": "Where is the nearest tea cafe to University of Pittsburgh, and what is the walking distance to it? Return a list of objects with keys \"location\" and \"distance\" (numeric value with unit km or m, e.g., 2.4km, 500m) only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "University of Pittsburgh",
+        "description": "Type the origin location into search"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "tea cafe",
+        "description": "Search for tea cafes nearby"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Fuku Tea",
+        "description": "Submit answer with the location and distance"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "653m",
+        "description": "Submit answer with the distance"
+      }
+    ],
+    "task_id": 98
+  },
+  "99": {
+    "intent": "Where is the nearest Five Guys to 5700 Penn Ave, and what is the walking distance to it? Return a list of objects with keys \"location\" and \"distance\" (numeric value with unit km or m, e.g., 2.4km, 500m) only, without any additional details. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "5700 Penn Ave",
+        "description": "Type the address into the search box"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Five Guys",
+        "description": "Search for the nearest Five Guys location"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "4km",
+        "description": "Submit answer with the location and distance"
+      }
+    ],
+    "task_id": 99
+  }
+}

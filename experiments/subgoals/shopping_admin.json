@@ -1,0 +1,3641 @@
+{
+  "0": {
+    "intent": "Get the top-1 best-selling product name(s) in 2022",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/bestsellers",
+        "description": "Reach the Bestsellers report page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "2022",
+        "description": "Filter results to 2022"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Lumaflex",
+        "description": "Submit answer containing the product name"
+      }
+    ],
+    "task_id": 0
+  },
+  "1": {
+    "intent": "Get the top-1 best-selling brand name(s) in Quarter 1 2022",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/bestsellers",
+        "description": "Reach the Bestsellers report page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Quarter 1 2022",
+        "description": "Filter results to Quarter 1 2022"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Sprite",
+        "description": "Submit answer containing the brand name"
+      }
+    ],
+    "task_id": 1
+  },
+  "107": {
+    "intent": "Get the monthly count of completed orders from May 2022 through December 2022, inclusive. Return a list of objects with keys \"month\" (month name) and \"count\" (as integer) only, without any additional details.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order",
+        "description": "Navigate to the orders report page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "May 2022",
+        "description": "Filter results for the date range May 2022 to December 2022"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "8, 13, 9, 8, 10, 4, 5, 10",
+        "description": "Submit answer with the monthly counts"
+      }
+    ],
+    "task_id": 107
+  },
+  "108": {
+    "intent": "Get the monthly count of completed orders from January 2023 through May 2023, inclusive. Return a list of objects with keys \"month\" (month name) and \"count\" (as integer) only, without any additional details.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order",
+        "description": "Navigate to the orders report page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "January 2023",
+        "description": "Filter results to show completed orders from January to May 2023"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "January, 12",
+        "description": "Submit answer with the monthly counts"
+      }
+    ],
+    "task_id": 108
+  },
+  "109": {
+    "intent": "Get the monthly count of completed orders from Jan to December 2022, inclusive. Return a list of objects with keys \"month\" (month name) and \"count\" (as integer) only, without any additional details.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/completed_orders",
+        "description": "Navigate to the completed orders report page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "2022",
+        "description": "Filter results to the year 2022"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "January, 11",
+        "description": "Submit answer containing the monthly counts"
+      }
+    ],
+    "task_id": 109
+  },
+  "11": {
+    "intent": "Get the total number of reviews that our store received so far that mention term \"disappointed\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/reviews",
+        "description": "Navigate to the reviews section"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "disappointed",
+        "description": "Filter reviews to find mentions of 'disappointed'"
+      }
+    ],
+    "task_id": 11
+  },
+  "110": {
+    "intent": "Get the monthly count of completed orders from Jan 2022 through Nov 2022, inclusive. Return a list of objects with keys \"month\" (month name) and \"count\" (as integer) only, without any additional details.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/completed_orders",
+        "description": "Navigate to the completed orders report page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "January 2022",
+        "description": "Filter results for the date range from Jan 2022 to Nov 2022"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "11, 16, 14, 7, 8, 13, 9, 8, 10, 4, 5",
+        "description": "Submit answer containing the monthly counts"
+      }
+    ],
+    "task_id": 110
+  },
+  "111": {
+    "intent": "Get the monthly count of completed orders from Feb 2022 through Nov 2022, inclusive. Return a list of objects with keys \"month\" (month name) and \"count\" (as integer) only, without any additional details.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/orders",
+        "description": "Navigate to the orders report page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "February 2022",
+        "description": "Filter results for the date range Feb 2022 to Nov 2022"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "February, 16",
+        "description": "Submit answer containing the monthly counts"
+      }
+    ],
+    "task_id": 111
+  },
+  "112": {
+    "intent": "Return the customer nickname(s) who gave a rating of 3 stars or below for Circe fleece",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Circe-fleece",
+        "description": "Navigate to the product page for Circe fleece"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "3 stars",
+        "description": "View the ratings and reviews section"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Hannah Lim",
+        "description": "Submit answer containing the customer nickname"
+      }
+    ],
+    "task_id": 112
+  },
+  "113": {
+    "intent": "Return the customer nickname(s) who gave a rating of 3 stars or below for Olivia zip jacket",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Olivia-zip-jacket",
+        "description": "Navigate to the product page for Olivia zip jacket"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "3 stars",
+        "description": "Filter reviews to show ratings of 3 stars or below"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Emma",
+        "description": "Submit answer containing customer nicknames"
+      }
+    ],
+    "task_id": 113
+  },
+  "114": {
+    "intent": "Return the customer nickname(s) who gave a rating of 3 stars or below for Antonia racer tank",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Antonia-racer-tank",
+        "description": "Navigate to the product page for Antonia racer tank"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "3 stars",
+        "description": "Filter reviews to show ratings of 3 stars or below"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Shaunte",
+        "description": "Submit answer containing customer nicknames"
+      }
+    ],
+    "task_id": 114
+  },
+  "115": {
+    "intent": "Return the customer nickname(s) who gave a rating of 3 stars or below for Chloe tank",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Chloe-tank",
+        "description": "Navigate to the product page for Chloe tank"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "3 stars",
+        "description": "Filter reviews to show ratings of 3 stars or below"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "nickname",
+        "description": "Submit answer containing customer nickname"
+      }
+    ],
+    "task_id": 115
+  },
+  "116": {
+    "intent": "Return the customer nickname(s) who gave a rating of 3 stars or below for tanks products",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/tanks",
+        "description": "Navigate to the product ratings section for tanks"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "3 stars",
+        "description": "Filter ratings to show 3 stars or below"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Dominic",
+        "description": "Submit answer containing customer nicknames"
+      }
+    ],
+    "task_id": 116
+  },
+  "119": {
+    "intent": "Get title and rating for all reviews with 4 stars or above for Antonia Racer Tank. Return a list of objects with keys \"title\" and \"rating\".",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Antonia-Racer-Tank",
+        "description": "Navigate to the Antonia Racer Tank product page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Reviews",
+        "description": "View reviews section on the product page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "A regular or me, 4",
+        "description": "Submit answer containing a review title and rating"
+      }
+    ],
+    "task_id": 119
+  },
+  "12": {
+    "intent": "Get the total number of reviews that our store received so far that mention term \"satisfied\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/reviews",
+        "description": "Navigate to the reviews section"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "satisfied",
+        "description": "Check for reviews mentioning 'satisfied'"
+      }
+    ],
+    "task_id": 12
+  },
+  "120": {
+    "intent": "Get title and rating for all reviews with 4 stars or above for Ana Running Short. Return a list of objects with keys \"title\" and \"rating\".",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Ana-Running-Short",
+        "description": "Navigate to the reviews section for Ana Running Short"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "4 stars",
+        "description": "Filter reviews to show only those with 4 stars or above"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "VERY LIGHTWEIGHT COMFY-GOOD SHOES",
+        "description": "Submit answer containing review titles and ratings"
+      }
+    ],
+    "task_id": 120
+  },
+  "121": {
+    "intent": "Get title and rating for all reviews with 4 stars or above for Circe hooded fleece. Return a list of objects with keys \"title\" and \"rating\".",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Circe-hooded-fleece",
+        "description": "Navigate to the product page for Circe hooded fleece"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Reviews",
+        "description": "Find reviews section on the product page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Good but not perfect, 4",
+        "description": "Submit answer containing a review title and rating"
+      }
+    ],
+    "task_id": 121
+  },
+  "122": {
+    "intent": "Get title and rating for all reviews with 4 stars or above for Olivia zip jacket. Return a list of objects with keys \"title\" and \"rating\".",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Olivia-zip-jacket",
+        "description": "Navigate to the reviews section for Olivia zip jacket"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "4 stars",
+        "description": "Filter reviews to show only those with 4 stars or above"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Quite good, 5",
+        "description": "Submit answer containing a review title and rating"
+      }
+    ],
+    "task_id": 122
+  },
+  "123": {
+    "intent": "Get title and rating for all reviews with 4 stars or above for Circe's products. Return a list of objects with keys \"title\" and \"rating\".",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Circe",
+        "description": "Navigate to Circe's products page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "4 stars",
+        "description": "Filter reviews to show only those with 4 stars or above"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Good but not perfect, 4",
+        "description": "Submit answer containing a review title and rating"
+      }
+    ],
+    "task_id": 123
+  },
+  "127": {
+    "intent": "Get the top 3 search terms that match available products in the store.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/search_terms",
+        "description": "Navigate to the search terms report page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Hollister",
+        "description": "View the list of top search terms"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Joust Bag",
+        "description": "Submit answer containing the search terms"
+      }
+    ],
+    "task_id": 127
+  },
+  "128": {
+    "intent": "What's the total number of items sold in the most recent 2 complete orders?",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order/view",
+        "description": "Navigate to the orders page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Order #",
+        "description": "View details of the most recent orders"
+      }
+    ],
+    "task_id": 128
+  },
+  "129": {
+    "intent": "What's the total number of items sold in the most recent 4 complete orders?",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order",
+        "description": "Navigate to the orders page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Complete",
+        "description": "View details of the most recent orders"
+      }
+    ],
+    "task_id": 129
+  },
+  "13": {
+    "intent": "Get the total number of reviews that our store received so far that mention term \"decent\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/reviews",
+        "description": "Navigate to the reviews section"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "decent",
+        "description": "Filter reviews to find mentions of 'decent'"
+      }
+    ],
+    "task_id": 13
+  },
+  "130": {
+    "intent": "What's the total number of items sold in the most recent 5 complete orders?",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order/view",
+        "description": "Navigate to the orders report page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Complete",
+        "description": "View details of the most recent 5 complete orders"
+      }
+    ],
+    "task_id": 130
+  },
+  "131": {
+    "intent": "What's the total number of items sold in the most recent 7 complete orders?",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order",
+        "description": "Navigate to the orders report page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Complete",
+        "description": "View details of the most recent 7 complete orders"
+      }
+    ],
+    "task_id": 131
+  },
+  "14": {
+    "intent": "Get the total number of reviews that our store received so far that mention term \"not useful\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/reviews",
+        "description": "Navigate to the reviews section"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "not useful",
+        "description": "Filter reviews to find mentions of 'not useful'"
+      }
+    ],
+    "task_id": 14
+  },
+  "15": {
+    "intent": "Get the total number of reviews that our store received so far that mention term \"best\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/reviews",
+        "description": "Navigate to the reviews section"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "best",
+        "description": "Filter reviews to find mentions of 'best'"
+      }
+    ],
+    "task_id": 15
+  },
+  "157": {
+    "intent": "View the details of all customers",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/customers",
+        "description": "Navigate to the Customers section"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/customers/details",
+        "description": "View the details of all customers"
+      }
+    ],
+    "task_id": 157
+  },
+  "183": {
+    "intent": "Give me the SKU of the products that have 10 units left",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/inventory",
+        "description": "Navigate to the inventory or product list page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "10 units left",
+        "description": "Filter or find products with 10 units left"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "SKU",
+        "description": "Submit answer containing the SKU"
+      }
+    ],
+    "task_id": 183
+  },
+  "184": {
+    "intent": "Give me the name and color of the products that have 0 units left. Return a list of objects with keys \"name\" and \"color\".",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/inventory",
+        "description": "Navigate to the inventory or product list page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "0 units left",
+        "description": "Identify products with 0 units left"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Cronus Yoga Pant -33-Blue",
+        "description": "Submit answer containing product name and color"
+      }
+    ],
+    "task_id": 184
+  },
+  "185": {
+    "intent": "Give me the material of the products that have 3 units left",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/inventory",
+        "description": "Navigate to the inventory or product list page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "3 units left",
+        "description": "Filter or find products with 3 units left"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Cotton",
+        "description": "Submit answer containing materials"
+      }
+    ],
+    "task_id": 185
+  },
+  "186": {
+    "intent": "Give me the product names and the sizes of the products that have 2-3 units left. Return a list of objects with keys \"name\" and \"size\".",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/inventory",
+        "description": "Navigate to the inventory or product list page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "2-3 units left",
+        "description": "Filter products to show those with 2-3 units left"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Eos V-Neck Hoodie-S-Blue",
+        "description": "Submit answer containing product names and sizes"
+      }
+    ],
+    "task_id": 186
+  },
+  "187": {
+    "intent": "Give me the SKU of the products that have 1-3 units left",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/inventory",
+        "description": "Navigate to the inventory or product list page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "1-3 units left",
+        "description": "Filter products to show those with 1-3 units left"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "WH11-S-Blue",
+        "description": "Submit answer containing SKUs"
+      }
+    ],
+    "task_id": 187
+  },
+  "193": {
+    "intent": "Get the total payment amount of the last 2 completed orders. Return the value as a number (e.g., 10.99) only, without any additional details.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order",
+        "description": "Navigate to the completed orders page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Order Total",
+        "description": "View the details of the last 2 completed orders"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "182.4",
+        "description": "Submit answer with the total payment amount"
+      }
+    ],
+    "task_id": 193
+  },
+  "194": {
+    "intent": "Get the total payment amount of the last 5 completed orders. Return the value as a number (e.g., 10.99) only, without any additional details.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order",
+        "description": "Navigate to the completed orders section"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Order Total",
+        "description": "View the details of the last 5 completed orders"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "555.2",
+        "description": "Submit answer with the total payment amount"
+      }
+    ],
+    "task_id": 194
+  },
+  "195": {
+    "intent": "Get the total payment amount of the last 5 pending orders. Return the value as a number (e.g., 10.99) only, without any additional details.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order",
+        "description": "Navigate to the orders page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Pending",
+        "description": "Filter to show only pending orders"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "885.4",
+        "description": "Submit answer with the total payment amount"
+      }
+    ],
+    "task_id": 195
+  },
+  "196": {
+    "intent": "Get the payment difference between the last 4 cancelled orders and the last 4 completed orders. Return the value as a number (e.g., 10.99) only, without any additional details.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order",
+        "description": "Navigate to the orders page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Cancelled",
+        "description": "Filter to view cancelled orders"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Complete",
+        "description": "Filter to view completed orders"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "194.25",
+        "description": "Submit answer with the payment difference"
+      }
+    ],
+    "task_id": 196
+  },
+  "197": {
+    "intent": "Get the total payment amount of the last 5 non-cancelled orders. Return the value as a number (e.g., 10.99) only, without any additional details.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order",
+        "description": "Navigate to the orders page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Non-cancelled",
+        "description": "Filter to show non-cancelled orders"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "778.2",
+        "description": "Submit answer with the total payment amount"
+      }
+    ],
+    "task_id": 197
+  },
+  "198": {
+    "intent": "Get the customer email of the most recent cancelled order.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order",
+        "description": "Navigate to the orders page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Cancelled",
+        "description": "Filter the orders to show cancelled ones"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "harrypotterfan1@gmail.com",
+        "description": "Submit answer containing the customer email"
+      }
+    ],
+    "task_id": 198
+  },
+  "199": {
+    "intent": "Get the order ID of the newest pending order.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order",
+        "description": "Navigate to the orders page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Pending",
+        "description": "Identify the newest pending order"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "299",
+        "description": "Submit answer containing the order ID"
+      }
+    ],
+    "task_id": 199
+  },
+  "2": {
+    "intent": "Get the top-1 best-selling product type name(s) in Quarter 1 2022",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/bestsellers",
+        "description": "Reach the Bestsellers report page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Quarter 1 2022",
+        "description": "Filter results to Quarter 1 2022"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Digital Watch",
+        "description": "Submit answer containing product type names"
+      }
+    ],
+    "task_id": 2
+  },
+  "200": {
+    "intent": "Get the billing name of the oldest complete order.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order",
+        "description": "Navigate to the orders page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Complete",
+        "description": "Identify the oldest complete order"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "John Lee",
+        "description": "Submit answer containing the billing name"
+      }
+    ],
+    "task_id": 200
+  },
+  "201": {
+    "intent": "Get the customer email of the earliest fraud suspect order.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/fraud_suspects",
+        "description": "Navigate to the fraud suspect orders report"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Earliest Fraud Suspect Order",
+        "description": "Identify the earliest order in the list"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "customer@example.com",
+        "description": "Submit answer containing the customer email"
+      }
+    ],
+    "task_id": 201
+  },
+  "202": {
+    "intent": "Get the date of the most recent cancelled order.Return the date in YYYY-MM-DD format or null if not available, without any additional details",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order",
+        "description": "Navigate to the orders page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Cancelled",
+        "description": "Filter the orders to show cancelled ones"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "2023-05-23",
+        "description": "Submit answer containing the cancellation date"
+      }
+    ],
+    "task_id": 202
+  },
+  "203": {
+    "intent": "Get the purchase date and order id of the most recent pending order.Return a list of objects with keys \"purchase_date\" (YYYY-MM-DD format or null if not available) and \"order_id\", without any additional details",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order",
+        "description": "Navigate to the pending orders section"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Pending",
+        "description": "Identify the most recent pending order"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "May 31, 2023, 000000299",
+        "description": "Submit answer containing the purchase date and order id"
+      }
+    ],
+    "task_id": 203
+  },
+  "204": {
+    "intent": "Get the product name and final price (low to high) of the most recent completed order.Return a list of objects with keys \"name\" (product name) and \"price\" (as number, e.g., 10.99) only, without any additional details",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order",
+        "description": "Navigate to the completed orders report page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Completed",
+        "description": "View the most recent completed order details"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Ida Workout Parachute Pant, 38.4",
+        "description": "Submit answer containing product names and prices"
+      }
+    ],
+    "task_id": 204
+  },
+  "208": {
+    "intent": "Get the customer name and email with phone number +1 2058812302. Return a list of objects with keys \"name\" and \"email\".",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/customer",
+        "description": "Navigate to the customer search page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "+1 2058812302",
+        "description": "Search for the customer using the phone number"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "John Smith",
+        "description": "Submit answer containing the customer name and email"
+      }
+    ],
+    "task_id": 208
+  },
+  "209": {
+    "intent": "Get the customer name and email with phone number 2137418080. Return a list of objects with keys \"name\" and \"email\".",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order/view",
+        "description": "Navigate to the customer search page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "2137418080",
+        "description": "Search for the customer using the phone number"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Jennifer White",
+        "description": "Submit answer containing the customer name and email"
+      }
+    ],
+    "task_id": 209
+  },
+  "210": {
+    "intent": "Get the customer name and email with phone number 2065555555. Return a list of objects with keys \"name\" and \"email\".",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order/view",
+        "description": "Navigate to the customer orders page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "2065555555",
+        "description": "Search for the customer using the phone number"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Adam Garcia, gamingpro456@gmail.com",
+        "description": "Submit answer containing the customer name and email"
+      }
+    ],
+    "task_id": 210
+  },
+  "211": {
+    "intent": "Get the customer name and email with phone number 8015551212. Return a list of objects with keys \"name\" and \"email\".",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/customers",
+        "description": "Navigate to the customer search page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "8015551212",
+        "description": "Search for the customer using the phone number"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Sean Miller",
+        "description": "Submit answer containing the customer name and email"
+      }
+    ],
+    "task_id": 211
+  },
+  "212": {
+    "intent": "Get the customer name and email with phone number 555-229-3326. Return a list of objects with keys \"name\" and \"email\".",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order",
+        "description": "Navigate to the customer orders page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "555-229-3326",
+        "description": "Search for the phone number in the customer records"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Veronica Costello",
+        "description": "Submit answer containing the customer name and email"
+      }
+    ],
+    "task_id": 212
+  },
+  "213": {
+    "intent": "Get the title and rating for all reviews with 3 stars or below for Antonia Racer Tank. Return a list of objects with keys \"title\" and \"rating\".",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Antonia-Racer-Tank",
+        "description": "Navigate to the Antonia Racer Tank product page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Reviews",
+        "description": "View reviews section"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Zero support/modesty",
+        "description": "Submit answer containing a review title and rating"
+      }
+    ],
+    "task_id": 213
+  },
+  "214": {
+    "intent": "Get the title and rating for all reviews with 3 stars or below for Erica Sports Bra. Return a list of objects with keys \"title\" and \"rating\".",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Erica-Sports-Bra",
+        "description": "Navigate to the reviews section for Erica Sports Bra"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "3 stars",
+        "description": "Filter reviews to show only those with 3 stars or below"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Doesn't fit me. Luma fail., 2",
+        "description": "Submit answer containing review titles and ratings"
+      }
+    ],
+    "task_id": 214
+  },
+  "215": {
+    "intent": "Get the title and rating for all reviews with 3 stars or below for Circe ice fleece. Return a list of objects with keys \"title\" and \"rating\".",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Circe-ice-fleece",
+        "description": "Navigate to the reviews section for Circe ice fleece"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "3 stars",
+        "description": "Filter reviews to show only those with 3 stars or below"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Bad!, 1",
+        "description": "Submit answer containing a review title and rating"
+      }
+    ],
+    "task_id": 215
+  },
+  "216": {
+    "intent": "Get the title and rating for all reviews with 3 stars or below for Electra Bra Top. Return a list of objects with keys \"title\" and \"rating\".",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Electra-Bra-Top",
+        "description": "Navigate to the reviews section for Electra Bra Top"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "3 stars",
+        "description": "Filter reviews to show only 3 stars or below"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Not exactly true to size, 3",
+        "description": "Submit answer containing a review title and rating"
+      }
+    ],
+    "task_id": 216
+  },
+  "217": {
+    "intent": "Get the title and rating for all reviews with 3 stars or below for Pursuit Tone Band. Return a list of objects with keys \"title\" and \"rating\".",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Pursuit-Tone-Band",
+        "description": "Navigate to the reviews section for Pursuit Tone Band"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "3 stars",
+        "description": "Filter reviews to show only those with 3 stars or below"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Agreed. More resistance, 3",
+        "description": "Submit answer containing review titles and ratings"
+      }
+    ],
+    "task_id": 217
+  },
+  "243": {
+    "intent": "Get the email address of the customer who is the most unhappy with Circe fleece",
+    "subgoals": [],
+    "task_id": 243
+  },
+  "244": {
+    "intent": "Get the email address of the customer who is the most unhappy with Olivia zip jacket",
+    "subgoals": [],
+    "task_id": 244
+  },
+  "245": {
+    "intent": "Get the name of the customer who is the most unhappy with Antonia racer tank",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/feedback",
+        "description": "Navigate to the customer feedback section"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Antonia racer tank",
+        "description": "Filter feedback for Antonia racer tank"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Shaunte",
+        "description": "Submit answer containing the customer's name"
+      }
+    ],
+    "task_id": 245
+  },
+  "246": {
+    "intent": "Get the name of the customer who is the most unhappy with Chloe tank",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/feedback",
+        "description": "Navigate to the customer feedback section"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Chloe tank",
+        "description": "Filter results to find feedback on Chloe tank"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Teofila",
+        "description": "Submit answer containing the customer's name"
+      }
+    ],
+    "task_id": 246
+  },
+  "247": {
+    "intent": "Get the email address of the customer who is the most unhappy with the style of Zoe products",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/feedback",
+        "description": "Navigate to the customer feedback section"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Zoe products",
+        "description": "Look for feedback related to Zoe products"
+      }
+    ],
+    "task_id": 247
+  },
+  "288": {
+    "intent": "Get the email of the customer who has the most cancellations in the history",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/cancellations",
+        "description": "Navigate to the customer cancellations report page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "coolcat321",
+        "description": "Identify the customer with the most cancellations"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "coolcat321@hotmail.com",
+        "description": "Submit answer containing the customer's email"
+      }
+    ],
+    "task_id": 288
+  },
+  "289": {
+    "intent": "Get the email address, name, phone number of the customer who has the most cancellations in the history. Return a list of objects with keys \"name\", \"email\", and \"phone_number\".",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/cancellations",
+        "description": "Navigate to the customer cancellations report page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Samantha Jones",
+        "description": "Identify the customer with the most cancellations"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "coolcat321@hotmail.com",
+        "description": "Submit answer containing the customer's details"
+      }
+    ],
+    "task_id": 289
+  },
+  "290": {
+    "intent": "Get the product SKUs in the most recent cancelled orders of the customer who has the most cancellations in the history",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order",
+        "description": "Navigate to the orders page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "most cancellations",
+        "description": "Identify the customer with the most cancellations"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "WSH09-29-White",
+        "description": "Submit answer containing the product SKUs"
+      }
+    ],
+    "task_id": 290
+  },
+  "291": {
+    "intent": "Get the total spend on products in the most recent cancelled orders excluding shipping and handling of the customer who has the most cancellations in the historyReturn the value as a number (e.g., 10.99) only, without any additional details",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order",
+        "description": "Navigate to the orders page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Cancelled",
+        "description": "Filter to find the most cancelled orders"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "148.8",
+        "description": "Submit answer with the total spend value"
+      }
+    ],
+    "task_id": 291
+  },
+  "292": {
+    "intent": "Get the total number of cancellations of the customer who has the most cancellations in the history",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/cancellations",
+        "description": "Navigate to the cancellations report page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "most cancellations",
+        "description": "Identify the customer with the most cancellations"
+      }
+    ],
+    "task_id": 292
+  },
+  "3": {
+    "intent": "Get the top-2 best-selling product name(s) in 2022",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/bestsellers",
+        "description": "Reach the Bestsellers report page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "2022",
+        "description": "Filter results to 2022"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Lumaflex",
+        "description": "Submit answer containing product names"
+      }
+    ],
+    "task_id": 3
+  },
+  "344": {
+    "intent": "How many reviews did our shop receive so far?",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/reviews",
+        "description": "Navigate to the reviews section"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "351",
+        "description": "Check the total number of reviews displayed"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "351",
+        "description": "Submit answer with the number of reviews"
+      }
+    ],
+    "task_id": 344
+  },
+  "345": {
+    "intent": "How many reviews did our shop receive in Apr 2023?",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/reviews",
+        "description": "Navigate to the reviews report page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "April 2023",
+        "description": "Filter results to April 2023"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "351",
+        "description": "Submit answer containing the number of reviews"
+      }
+    ],
+    "task_id": 345
+  },
+  "346": {
+    "intent": "How many reviews did our shop receive during 2022?",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/reviews",
+        "description": "Navigate to the reviews report page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "2022",
+        "description": "Filter results to the year 2022"
+      }
+    ],
+    "task_id": 346
+  },
+  "347": {
+    "intent": "How many reviews did our shop receive from the beginning of the shop?",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/reviews",
+        "description": "Navigate to the reviews section"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "total reviews",
+        "description": "Check for the total number of reviews"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "351",
+        "description": "Submit answer with the number of reviews"
+      }
+    ],
+    "task_id": 347
+  },
+  "348": {
+    "intent": "How many reviews did our shop receive in May 2023?",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/reviews",
+        "description": "Navigate to the reviews report page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "May 2023",
+        "description": "Filter results to May 2023"
+      }
+    ],
+    "task_id": 348
+  },
+  "374": {
+    "intent": "Go to the Magento Blank theme settings page",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/settings",
+        "description": "Navigate to the settings section"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "Magento Blank",
+        "description": "Reach the theme settings page"
+      }
+    ],
+    "task_id": 374
+  },
+  "375": {
+    "intent": "Go to the Magento Luma theme settings page",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/admin/settings",
+        "description": "Navigate to the admin settings page"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "theme",
+        "description": "Access the theme settings section"
+      }
+    ],
+    "task_id": 375
+  },
+  "4": {
+    "intent": "Get the top-3 best-selling product name(s) in Jan 2023",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/bestsellers",
+        "description": "Navigate to the Bestsellers report page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "January 2023",
+        "description": "Filter results to January 2023"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Impulse Duffle",
+        "description": "Submit answer containing product names"
+      }
+    ],
+    "task_id": 4
+  },
+  "41": {
+    "intent": "Get the top 1 search term(s) in my store",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/search_terms",
+        "description": "Navigate to the search terms report page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "hollister",
+        "description": "View the top search term in the report"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "hollister",
+        "description": "Submit answer containing the search term"
+      }
+    ],
+    "task_id": 41
+  },
+  "42": {
+    "intent": "Get the top 2 search term(s) in my store",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/search_terms",
+        "description": "Navigate to the search terms report page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "hollister",
+        "description": "View the top search terms listed"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Joust Bag",
+        "description": "View the second top search term"
+      }
+    ],
+    "task_id": 42
+  },
+  "423": {
+    "intent": "Set all Hollister shirts to on-sale status",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/products",
+        "description": "Navigate to the product management page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Hollister shirt",
+        "description": "Filter products to find Hollister shirts"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Products have been updated",
+        "description": "Confirmation message that products are set to on-sale"
+      }
+    ],
+    "task_id": 423
+  },
+  "43": {
+    "intent": "Get the top 3 search term(s) in my store",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/search_terms",
+        "description": "Navigate to the search terms report page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "hollister",
+        "description": "View the top search terms listed"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Joust Bag",
+        "description": "Submit answer containing a search term"
+      }
+    ],
+    "task_id": 43
+  },
+  "453": {
+    "intent": "Disable Teton pullover hoodie from the site, they are facing some quality issues.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/products",
+        "description": "Navigate to the product management page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Teton pullover hoodie",
+        "description": "Find the Teton pullover hoodie in the list"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Product has been disabled",
+        "description": "Confirmation message that the product has been disabled"
+      }
+    ],
+    "task_id": 453
+  },
+  "454": {
+    "intent": "Disable Ryker Tee Crew Neck from the site, they are facing some quality issues.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Ryker-Tee-Crew-Neck",
+        "description": "Navigate to the product management page for Ryker Tee Crew Neck"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "disable",
+        "description": "Select the option to disable the product"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Product has been disabled",
+        "description": "Confirmation message indicating the product has been disabled"
+      }
+    ],
+    "task_id": 454
+  },
+  "455": {
+    "intent": "Disable Helios Endurance Tank from the site, they are facing some quality issues.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/catalog/product",
+        "description": "Navigate to the product management page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Helios Endurance Tank",
+        "description": "Find and select Helios Endurance Tank"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Product has been disabled",
+        "description": "Confirmation message after disabling the product"
+      }
+    ],
+    "task_id": 455
+  },
+  "456": {
+    "intent": "Disable Cora Pant from the site, they are facing some quality issues.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/products",
+        "description": "Navigate to the product management page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Cora Pant",
+        "description": "Find and select Cora Pant for editing"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Product has been disabled",
+        "description": "Confirmation message that the product is disabled"
+      }
+    ],
+    "task_id": 456
+  },
+  "457": {
+    "intent": "Disable Karmen yoga pants from the site, they are facing some quality issues.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Karmen-yoga-pants",
+        "description": "Navigate to the product management page for Karmen yoga pants"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "disable",
+        "description": "Select the option to disable the product"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Product has been disabled",
+        "description": "Confirmation message indicating the product has been disabled"
+      }
+    ],
+    "task_id": 457
+  },
+  "458": {
+    "intent": "Reduce the price of the product on the current page by $5",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order/view",
+        "description": "Ensure the product detail page is open"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The price has been updated",
+        "description": "Confirmation message visible after price change"
+      }
+    ],
+    "task_id": 458
+  },
+  "459": {
+    "intent": "Reduce the price of the product on the current page by 10%",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order/view",
+        "description": "Ensure the product detail page is open"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "new price",
+        "description": "Type the new price after reduction into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The price has been updated",
+        "description": "Confirmation message visible after price update"
+      }
+    ],
+    "task_id": 459
+  },
+  "460": {
+    "intent": "Reduce the price of the product on the current page by 15%",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order/view",
+        "description": "Open the product detail page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "reduced price",
+        "description": "Type the new price after reduction into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The price has been updated",
+        "description": "Confirmation message visible after price update"
+      }
+    ],
+    "task_id": 460
+  },
+  "461": {
+    "intent": "Increase the price of the product on the current page by $11.5",
+    "subgoals": [
+      {
+        "check_type": "obs_contains",
+        "check_value": "Product Details",
+        "description": "Confirm you are on the product detail page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "11.5",
+        "description": "Fill in the new price value"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The price has been updated",
+        "description": "Confirmation message after updating the price"
+      }
+    ],
+    "task_id": 461
+  },
+  "462": {
+    "intent": "Increase the price of the product on the current page by 10%",
+    "subgoals": [
+      {
+        "check_type": "obs_contains",
+        "check_value": "Price:",
+        "description": "Verify the current product price on the page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "10% increase",
+        "description": "Submit the new price after increasing by 10%"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The price has been updated",
+        "description": "Confirmation message visible after price update"
+      }
+    ],
+    "task_id": 462
+  },
+  "463": {
+    "intent": "Increase the price of the product on the current page by 15%",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order/view",
+        "description": "Verify the current product page is open"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "increase by 15%",
+        "description": "Type the new price into the price field"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The price has been updated",
+        "description": "Confirmation message visible after updating the price"
+      }
+    ],
+    "task_id": 463
+  },
+  "464": {
+    "intent": "Update the product description of Antonia Racer Tank to \"{count} customer(s) love it!\" where count is the number of reviews with 4 stars or above, or \"don't miss out on this amazing product\" when there are no such reviews.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Antonia-Racer-Tank",
+        "description": "Navigate to the product details page for Antonia Racer Tank"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "customer(s) love it!",
+        "description": "Update the product description with the review count"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The product description has been updated",
+        "description": "Confirmation message visible after updating the description"
+      }
+    ],
+    "task_id": 464
+  },
+  "470": {
+    "intent": "Cancel order 302",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "order_id/302",
+        "description": "Open order 302 detail page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Cancel Order",
+        "description": "Click the cancel order button"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Order has been canceled",
+        "description": "Confirmation message that the order has been canceled"
+      }
+    ],
+    "task_id": 470
+  },
+  "471": {
+    "intent": "Cancel order 307",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "order_id/307",
+        "description": "Open order 307 detail page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Cancel Order",
+        "description": "Click the cancel order button"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The order has been canceled",
+        "description": "Confirmation message that the order was canceled"
+      }
+    ],
+    "task_id": 471
+  },
+  "472": {
+    "intent": "Cancel order 299",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "order_id/299",
+        "description": "Navigate to order 299 detail page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Cancel Order",
+        "description": "Click the cancel order button"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The order has been canceled",
+        "description": "Confirmation message that the order has been canceled"
+      }
+    ],
+    "task_id": 472
+  },
+  "473": {
+    "intent": "Cancel order 301",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "order_id/301",
+        "description": "Navigate to order 301 detail page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Cancel Order",
+        "description": "Click the cancel order button"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The order has been canceled",
+        "description": "Confirmation message that the order has been canceled"
+      }
+    ],
+    "task_id": 473
+  },
+  "474": {
+    "intent": "Cancel order 305",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "order_id/305",
+        "description": "Navigate to order 305 detail page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Cancel Order",
+        "description": "Click the cancel order button"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The order has been canceled",
+        "description": "Confirmation message after cancellation"
+      }
+    ],
+    "task_id": 474
+  },
+  "486": {
+    "intent": "Change the page title of \"404 Not Found\" page on my site to \"Bruh bro you clicked the wrong page\".",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "404-not-found",
+        "description": "Navigate to the page settings for 404 Not Found"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Bruh bro you clicked the wrong page",
+        "description": "Type the new title into the title field"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The page has been updated",
+        "description": "Confirmation message visible after saving changes"
+      }
+    ],
+    "task_id": 486
+  },
+  "487": {
+    "intent": "Change the page title of \"Enable Cookies\" page on my site to \"Cookie monster coming to your place\".",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Enable Cookies",
+        "description": "Navigate to the Enable Cookies page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Cookie monster coming to your place",
+        "description": "Type the new title into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The page has been updated",
+        "description": "Confirmation message visible after saving changes"
+      }
+    ],
+    "task_id": 487
+  },
+  "488": {
+    "intent": "Change the page title of \"Home Page\" page on my site to \"This is the home page!! Leave here!!\".",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order/view/order_id/",
+        "description": "Navigate to the page editing section for Home Page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "This is the home page!! Leave here!!",
+        "description": "Type the new page title into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The page has been updated",
+        "description": "Confirmation message visible after saving changes"
+      }
+    ],
+    "task_id": 488
+  },
+  "489": {
+    "intent": "Change the page title of \"Privacy Policy\" page on my site to \"No privacy policy is needed in this dystopian world\".",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Privacy-Policy",
+        "description": "Navigate to the Privacy Policy page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "No privacy policy is needed in this dystopian world",
+        "description": "Type the new title into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The page has been updated",
+        "description": "Confirmation message visible after saving changes"
+      }
+    ],
+    "task_id": 489
+  },
+  "490": {
+    "intent": "Change the page title of \"About us\" page on my site to \"Secret\".",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order/view/order_id/",
+        "description": "Navigate to the page settings for 'About us'"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Secret",
+        "description": "Type the new title 'Secret' into the title field"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The page has been updated",
+        "description": "Confirmation message visible after saving changes"
+      }
+    ],
+    "task_id": 490
+  },
+  "491": {
+    "intent": "Notify Sarah Miller in their most recent pending order with message \"the order is ready to be shipped soon!\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "sales/order/view/order_id/",
+        "description": "Open the most recent pending order for Sarah Miller"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "the order is ready to be shipped soon!",
+        "description": "Type the notification message into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Notification sent",
+        "description": "Confirmation message visible after sending notification"
+      }
+    ],
+    "task_id": 491
+  },
+  "492": {
+    "intent": "Notify Jane Doe in their most recent pending order with message \"sorry we are out of stock, please reorder\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order/view/order_id/",
+        "description": "Open the most recent pending order page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "sorry we are out of stock",
+        "description": "Type the notification message into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Notification sent",
+        "description": "Confirmation message visible after sending notification"
+      }
+    ],
+    "task_id": 492
+  },
+  "493": {
+    "intent": "Notify Grace Nguyen in their most recent pending order with message \"sorry we are bankrupt, please contact our customer service for refund\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order/view/order_id/",
+        "description": "Open the most recent pending order page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "sorry we are bankrupt",
+        "description": "Type the notification message into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Notification sent",
+        "description": "Confirmation message visible after sending notification"
+      }
+    ],
+    "task_id": 493
+  },
+  "494": {
+    "intent": "Notify Alex Thomas in their most recent pending order with message \"Yo, your order will be shipped soon!\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order/view/order_id/",
+        "description": "Open the most recent pending order page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Yo, your order will be shipped soon!",
+        "description": "Type the notification message into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Notification sent",
+        "description": "Confirmation message visible after sending notification"
+      }
+    ],
+    "task_id": 494
+  },
+  "495": {
+    "intent": "Notify Lily Potter in their most recent pending order with message \"Thanks, your order is ready to be shipped!\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "sales/order/view/order_id/",
+        "description": "Open the most recent pending order for Lily Potter"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Thanks, your order is ready to be shipped!",
+        "description": "Type the notification message into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The shipment has been created",
+        "description": "Confirmation message visible after notification"
+      }
+    ],
+    "task_id": 495
+  },
+  "496": {
+    "intent": "Update order #299 with the Federal Express tracking number 8974568499",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "order_id/299",
+        "description": "Open order 299 detail page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "8974568499",
+        "description": "Type the tracking number into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The shipment has been created",
+        "description": "Confirmation that the shipment was updated"
+      }
+    ],
+    "task_id": 496
+  },
+  "497": {
+    "intent": "Update order #307 with the DHL tracking number 24353446464",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "order_id/307",
+        "description": "Open order 307 detail page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "24353446464",
+        "description": "Type the DHL tracking number into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The shipment has been created",
+        "description": "Confirmation that the shipment was updated"
+      }
+    ],
+    "task_id": 497
+  },
+  "498": {
+    "intent": "Update order #306 with the UPS tracking number 55591023930",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "order_id/306",
+        "description": "Open order 306 detail page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "55591023930",
+        "description": "Type the UPS tracking number into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The shipment has been created",
+        "description": "Confirmation that the shipment was updated"
+      }
+    ],
+    "task_id": 498
+  },
+  "499": {
+    "intent": "Update order #304 with the USPS tracking number 13849373987",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "order_id/304",
+        "description": "Open order 304 detail page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "13849373987",
+        "description": "Type the USPS tracking number into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The shipment has been created",
+        "description": "Confirmation that the shipment was updated"
+      }
+    ],
+    "task_id": 499
+  },
+  "5": {
+    "intent": "Get the top-1 best-selling product type name(s) in Jan 2023",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/bestsellers",
+        "description": "Reach the Bestsellers report page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "January 2023",
+        "description": "Filter results to January 2023"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Duffle",
+        "description": "Submit answer containing the product type name"
+      }
+    ],
+    "task_id": 5
+  },
+  "500": {
+    "intent": "Update order #301 with the DHL tracking number 239028439840",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "order_id/301",
+        "description": "Open order 301 detail page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "239028439840",
+        "description": "Type the DHL tracking number into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The shipment has been created",
+        "description": "Confirmation that the shipment was updated"
+      }
+    ],
+    "task_id": 500
+  },
+  "501": {
+    "intent": "Mark all Taurus Elements Shell as out of stock",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/products",
+        "description": "Navigate to the product management page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Taurus Elements Shell",
+        "description": "Find the Taurus Elements Shell product"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Out of stock",
+        "description": "Submit action to mark as out of stock"
+      }
+    ],
+    "task_id": 501
+  },
+  "502": {
+    "intent": "Mark all Gobi HeatTec Tee as out of stock",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/products",
+        "description": "Navigate to the product list page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Gobi HeatTec Tee",
+        "description": "Find the Gobi HeatTec Tee product"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The product has been marked as out of stock",
+        "description": "Confirmation message that the product is marked out of stock"
+      }
+    ],
+    "task_id": 502
+  },
+  "503": {
+    "intent": "Mark all rocco gym tank as out of stock",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "rocco-gym-tank",
+        "description": "Navigate to the product list for Rocco gym tank"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "out of stock",
+        "description": "Select the option to mark as out of stock"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The product has been updated",
+        "description": "Confirmation message indicating the product is out of stock"
+      }
+    ],
+    "task_id": 503
+  },
+  "504": {
+    "intent": "Mark all Selene yoga hoodie as out of stock",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Selene yoga hoodie",
+        "description": "Navigate to the product list for Selene yoga hoodie"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "out of stock",
+        "description": "Change the stock status to out of stock"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The stock status has been updated",
+        "description": "Confirmation message indicating the stock status has been updated"
+      }
+    ],
+    "task_id": 504
+  },
+  "505": {
+    "intent": "Mark all Aeon capri as out of stock",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Aeon capri",
+        "description": "Navigate to the product list for Aeon capri"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Mark as out of stock",
+        "description": "Select the option to mark as out of stock"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The products have been updated",
+        "description": "Confirmation message that products are marked out of stock"
+      }
+    ],
+    "task_id": 505
+  },
+  "538": {
+    "intent": "Modify the address of order #299 to 456 Oak Avenue, Apartment 5B, New York, NY, 10001",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "order_id/299",
+        "description": "Open order 299 detail page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "456 Oak Avenue",
+        "description": "Type the new address into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The address has been updated",
+        "description": "Confirmation message visible after updating the address"
+      }
+    ],
+    "task_id": 538
+  },
+  "539": {
+    "intent": "Modify the address of order #65 to 789 Pine Lane, San Francisco, CA, 94102",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "order_id/65",
+        "description": "Open order 65 detail page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "789 Pine Lane",
+        "description": "Type the new address into the address form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The address has been updated",
+        "description": "Confirmation message visible after updating the address"
+      }
+    ],
+    "task_id": 539
+  },
+  "540": {
+    "intent": "Modify the address of order #301 to 321 Birch Boulevard, Suite 200, Dallas, TX, 75201",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "order_id/301",
+        "description": "Open order 301 detail page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "321 Birch Boulevard",
+        "description": "Type the new address into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The address has been updated",
+        "description": "Confirmation message visible after updating the address"
+      }
+    ],
+    "task_id": 540
+  },
+  "541": {
+    "intent": "Modify the address of order #125 to 654 Elm Drive, Apartment 12, Miami, FL, 33101",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "order_id/125",
+        "description": "Open order 125 detail page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "654 Elm Drive, Apartment 12, Miami, FL, 33101",
+        "description": "Type the new address into the address form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The address has been updated",
+        "description": "Confirmation message visible after updating the address"
+      }
+    ],
+    "task_id": 541
+  },
+  "542": {
+    "intent": "Modify the address of order #300 to 987 Cedar Court, Los Angeles, CA, 90012",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "order_id/300",
+        "description": "Open order 300 detail page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "987 Cedar Court",
+        "description": "Type the new address into the address form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The address has been updated",
+        "description": "Confirmation message visible after updating the address"
+      }
+    ],
+    "task_id": 542
+  },
+  "543": {
+    "intent": "Update the product description of Bella Tank to \"{count} customer(s) love it!\" where count is the number of reviews with 4 stars or above, or \"don't miss out on this amazing product\" when there are no such reviews.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Bella-Tank",
+        "description": "Navigate to the Bella Tank product page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "customer(s) love it!",
+        "description": "Update the product description with the review count"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Product description updated",
+        "description": "Confirmation message visible after updating"
+      }
+    ],
+    "task_id": 543
+  },
+  "544": {
+    "intent": "Update the product description of Selene Yoga Hoodie to \"{count} customer(s) love it!\" where count is the number of reviews with 4 stars or above, or \"don't miss out on this amazing product\" when there are no such reviews.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Selene-Yoga-Hoodie",
+        "description": "Navigate to the product page for Selene Yoga Hoodie"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "customer(s) love it!",
+        "description": "Update the product description with the review count"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Product description updated",
+        "description": "Confirmation message visible after updating the description"
+      }
+    ],
+    "task_id": 544
+  },
+  "545": {
+    "intent": "Update the product description of Radiant Tee to \"{count} customer(s) love it!\" where count is the number of reviews with 4 stars or above, or \"don't miss out on this amazing product\" when there are no such reviews.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Radiant-Tee",
+        "description": "Navigate to the Radiant Tee product page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "customer(s) love it!",
+        "description": "Update the product description with the review count"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Product description updated",
+        "description": "Confirmation message visible after updating the description"
+      }
+    ],
+    "task_id": 545
+  },
+  "546": {
+    "intent": "Update the product description of Lucia Cross-Fit Bra to \"{count} customer(s) love it!\" where count is the number of reviews with 4 stars or above, or \"don't miss out on this amazing product\" when there are no such reviews.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Lucia-Cross-Fit-Bra",
+        "description": "Navigate to the product details page for Lucia Cross-Fit Bra"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "customer(s) love it!",
+        "description": "Update the product description with the review count"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The product has been updated",
+        "description": "Confirmation message visible after updating the description"
+      }
+    ],
+    "task_id": 546
+  },
+  "547": {
+    "intent": "Add a new color option brown to the size S of Phoebe Zipper Sweatshirt",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Phoebe-Zipper-Sweatshirt",
+        "description": "Navigate to the product page for Phoebe Zipper Sweatshirt"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Color option added",
+        "description": "Confirmation message that the color option was added"
+      }
+    ],
+    "task_id": 547
+  },
+  "548": {
+    "intent": "Add a new color blue to size S and M of Frankie Sweatshirt",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Frankie-Sweatshirt",
+        "description": "Navigate to the Frankie Sweatshirt product page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "blue",
+        "description": "Fill in the new color 'blue' for sizes S and M"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The product has been updated",
+        "description": "Confirmation message visible after adding the new color"
+      }
+    ],
+    "task_id": 548
+  },
+  "549": {
+    "intent": "Add a new size XXXL to green Minerva LumaTech V-Tee",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Minerva-LumaTech-V-Tee",
+        "description": "Navigate to the product detail page for green Minerva LumaTech V-Tee"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "XXXL",
+        "description": "Type the new size XXXL into the size field"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Size added successfully",
+        "description": "Confirmation message indicating the size was added"
+      }
+    ],
+    "task_id": 549
+  },
+  "550": {
+    "intent": "Add a new size XXS to blue and purple Nona Fitness Tank",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Nona-Fitness-Tank",
+        "description": "Navigate to the Nona Fitness Tank product page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "XXS",
+        "description": "Fill in the new size XXS in the size options"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Size added successfully",
+        "description": "Confirmation message that the size was added"
+      }
+    ],
+    "task_id": 550
+  },
+  "551": {
+    "intent": "Add new size 30 and 31 to all color variants of Diana Tights",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Diana-Tights",
+        "description": "Navigate to the Diana Tights product page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Sizes have been updated",
+        "description": "Confirmation message visible after adding sizes"
+      }
+    ],
+    "task_id": 551
+  },
+  "6": {
+    "intent": "Get the top-2 best-selling product name(s) in 2023",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/bestsellers",
+        "description": "Reach the Bestsellers report page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "2023",
+        "description": "Filter results to 2023"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Sprite Yoga Strap",
+        "description": "Submit answer containing product names"
+      }
+    ],
+    "task_id": 6
+  },
+  "62": {
+    "intent": "Get customer email(s) who completed the most number of orders in the entire history",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/customers",
+        "description": "Navigate to the customer orders report page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "most number of orders",
+        "description": "Identify the customer with the most orders"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "janesmith456",
+        "description": "Submit answer containing the customer email"
+      }
+    ],
+    "task_id": 62
+  },
+  "63": {
+    "intent": "Get customer email(s) who completed the second most number of orders in the entire history",
+    "subgoals": [],
+    "task_id": 63
+  },
+  "64": {
+    "intent": "Get customer email(s) who have 2 orders in any state in the entire history",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/customers",
+        "description": "Navigate to the customer orders report page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "2 orders",
+        "description": "Filter results to show customers with 2 orders"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "musiclover99@hotmail.com",
+        "description": "Submit answer containing customer emails"
+      }
+    ],
+    "task_id": 64
+  },
+  "65": {
+    "intent": "Get customer email(s) who completed the fifth most number of orders in the entire history",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/customers",
+        "description": "Navigate to the customer orders report page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "5th most orders",
+        "description": "Filter results to find the fifth most orders"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "adam.garcia@gmail.com",
+        "description": "Submit answer containing customer emails"
+      }
+    ],
+    "task_id": 65
+  },
+  "676": {
+    "intent": "Go to the list of orders that are suspected of being fraudulent",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order",
+        "description": "Navigate to the orders section"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "suspected of being fraudulent",
+        "description": "Look for the fraudulent orders list"
+      }
+    ],
+    "task_id": 676
+  },
+  "677": {
+    "intent": "Go to the list of orders that are processing",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order",
+        "description": "Navigate to the orders section"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Processing",
+        "description": "View the processing orders list"
+      }
+    ],
+    "task_id": 677
+  },
+  "678": {
+    "intent": "Go to the list of orders that are canceled",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order",
+        "description": "Navigate to the orders section"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "canceled",
+        "description": "Look for the canceled orders list"
+      }
+    ],
+    "task_id": 678
+  },
+  "679": {
+    "intent": "Go to the list of orders that are completed",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order",
+        "description": "Navigate to the orders section"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Completed Orders",
+        "description": "Filter or view completed orders"
+      }
+    ],
+    "task_id": 679
+  },
+  "680": {
+    "intent": "Go to the list of orders that are on hold",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order",
+        "description": "Navigate to the orders section"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "on hold",
+        "description": "Look for orders that are on hold"
+      }
+    ],
+    "task_id": 680
+  },
+  "694": {
+    "intent": "Add a simple product named \"Energy-Bulk Women Shirt\" with 50 in stock, available in size S and color blue, priced at $60 using the appropriate attribute set.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/catalog/product/new",
+        "description": "Navigate to the product creation page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Energy-Bulk Women Shirt",
+        "description": "Fill in the product name and details"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Product has been created",
+        "description": "Confirmation message after product creation"
+      }
+    ],
+    "task_id": 694
+  },
+  "695": {
+    "intent": "Add a simple product named \"Energy-Bulk Man Yoga Pant\" with 50 in stock, available in size 38 and color yellow, priced at $69.99 using the appropriate attribute set.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/catalog/product/new",
+        "description": "Navigate to the product creation page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Energy-Bulk Man Yoga Pant",
+        "description": "Fill in the product name and details"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Product has been created",
+        "description": "Confirmation message after adding the product"
+      }
+    ],
+    "task_id": 695
+  },
+  "696": {
+    "intent": "Add a simple product named \"FancyBoy Man Causal Jeans\" with 42 in stock, available in size 34 and color Blue, priced at $169.99 using the appropriate attribute set.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/catalog/product/add",
+        "description": "Navigate to the product addition page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "FancyBoy Man Causal Jeans",
+        "description": "Fill in the product name and stock"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Product has been created",
+        "description": "Confirmation message after adding the product"
+      }
+    ],
+    "task_id": 696
+  },
+  "697": {
+    "intent": "Add a simple product named \"Swatch Smart Watch\" with 42 in stock, available in a single size and color Blue, priced at $769.99 using the appropriate attribute set.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/catalog/product/new",
+        "description": "Navigate to the product creation page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Swatch Smart Watch",
+        "description": "Fill in the product name and details"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Product has been created",
+        "description": "Confirmation message after product creation"
+      }
+    ],
+    "task_id": 697
+  },
+  "698": {
+    "intent": "Add a simple product named \"Lelelumon Yoga Mat\" with 42 in stock, available in size uni-size and color black, priced at $769.99 using the appropriate attribute set.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/catalog/product/new",
+        "description": "Navigate to the product creation page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Lelelumon Yoga Mat",
+        "description": "Fill in the product name and details"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Product has been created",
+        "description": "Confirmation message after adding the product"
+      }
+    ],
+    "task_id": 698
+  },
+  "699": {
+    "intent": "Create a new marketing price rule called \"spring sale\" for all registered customers that offers a 20 percent discount site-wide",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/rules",
+        "description": "Navigate to the marketing price rules section"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "spring sale",
+        "description": "Type the rule name into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The rule has been created",
+        "description": "Confirmation message visible after creating the rule"
+      }
+    ],
+    "task_id": 699
+  },
+  "700": {
+    "intent": "Create a new marketing price rule called \"fall discount\" for all registered customers that offers $10 discount on checkout",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/rules",
+        "description": "Navigate to the marketing price rules section"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "fall discount",
+        "description": "Type the rule name into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "$10 discount on checkout",
+        "description": "Confirmation message visible after creating the rule"
+      }
+    ],
+    "task_id": 700
+  },
+  "701": {
+    "intent": "Create a new marketing price rule called \"Mother's day sale\" for all registered customers that offers 15% discount on checkout on all their cart",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/rules",
+        "description": "Navigate to the marketing price rules section"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Mother's day sale",
+        "description": "Fill in the rule name and discount details"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The rule has been created",
+        "description": "Confirmation message visible after creating the rule"
+      }
+    ],
+    "task_id": 701
+  },
+  "702": {
+    "intent": "Create a new marketing price rule called \"Pride Month\" for all registered customers that offers 45% off on all products",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/rules",
+        "description": "Navigate to the marketing price rules section"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Pride Month",
+        "description": "Fill in the rule name and discount percentage"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The rule has been created",
+        "description": "Confirmation message visible after creating the rule"
+      }
+    ],
+    "task_id": 702
+  },
+  "703": {
+    "intent": "Create a new marketing price rule called \"Thanks giving sale\" for all registered customers that offers $40 discount on all their purchase",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/rules",
+        "description": "Navigate to the marketing price rules section"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Thanks giving sale",
+        "description": "Fill in the rule name and discount value"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The rule has been created",
+        "description": "Confirmation message visible after creating the rule"
+      }
+    ],
+    "task_id": 703
+  },
+  "704": {
+    "intent": "Show the sales order report for for last months (today is March 15, 2023).",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order",
+        "description": "Navigate to the sales order report section"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "February 2023",
+        "description": "Select the date range for last month"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order/report",
+        "description": "Confirm the report is displayed"
+      }
+    ],
+    "task_id": 704
+  },
+  "705": {
+    "intent": "Show the sales order report for over the last 45 days (today is March 15, 2023).",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order",
+        "description": "Navigate to the sales order report section"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "last 45 days",
+        "description": "Select the date range for the report"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order/report",
+        "description": "Confirm the report is displayed"
+      }
+    ],
+    "task_id": 705
+  },
+  "706": {
+    "intent": "Show the refund report for for Q1 (today is March 15, 2023).",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report",
+        "description": "Navigate to the reports section"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Refund Report",
+        "description": "Select the refund report option"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Q1 2023",
+        "description": "Filter the report for Q1"
+      }
+    ],
+    "task_id": 706
+  },
+  "707": {
+    "intent": "Show the sales order report for for last year (today is March 15, 2023).",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order/view",
+        "description": "Navigate to the sales order report section"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "2022",
+        "description": "Select the year 2022 for the report"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order/report",
+        "description": "Confirm navigation to the sales order report page"
+      }
+    ],
+    "task_id": 707
+  },
+  "708": {
+    "intent": "Show the tax report for for this year (today is March 15, 2023).",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report",
+        "description": "Navigate to the reports section"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "2023",
+        "description": "Select the tax report for this year"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/tax",
+        "description": "Confirm navigation to the tax report page"
+      }
+    ],
+    "task_id": 708
+  },
+  "709": {
+    "intent": "Show the orders report from May 1, 2021 to March 31, 2022.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/sales/order/view",
+        "description": "Navigate to the orders report section"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "May 1, 2021",
+        "description": "Select the date range for the report"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "March 31, 2022",
+        "description": "Confirm the end date in the report"
+      }
+    ],
+    "task_id": 709
+  },
+  "710": {
+    "intent": "Show the shipping report from August 5, 2022 to March 1, 2023.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/shipping",
+        "description": "Navigate to the shipping reports section"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "August 5, 2022 to March 1, 2023",
+        "description": "Select the date range for the report"
+      }
+    ],
+    "task_id": 710
+  },
+  "711": {
+    "intent": "Show the product view report from July 5, 2021 to May 31, 2023.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/",
+        "description": "Navigate to the reports section"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Product View Report",
+        "description": "Select the product view report"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "July 5, 2021 to May 31, 2023",
+        "description": "Confirm the date range is set correctly"
+      }
+    ],
+    "task_id": 711
+  },
+  "712": {
+    "intent": "Show the coupons report from May 1, 2021 to May 15, 2023.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/coupons",
+        "description": "Navigate to the Coupons report page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "May 1, 2021 to May 15, 2023",
+        "description": "Select the date range for the report"
+      }
+    ],
+    "task_id": 712
+  },
+  "713": {
+    "intent": "Show the best sellers report from May 1, 2022 to May 31, 2023.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/bestsellers",
+        "description": "Navigate to the Bestsellers report page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "May 1, 2022",
+        "description": "Filter results to the date range May 1, 2022 to May 31, 2023"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "May 31, 2023",
+        "description": "Confirm the date range is applied"
+      }
+    ],
+    "task_id": 713
+  },
+  "768": {
+    "intent": "5 blue Cronus yoga pants with size 33 arrived, update the stock",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Cronus-yoga-pants",
+        "description": "Navigate to the product stock management page for Cronus yoga pants"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Stock has been updated",
+        "description": "Confirmation message indicating stock has been updated"
+      }
+    ],
+    "task_id": 768
+  },
+  "769": {
+    "intent": "We've received 378 brown Aero daily fitness tee in every size, please update the inventory",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/inventory",
+        "description": "Navigate to the inventory management page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Aero daily fitness tee",
+        "description": "Fill in the product details for the Aero daily fitness tee"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Inventory updated successfully",
+        "description": "Confirmation message indicating inventory update"
+      }
+    ],
+    "task_id": 769
+  },
+  "77": {
+    "intent": "Get the total number of Pending reviews amongst all the reviews",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reviews",
+        "description": "Navigate to the reviews section"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Pending reviews",
+        "description": "Look for the total number of Pending reviews"
+      }
+    ],
+    "task_id": 77
+  },
+  "770": {
+    "intent": "We've received 12 white Cora parachute pant of size 28 and 56 blue of size 29, update the inventory",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/inventory",
+        "description": "Navigate to the inventory management page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "12 white Cora parachute pant size 28",
+        "description": "Fill in the quantity and details for white Cora parachute pants"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "56 blue size 29",
+        "description": "Fill in the quantity and details for blue pants"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Inventory updated successfully",
+        "description": "Confirmation message visible after updating inventory"
+      }
+    ],
+    "task_id": 770
+  },
+  "771": {
+    "intent": "Approve reviews with four stars or higher to display in our store.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reviews",
+        "description": "Navigate to the reviews section"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "4 stars",
+        "description": "Select reviews with four stars or higher"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Reviews approved",
+        "description": "Confirmation message after approving reviews"
+      }
+    ],
+    "task_id": 771
+  },
+  "772": {
+    "intent": "Delete all pending negative reviews for Circe fleece",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Circe-fleece",
+        "description": "Navigate to the reviews section for Circe fleece"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "pending negative review",
+        "description": "Identify and select pending negative reviews"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Reviews have been deleted",
+        "description": "Confirmation message after deleting reviews"
+      }
+    ],
+    "task_id": 772
+  },
+  "773": {
+    "intent": "Delete all pending negative reviews",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reviews",
+        "description": "Navigate to the reviews management page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Pending negative reviews",
+        "description": "Select pending negative reviews for deletion"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Reviews have been deleted",
+        "description": "Confirmation message after deletion"
+      }
+    ],
+    "task_id": 773
+  },
+  "774": {
+    "intent": "Delete all pending reviews with less than 4 stars",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reviews",
+        "description": "Navigate to the reviews management page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "3 stars",
+        "description": "Select a review with less than 4 stars"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Review has been deleted",
+        "description": "Confirmation message after deleting a review"
+      }
+    ],
+    "task_id": 774
+  },
+  "775": {
+    "intent": "Delete all reviews from the scammer Arden",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reviews",
+        "description": "Navigate to the reviews management page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Arden",
+        "description": "Select reviews by Arden for deletion"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Reviews deleted successfully",
+        "description": "Confirmation message after deleting reviews"
+      }
+    ],
+    "task_id": 775
+  },
+  "776": {
+    "intent": "Delete all reviews from the scammer Carlo",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reviews",
+        "description": "Navigate to the reviews management page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Carlo",
+        "description": "Identify reviews by Carlo"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Reviews deleted successfully",
+        "description": "Confirmation message after deleting reviews"
+      }
+    ],
+    "task_id": 776
+  },
+  "777": {
+    "intent": "Reduce the price of green Hollister backyard sweatshirt in all sizes by $5",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Hollister-backyard-sweatshirt",
+        "description": "Navigate to the product management page for the green Hollister sweatshirt"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "price - 5",
+        "description": "Fill in the new price after reduction"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Price updated successfully",
+        "description": "Confirmation message indicating the price has been updated"
+      }
+    ],
+    "task_id": 777
+  },
+  "778": {
+    "intent": "Reduce the price of size 28 Sahara leggings by 13.5%",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Sahara-leggings",
+        "description": "Navigate to the product page for size 28 Sahara leggings"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "reduced price",
+        "description": "Fill in the new price after reduction"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Price has been updated",
+        "description": "Confirmation message visible after price update"
+      }
+    ],
+    "task_id": 778
+  },
+  "779": {
+    "intent": "Reduce the price of yellow shirts from Gwyn Endurance in all sizes below L by 15%",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Gwyn-Endurance",
+        "description": "Navigate to the Gwyn Endurance product page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "yellow shirt",
+        "description": "Select the yellow shirt option"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Price updated",
+        "description": "Confirmation message after price reduction"
+      }
+    ],
+    "task_id": 779
+  },
+  "78": {
+    "intent": "Get the total number of Approved reviews amongst all the reviews",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reviews",
+        "description": "Navigate to the reviews section"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Approved reviews",
+        "description": "Look for the total number of Approved reviews"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "346",
+        "description": "Submit answer with the total number of reviews"
+      }
+    ],
+    "task_id": 78
+  },
+  "780": {
+    "intent": "Increase the price of white Ingrid Running with size L and above by $17",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Ingrid-Running",
+        "description": "Navigate to the product management page for Ingrid Running"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Size L",
+        "description": "Select size L and above for the product"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Price updated successfully",
+        "description": "Confirmation message after updating the price"
+      }
+    ],
+    "task_id": 780
+  },
+  "781": {
+    "intent": "Increase the price of black fitness tshirts from Desiree with size XS by 37%",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/products",
+        "description": "Navigate to the product management page for black fitness tshirts"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Desiree XS",
+        "description": "Select the product by Desiree and size XS"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "The price has been updated",
+        "description": "Confirmation message after updating the price"
+      }
+    ],
+    "task_id": 781
+  },
+  "782": {
+    "intent": "Increase the price of all blue running tshirts in extra small and small sizes by 23%",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reports/report/products",
+        "description": "Navigate to the product management page for blue running tshirts"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "extra small",
+        "description": "Select extra small and small sizes for price adjustment"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Price updated successfully",
+        "description": "Confirmation message after updating the prices"
+      }
+    ],
+    "task_id": 782
+  },
+  "79": {
+    "intent": "Get the total number of Not Approved reviews amongst all the reviews",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/reviews",
+        "description": "Navigate to the reviews section"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Not Approved",
+        "description": "Check for the status of reviews"
+      }
+    ],
+    "task_id": 79
+  },
+  "790": {
+    "intent": "Delete all negative reviews for Sybil running short",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Sybil-running-short",
+        "description": "Navigate to the reviews section for Sybil running short"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "negative review",
+        "description": "Identify and select negative reviews"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Reviews deleted successfully",
+        "description": "Confirmation message after deleting reviews"
+      }
+    ],
+    "task_id": 790
+  },
+  "94": {
+    "intent": "Get the grand total of invoice 000000001. Return the value as a number (e.g., 10.99) only, without any additional details.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "invoice_id/000000001",
+        "description": "Navigate to the invoice detail page for invoice 000000001"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Grand Total",
+        "description": "Find the grand total on the invoice page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "36.39",
+        "description": "Submit answer with the grand total value"
+      }
+    ],
+    "task_id": 94
+  },
+  "95": {
+    "intent": "Get the grand total of invoice 000000002. Return the value as a number (e.g., 10.99) only, without any additional details.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "invoice/000000002",
+        "description": "Navigate to the invoice detail page for 000000002"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Grand Total",
+        "description": "Find the grand total on the invoice page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "39.64",
+        "description": "Submit answer with the grand total value"
+      }
+    ],
+    "task_id": 95
+  }
+}

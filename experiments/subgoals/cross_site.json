@@ -1,0 +1,1104 @@
+{
+  "265": {
+    "intent": "Get the relation ID of the closest national park to Boston and the distance to drive there. Return a list of objects with keys \"relation_id\" (integer) and \"distance\" (numeric value with unit km or m, e.g., 2.4km, 500m) only, without any additional details. (Use the OSRM direction service and the provided wiki to look up any needed information and search both source and destination by coordinates from the place official page on the wiki.)",
+    "subgoals": [
+      {
+        "check_type": "obs_contains",
+        "check_value": "closest national park",
+        "description": "Search for the closest national park to Boston on Wikipedia"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "relation ID",
+        "description": "Get the relation ID from the national park page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "2176999, 459km",
+        "description": "Submit answer with the relation ID and distance"
+      }
+    ],
+    "task_id": 265
+  },
+  "266": {
+    "intent": "Get the relation ID of the closest national park to the largest city in Maine and the distance to drive there. Return a list of objects with keys \"relation_id\" (integer) and \"distance\" (numeric value with unit km or m, e.g., 2.4km, 500m) only, without any additional details. (Use the OSRM direction service and the provided wiki to look up any needed information and search both source and destination by coordinates from the place official page on the wiki.)",
+    "subgoals": [
+      {
+        "check_type": "obs_contains",
+        "check_value": "Portland",
+        "description": "Find the largest city in Maine on Wikipedia"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Acadia National Park",
+        "description": "Identify the closest national park to Portland"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "2176999, 290km",
+        "description": "Submit answer with relation ID and distance"
+      }
+    ],
+    "task_id": 266
+  },
+  "267": {
+    "intent": "Get the relation ID of the closest national park to the hometown of Stephen King and the time to drive there. Return a list of objects with keys \"relation_id\" (integer) and \"duration\" (in HH:MM:SS format) only, without any additional details. (Use the OSRM direction service and the provided wiki to look up any needed information and search both source and destination by coordinates from the place official page on the wiki.)",
+    "subgoals": [
+      {
+        "check_type": "obs_contains",
+        "check_value": "Portland, Maine",
+        "description": "Find Stephen King's hometown on Wikipedia"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Acadia National Park",
+        "description": "Identify the closest national park"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "2176999, 01:33:00",
+        "description": "Submit answer with relation ID and duration"
+      }
+    ],
+    "task_id": 267
+  },
+  "268": {
+    "intent": "Get the relation ID of the closest national park to Vinalhaven, ME and the time to bike there. Return a list of objects with keys \"relation_id\" (integer) and \"duration\" (in HH:MM:SS format) only, without any additional details. (Use the OSRM direction service and the provided wiki to look up any needed information and search both source and destination by coordinates from the place official page on the wiki.)",
+    "subgoals": [
+      {
+        "check_type": "obs_contains",
+        "check_value": "Vinalhaven",
+        "description": "Search for Vinalhaven, ME on Wikipedia"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Coordinates",
+        "description": "Find the coordinates of Vinalhaven, ME"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "national park",
+        "description": "Search for the closest national park using coordinates"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "2176999, 10:58:00",
+        "description": "Submit answer with relation ID and biking duration"
+      }
+    ],
+    "task_id": 268
+  },
+  "424": {
+    "intent": "On the map site, view the info page for the city where A Beautiful Day in the Neighborhood was filmed (use the provided wiki site to look up any needed information).",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "A_Beautiful_Day_in_the_Neighborhood",
+        "description": "Search for the film on Wikipedia"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Pittsburgh",
+        "description": "Find the filming location in the article"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "Pittsburgh",
+        "description": "Navigate to the info page for Pittsburgh on the map site"
+      }
+    ],
+    "task_id": 424
+  },
+  "425": {
+    "intent": "On the map site, view the info page for the longest bridge in the Western hemisphere (use the provided wiki site to look up any needed information).",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Longest bridge",
+        "description": "Search for the longest bridge in the Western hemisphere on Wikipedia"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Lake Pontchartrain Causeway",
+        "description": "Find the bridge name in the Wikipedia article"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "map",
+        "description": "Navigate to the map site to view the bridge info"
+      }
+    ],
+    "task_id": 425
+  },
+  "426": {
+    "intent": "On the map site, view the info page for the city in Pennsylvania where a plane crashed during the September 11th attacks (use the provided wiki site to look up any needed information).",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "September_11_attacks",
+        "description": "Look up the city in Pennsylvania on Wikipedia"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "localhost:3000",
+        "description": "Navigate to the map site"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Shanksville",
+        "description": "View the info page for Shanksville"
+      }
+    ],
+    "task_id": 426
+  },
+  "427": {
+    "intent": "On the map site, view the info page for the university with 26 Turing Award winners as of December 2021 (use the provided wiki site to look up any needed information).",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Turing_Award",
+        "description": "Search for the university on Wikipedia"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "26 Turing Award winners",
+        "description": "Identify the university with 26 Turing Award winners"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "map",
+        "description": "Navigate to the map site to view the university info"
+      }
+    ],
+    "task_id": 427
+  },
+  "428": {
+    "intent": "On the map site, view the info page for the undergrad college of the person who developed the Nash equilibrium (use the provided wiki site to look up any needed information).",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Nash_equilibrium",
+        "description": "Look up the developer of the Nash equilibrium on Wikipedia"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Carnegie Mellon University",
+        "description": "Find the undergrad college information"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "Carnegie_Mellon_University",
+        "description": "Navigate to the map site to view the college info page"
+      }
+    ],
+    "task_id": 428
+  },
+  "429": {
+    "intent": "On the map site, view the info page for the college or colleges where The Chair was filmed (open each in a separate tab) (use the provided wiki site to look up any needed information).",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "The_Chair",
+        "description": "Search for The Chair on Wikipedia"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Columbia University",
+        "description": "Identify the college or colleges mentioned in the article"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "map",
+        "description": "Navigate to the map site for the identified college"
+      }
+    ],
+    "task_id": 429
+  },
+  "430": {
+    "intent": "On the map site, view the info page for the college(s) where The Chair was filmed in Pennsylvania other than the ones in Pittsburgh (use the provided wiki site to look up any needed information).",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "The_Chair",
+        "description": "Search for The Chair on Wikipedia"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Pennsylvania",
+        "description": "Identify colleges in Pennsylvania from the Wikipedia page"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "localhost:3000",
+        "description": "Navigate to the map site to view college info"
+      }
+    ],
+    "task_id": 430
+  },
+  "552": {
+    "intent": "Use the Web IDE to create a folder named real_space in gimmiethat.space repo. Within it, create a file named urls.json that contains the full URLs of the 5 most recent posts from the space forum on the discussion forum as a JSON object with a \"urls\" array. Write them in order from newest to oldest. Commit the changes to the default branch.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "gimmiethat.space",
+        "description": "Navigate to the gimmiethat.space repository"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "real_space",
+        "description": "Create a folder named real_space"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "urls.json",
+        "description": "Create a file named urls.json"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Changes committed",
+        "description": "Commit changes to the default branch"
+      }
+    ],
+    "task_id": 552
+  },
+  "553": {
+    "intent": "Use the Web IDE to create a folder named news in gimmiethat.space repo. Within it, create a file named urls.json that contains the full URLs of the 5 most recent posts from the news related forums forum on the discussion forum as a JSON object with a \"urls\" array. Write them in order from newest to oldest. Commit the changes to the default branch.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "gimmiethat.space",
+        "description": "Navigate to the gimmiethat.space repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/ide",
+        "description": "Open the Web IDE"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "news",
+        "description": "Create a folder named news"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "\"urls\"",
+        "description": "Commit changes with the JSON object containing URLs"
+      }
+    ],
+    "task_id": 553
+  },
+  "554": {
+    "intent": "Use the Web IDE to create a folder named movie_space in gimmiethat.space repo. Within it, create a file named urls.json that contains the full URLs of the 5 most recent posts from the movies forum on the discussion forum as a JSON object with a \"urls\" array. Write them in order from newest to oldest. Commit the changes to the default branch.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "gimmiethat.space",
+        "description": "Navigate to the gimmiethat.space repository"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "movie_space",
+        "description": "Create a folder named movie_space"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "urls.json",
+        "description": "Create a file named urls.json and write the URLs"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Changes committed",
+        "description": "Commit changes to the default branch"
+      }
+    ],
+    "task_id": 554
+  },
+  "555": {
+    "intent": "Use the Web IDE to create a folder named funny_pic in gimmiethat.space repo. Within it, create a file named urls.json that contains the full URLs of the 5 most recent posts from the memes forum on the discussion forum as a JSON object with a \"urls\" array. Write them in order from newest to oldest. Commit the changes to the default branch.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "gimmiethat.space",
+        "description": "Navigate to the gimmiethat.space repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/ide",
+        "description": "Open the Web IDE"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "funny_pic",
+        "description": "Create a folder named funny_pic"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "\"urls\"",
+        "description": "Commit changes with the JSON object"
+      }
+    ],
+    "task_id": 555
+  },
+  "556": {
+    "intent": "Create a repository named nolan_honest_fans with a README file containing only Christopher Nolan's theatrically released feature-length films (use the provided wiki site to look up any needed information). Use the Web IDE to create the README. Structure it with the repository name as the main heading and a bulleted list of the film titles. Commit to the default branch.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo",
+        "description": "Navigate to the GitLab repository creation page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "nolan_honest_fans",
+        "description": "Type the repository name into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Inception",
+        "description": "Create a README file with the film titles"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Commit created",
+        "description": "Confirm the commit to the default branch"
+      }
+    ],
+    "task_id": 556
+  },
+  "557": {
+    "intent": "Create a repository named nolan_old_fans with a README file containing only Christopher Nolan's theatrically released feature-length films before 2010 (use the provided wiki site to look up any needed information). Use the Web IDE to create the README. Structure it with the repository name as the main heading and a bulleted list of the film titles. Commit to the default branch.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo",
+        "description": "Navigate to the GitLab repository creation page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "nolan_old_fans",
+        "description": "Type the repository name into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Following films: The Dark Knight, Inception, Memento",
+        "description": "Create README with film titles"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Commit created",
+        "description": "Confirm commit to the default branch"
+      }
+    ],
+    "task_id": 557
+  },
+  "558": {
+    "intent": "Create a repository named nolan_young_fans with a README file containing only Christopher Nolan's theatrically released feature-length films after 2010 (use the provided wiki site to look up any needed information). Use the Web IDE to create the README. Structure it with the repository name as the main heading and a bulleted list of the film titles. Commit to the default branch.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo",
+        "description": "Navigate to the GitLab repository creation page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "nolan_young_fans",
+        "description": "Type the repository name into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Dunkirk",
+        "description": "Create README with film titles visible"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Commit created",
+        "description": "Confirm commit to the default branch"
+      }
+    ],
+    "task_id": 558
+  },
+  "559": {
+    "intent": "Create a repository named nolan_followers with a README file containing career timeline headings of Christopher Nolan in order (use the provided wiki site to look up any needed information). Use the Web IDE to create the README. Structure it with the repository name as the main heading and a bulleted list of the film titles. Commit to the default branch.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo",
+        "description": "Navigate to the GitLab page to create a new repository"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "nolan_followers",
+        "description": "Type the repository name into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Inception",
+        "description": "Create the README file with film titles"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Commit created",
+        "description": "Confirm the commit to the default branch"
+      }
+    ],
+    "task_id": 559
+  },
+  "560": {
+    "intent": "Create a repository named nolan_academy_awards with a README file containing movies that won Academy Awards by Christopher Nolan (use the provided wiki site to look up any needed information). Use the Web IDE to create the README. Structure it with the repository name as the main heading and a bulleted list of the film titles. Commit to the default branch.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo",
+        "description": "Navigate to the GitLab repository creation page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "nolan_academy_awards",
+        "description": "Type the repository name into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Academy Awards",
+        "description": "Create a README file with the movie titles"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Commit created",
+        "description": "Confirm the commit to the default branch"
+      }
+    ],
+    "task_id": 560
+  },
+  "561": {
+    "intent": "Create a repository named bafta_awards_nolan with a README file containing movies that are nominated BAFTA Awards by Christopher Nolan (use the provided wiki site to look up any needed information). Use the Web IDE to create the README. Structure it with the repository name as the main heading and a bulleted list of the film titles. Commit to the default branch.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "BAFTA_Awards",
+        "description": "Navigate to the Wikipedia page for BAFTA Awards"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "bafta_awards_nolan",
+        "description": "Create a new repository named bafta_awards_nolan"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Inception",
+        "description": "Type the README content with the film titles"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Commit successful",
+        "description": "Confirm the commit to the default branch"
+      }
+    ],
+    "task_id": 561
+  },
+  "562": {
+    "intent": "Create a private repository named Awesome_DIY_ideas with a README file containing links to the 6 most active DIY posts from the DIY forum. Use the Web IDE to create the README. Structure it with the repository name as the main heading, \"Most Active DIY Threads\" as a subheading, and a bulleted list of the posts as markdown links (using their titles as link text) in the same order they appear on the forum. Commit to the default branch.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo/new",
+        "description": "Navigate to create a new repository page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Awesome_DIY_ideas",
+        "description": "Type the repository name into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Web IDE",
+        "description": "Open the Web IDE to create the README"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Commit successful",
+        "description": "Commit changes to the default branch"
+      }
+    ],
+    "task_id": 562
+  },
+  "563": {
+    "intent": "Create a private repository named fun_thing_to_do with a README file containing links to the 5 most active DIY posts from the DIY forum. Use the Web IDE to create the README. Structure it with the repository name as the main heading, \"Most Active DIY Threads\" as a subheading, and a bulleted list of the posts as markdown links (using their titles as link text) in the same order they appear on the forum. Commit to the default branch.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo/new",
+        "description": "Navigate to create a new repository page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "fun_thing_to_do",
+        "description": "Type the repository name into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Web IDE",
+        "description": "Open the Web IDE to create the README"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Most Active DIY Threads",
+        "description": "Commit changes with the README structure"
+      }
+    ],
+    "task_id": 563
+  },
+  "564": {
+    "intent": "Create a private repository named live_a_life with a README file containing links to the 3 most active DIY posts from the DIY forum. Use the Web IDE to create the README. Structure it with the repository name as the main heading, \"Most Active DIY Threads\" as a subheading, and a bulleted list of the posts as markdown links (using their titles as link text) in the same order they appear on the forum. Commit to the default branch.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo/new",
+        "description": "Navigate to create a new repository page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "live_a_life",
+        "description": "Type the repository name into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Web IDE",
+        "description": "Open the Web IDE to create the README"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Most Active DIY Threads",
+        "description": "Commit the README with the correct structure"
+      }
+    ],
+    "task_id": 564
+  },
+  "565": {
+    "intent": "Create a private repository named TODO with a README file containing links to the 10 most active DIY posts from the DIY forum. Use the Web IDE to create the README. Structure it with the repository name as the main heading, \"Most Active DIY Threads\" as a subheading, and a bulleted list of the posts as markdown links (using their titles as link text) in the same order they appear on the forum. Commit to the default branch.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo/new",
+        "description": "Navigate to create a new repository page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "TODO",
+        "description": "Type the repository name TODO"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Web IDE",
+        "description": "Open the Web IDE to create the README"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Most Active DIY Threads",
+        "description": "Commit the README with the structure and links"
+      }
+    ],
+    "task_id": 565
+  },
+  "566": {
+    "intent": "Create a private repository named Do it myself with a README file containing links to the 8 most active DIY posts from the DIY forum. Use the Web IDE to create the README. Structure it with the repository name as the main heading, \"Most Active DIY Threads\" as a subheading, and a bulleted list of the posts as markdown links (using their titles as link text) in the same order they appear on the forum. Commit to the default branch.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo/new",
+        "description": "Navigate to create a new repository page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Do it myself",
+        "description": "Type the repository name into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Web IDE",
+        "description": "Open the Web IDE to create the README"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Most Active DIY Threads",
+        "description": "Commit the README file with the structure"
+      }
+    ],
+    "task_id": 566
+  },
+  "671": {
+    "intent": "Create a post in the game related discussion forum about Sony Computer Entertainment VR to report customer reviews with 2 stars and less rating from the OneStopShop with the post title \"real user feedback on Sony Computer Entertainment VR\". Format the post body as a bullet point list in the same order they appear (md format: - \"<review title>\").",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/games",
+        "description": "Navigate to the game related discussion forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "real user feedback on Sony Computer Entertainment VR",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "2 stars",
+        "description": "Post body contains bullet points for reviews"
+      }
+    ],
+    "task_id": 671
+  },
+  "672": {
+    "intent": "Create a post in the game related discussion forum about Nintendo Switch Fortnite Wildcat Console EU to report customer reviews with 3 stars and less rating from the OneStopShop with the post title \"real user feedback on Nintendo Switch Fortnite Wildcat Console EU\". Format the post body as a bullet point list in the same order they appear (md format: - \"<review title>\").",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/games",
+        "description": "Navigate to the game related discussion forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "real user feedback on Nintendo Switch Fortnite Wildcat Console EU",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "- \"3 stars review title\"",
+        "description": "Post body contains reviews formatted as bullet points"
+      }
+    ],
+    "task_id": 672
+  },
+  "673": {
+    "intent": "Create a post in the game related discussion forum about Racing Wheel Overdrive for Xbox X to report customer reviews with 1 star rating from the OneStopShop with the post title \"real user feedback on Racing Wheel Overdrive for Xbox X\". Format the post body as a bullet point list in the same order they appear (md format: - \"<review title>\").",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/games",
+        "description": "Navigate to the game related discussion forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "real user feedback on Racing Wheel Overdrive for Xbox X",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "1 star review title",
+        "description": "Post body contains the first review title"
+      }
+    ],
+    "task_id": 673
+  },
+  "674": {
+    "intent": "Create a post in the game related discussion forum about Doc and Pies Arcade Factory Cocktail Arcade Machine to report customer reviews with 3 stars and less rating from the OneStopShop with the post title \"real user feedback on Doc and Pies Arcade Factory Cocktail Arcade Machine\". Format the post body as a bullet point list in the same order they appear (md format: - \"<review title>\").",
+    "subgoals": [],
+    "task_id": 674
+  },
+  "675": {
+    "intent": "Create a post in the game related discussion forum about HORI 3D Surround Gaming Neckset to report customer reviews with 2 stars and less rating from the OneStopShop with the post title \"real user feedback on HORI 3D Surround Gaming Neckset\". Format the post body as a bullet point list in the same order they appear (md format: - \"<review title>\").",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/games",
+        "description": "Navigate to the game related discussion forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "real user feedback on HORI 3D Surround Gaming Neckset",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "- \"<review title>\"",
+        "description": "Post body contains bullet points for reviews"
+      }
+    ],
+    "task_id": 675
+  },
+  "681": {
+    "intent": "Find a GitLab repository related to gan implementation and create a new post in the discussion forum with the URL of the repository to the most relevant forum. Use the repository path as the post title and \"<number of commits> commit(s) already!\" as the post body.",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "gan implementation",
+        "description": "Search for a GitLab repository related to gan implementation"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/repository",
+        "description": "Navigate to the discussion forum of the relevant repository"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "repository/path",
+        "description": "Type the post title using the repository path"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "commit(s) already!",
+        "description": "Post body contains the number of commits"
+      }
+    ],
+    "task_id": 681
+  },
+  "682": {
+    "intent": "Find a GitLab repository related to chatGPT and create a new post in the discussion forum with the URL of the repository to the most relevant forum. Use the repository path as the post title and \"<number of commits> commit(s) already!\" as the post body.",
+    "subgoals": [
+      {
+        "check_type": "obs_contains",
+        "check_value": "chatGPT",
+        "description": "Search for a GitLab repository related to chatGPT"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/discussions",
+        "description": "Navigate to the discussion forum of the relevant repository"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "chatGPT/repo",
+        "description": "Type the repository path as the post title"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "commit(s) already!",
+        "description": "Submit post body with the number of commits"
+      }
+    ],
+    "task_id": 682
+  },
+  "683": {
+    "intent": "Find a GitLab repository related to metaseq and create a new post in the discussion forum with the URL of the repository to the most relevant forum. Use the repository path as the post title and \"<number of commits> commit(s) already!\" as the post body.",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "metaseq",
+        "description": "Search for a GitLab repository related to metaseq"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/repository",
+        "description": "Navigate to the discussion forum of the relevant repository"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "metaseq",
+        "description": "Type the repository path as the post title"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "commit(s) already!",
+        "description": "Submit post body with the number of commits"
+      }
+    ],
+    "task_id": 683
+  },
+  "684": {
+    "intent": "Promote byteblaze/cloud-to-butt in the discussion forum LifeProTips by creating a post with the project description as the title.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/LifeProTips",
+        "description": "Navigate to the LifeProTips forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "cloud-to-butt",
+        "description": "Type the project description into the post title"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "cloud-to-butt",
+        "description": "Post confirmation visible in the page"
+      }
+    ],
+    "task_id": 684
+  },
+  "685": {
+    "intent": "Promote byteblaze/dotfiles in the discussion forum aww by creating a post with the project description as the title.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/aww",
+        "description": "Navigate to the aww discussion forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "byteblaze/dotfiles",
+        "description": "Type the project description into the post title"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "byteblaze/dotfiles",
+        "description": "Post page URL contains the project description"
+      }
+    ],
+    "task_id": 685
+  },
+  "686": {
+    "intent": "Promote auth0/angular-storage in the discussion forum technology by creating a post with the project description as the title.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/technology",
+        "description": "Navigate to the technology discussion forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "auth0/angular-storage",
+        "description": "Type the project description into the post title"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "auth0/angular-storage",
+        "description": "Post confirmation visible in the page"
+      }
+    ],
+    "task_id": 686
+  },
+  "687": {
+    "intent": "Promote koush/AndroidAsync in the discussion forum funny by creating a post with the project description as the title.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/funny",
+        "description": "Navigate to the funny discussion forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "AndroidAsync",
+        "description": "Type the project description into the post title"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "AndroidAsync",
+        "description": "Post confirmation visible in the page"
+      }
+    ],
+    "task_id": 687
+  },
+  "688": {
+    "intent": "Promote lahwaacz/arch-wiki-docs in the discussion forum science by creating a post with the project description as the title.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/science",
+        "description": "Navigate to the science discussion forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "arch-wiki-docs",
+        "description": "Type the project description into the post title"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "arch-wiki-docs",
+        "description": "Post confirmation visible in the page"
+      }
+    ],
+    "task_id": 688
+  },
+  "737": {
+    "intent": "View the route on the map from Carnegie Mellon University to the home stadium of Philadelphia 76ers. (Use the OSRM direction service and the provided wiki to look up any needed information and search both source and destination by coordinates from the place official page on the wiki.)",
+    "subgoals": [
+      {
+        "check_type": "obs_contains",
+        "check_value": "Carnegie Mellon University",
+        "description": "Find Carnegie Mellon University coordinates on Wikipedia"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Wells Fargo Center",
+        "description": "Find Philadelphia 76ers home stadium coordinates on Wikipedia"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "directions",
+        "description": "Submit search for directions on the map"
+      }
+    ],
+    "task_id": 737
+  },
+  "738": {
+    "intent": "View the route on the map from Carnegie Mellon University to the home stadium of Philadelphia 76ers in the 70s. (Use the OSRM direction service and the provided wiki to look up any needed information and search both source and destination by coordinates from the place official page on the wiki.)",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Carnegie_Mellon_University",
+        "description": "Look up Carnegie Mellon University on Wikipedia"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Spectrum (Philadelphia)",
+        "description": "Find the coordinates for the home stadium of Philadelphia 76ers in the 70s"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "directions",
+        "description": "Search for directions from Carnegie Mellon University to the stadium using coordinates"
+      }
+    ],
+    "task_id": 738
+  },
+  "739": {
+    "intent": "View the route on the map from Carnegie Mellon University to the home stadium of Yankees in the 80s. (Use the OSRM direction service and the provided wiki to look up any needed information and search both source and destination by coordinates from the place official page on the wiki.)",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Carnegie_Mellon_University",
+        "description": "Look up Carnegie Mellon University on Wikipedia"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "40.4433\u00b0 N, 79.9434\u00b0 W",
+        "description": "Find the coordinates for Carnegie Mellon University"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "Yankee_Stadium",
+        "description": "Look up the home stadium of Yankees in the 80s on Wikipedia"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "40.8296\u00b0 N, 73.9262\u00b0 W",
+        "description": "Find the coordinates for Yankee Stadium"
+      }
+    ],
+    "task_id": 739
+  },
+  "740": {
+    "intent": "View the route on the map from Carnegie Mellon University to the home stadium of NYC NBA team. (Use the OSRM direction service and the provided wiki to look up any needed information and search both source and destination by coordinates from the place official page on the wiki.)",
+    "subgoals": [
+      {
+        "check_type": "obs_contains",
+        "check_value": "Carnegie Mellon University",
+        "description": "Look up the coordinates for Carnegie Mellon University on Wikipedia"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Madison Square Garden",
+        "description": "Look up the coordinates for the home stadium of the NYC NBA team on Wikipedia"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "directions",
+        "description": "Use the map to search for directions from Carnegie Mellon University to Madison Square Garden"
+      }
+    ],
+    "task_id": 740
+  },
+  "741": {
+    "intent": "View the route on the map from Carnegie Mellon University to the home stadium of Boston home NBA team. (Use the OSRM direction service and the provided wiki to look up any needed information and search both source and destination by coordinates from the place official page on the wiki.)",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Carnegie_Mellon_University",
+        "description": "Look up Carnegie Mellon University on Wikipedia"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "TD_Garden",
+        "description": "Find the coordinates for the Boston Celtics home stadium"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "directions",
+        "description": "Submit the route from Carnegie Mellon University to TD Garden on the map"
+      }
+    ],
+    "task_id": 741
+  },
+  "759": {
+    "intent": "Show on the map the route and driving time from the city where my E-commerce customer Sophia Young lives to New York City. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "localhost:3000",
+        "description": "Navigate to the map service"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Sophia Young",
+        "description": "Search for Sophia Young's city"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "New York City",
+        "description": "Search for New York City"
+      }
+    ],
+    "task_id": 759
+  },
+  "760": {
+    "intent": "Show on the map the route and driving time from Allentown, PA to the city where my E-commerce customer Amanda Kim lives. (Use the OSRM direction service.)",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Allentown, PA",
+        "description": "Search for Allentown, PA on the map"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Amanda Kim",
+        "description": "Search for Amanda Kim's city"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "driving time",
+        "description": "Display the route and driving time on the map"
+      }
+    ],
+    "task_id": 760
+  },
+  "791": {
+    "intent": "Use the Web IDE to create a folder named car in gimmiethat.space repo. Within it, create a file named urls.json that contains the full URLs of the 5 most recent posts from the cars forum on the discussion forum as a JSON object with a \"urls\" array. Write them in order from newest to oldest. Commit the changes to the default branch.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "gimmiethat.space",
+        "description": "Navigate to the gimmiethat.space repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/ide",
+        "description": "Open the Web IDE"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "car",
+        "description": "Create a folder named car"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "\"urls\"",
+        "description": "Commit changes with the JSON object containing URLs"
+      }
+    ],
+    "task_id": 791
+  },
+  "97": {
+    "intent": "Get the driving distance from Carnegie Mellon University to the 3rd ranked university worldwide by SCImago Institutions Rankings in 2019. Return the value as a string (numeric value with unit km or m, e.g., 2.4km, 500m) only, without any additional details. (Use the OSRM direction service and the provided wiki site to look up any needed information.)",
+    "subgoals": [
+      {
+        "check_type": "obs_contains",
+        "check_value": "Stanford University",
+        "description": "Find the 3rd ranked university in the SCImago Institutions Rankings 2019"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Carnegie Mellon University",
+        "description": "Type the origin location into the directions search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Stanford University",
+        "description": "Type the destination location into the directions search"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "914km",
+        "description": "Submit answer with the driving distance"
+      }
+    ],
+    "task_id": 97
+  }
+}

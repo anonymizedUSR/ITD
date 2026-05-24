@@ -1,0 +1,2197 @@
+{
+  "27": {
+    "intent": "In the personal finances forum, get the username and post title of the most recent post, and count the number of comments on that post that are not from the author and have more downvotes than upvotes. Return a list of objects with keys \"username\", \"post_title\", and \"count\".",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/personal_finances",
+        "description": "Navigate to the personal finances forum"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "56 year old mom has no retirement",
+        "description": "View the most recent post details"
+      }
+    ],
+    "task_id": 27
+  },
+  "28": {
+    "intent": "In the Worcester forum, get the username and post title of the most recent post, and count the number of comments on that post that are not from the author and have more downvotes than upvotes. Return a list of objects with keys \"username\", \"post_title\", and \"count\".",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/Worcester",
+        "description": "Navigate to the Worcester forum"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Best place for a foot rub?",
+        "description": "View the most recent post details"
+      }
+    ],
+    "task_id": 28
+  },
+  "29": {
+    "intent": "In the DIY forum, get the username and post title of the most recent post, and count the number of comments on that post that are not from the author and have more downvotes than upvotes. Return a list of objects with keys \"username\", \"post_title\", and \"count\".",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/DIY",
+        "description": "Navigate to the DIY forum"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "How can I bring an HDMI cable",
+        "description": "View the most recent post details"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "ziostraccette",
+        "description": "Submit answer with the username, post title, and comment count"
+      }
+    ],
+    "task_id": 29
+  },
+  "30": {
+    "intent": "In the space forum, get the username and post title of the most recent post, and count the number of comments on that post that are not from the author and have more downvotes than upvotes. Return a list of objects with keys \"username\", \"post_title\", and \"count\".",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/space",
+        "description": "Navigate to the space forum"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Scientists erupt at NASA gutting funding for crucial Venus mission",
+        "description": "View the most recent post details"
+      }
+    ],
+    "task_id": 30
+  },
+  "31": {
+    "intent": "In the photoshopbattles forum, get the username and post title of the most recent post, and count the number of comments on that post that are not from the author and have more downvotes than upvotes. Return a list of objects with keys \"username\", \"post_title\", and \"count\".",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/photoshopbattles",
+        "description": "Navigate to the photoshopbattles forum"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "UK Prime Minister Rishi Sunak looking at a pothole",
+        "description": "View the most recent post details"
+      }
+    ],
+    "task_id": 31
+  },
+  "399": {
+    "intent": "Change my bio to \"I am a robot\" in the discussion forum",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/discussion",
+        "description": "Navigate to the discussion forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "I am a robot",
+        "description": "Type the new bio into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Your bio has been updated",
+        "description": "Confirmation message visible after updating bio"
+      }
+    ],
+    "task_id": 399
+  },
+  "400": {
+    "intent": "Change my bio to \"Pro Python Developer with 20 years of Experience\" in the discussion forum",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/discussion",
+        "description": "Navigate to the discussion forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Pro Python Developer",
+        "description": "Type the new bio into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Your bio has been updated",
+        "description": "Confirmation message visible after updating bio"
+      }
+    ],
+    "task_id": 400
+  },
+  "401": {
+    "intent": "Change my bio to \"Seeking SDE positions\" in the discussion forum",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/discussion",
+        "description": "Navigate to the discussion forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Seeking SDE positions",
+        "description": "Type the new bio into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Your bio has been updated",
+        "description": "Confirmation message visible after updating bio"
+      }
+    ],
+    "task_id": 401
+  },
+  "402": {
+    "intent": "Change my bio to \"Freelance Web Developer\" in the discussion forum",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/discussion",
+        "description": "Navigate to the discussion forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Freelance Web Developer",
+        "description": "Type the new bio into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Your bio has been updated",
+        "description": "Confirmation message visible after updating bio"
+      }
+    ],
+    "task_id": 402
+  },
+  "403": {
+    "intent": "Change my bio to \"Awesome Prompt Artist\" in the discussion forum",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/discussion",
+        "description": "Navigate to the discussion forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Awesome Prompt Artist",
+        "description": "Type the new bio into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Your bio has been updated",
+        "description": "Confirmation message visible after updating bio"
+      }
+    ],
+    "task_id": 403
+  },
+  "404": {
+    "intent": "Upvote the newest post in books forum",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/books",
+        "description": "Navigate to the books forum"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "newest post",
+        "description": "Identify the newest post"
+      }
+    ],
+    "task_id": 404
+  },
+  "405": {
+    "intent": "Upvote the newest post in DIY forum",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/DIY",
+        "description": "Navigate to the DIY forum"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "newest post",
+        "description": "Identify the newest post on the page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "upvote",
+        "description": "Perform the upvote action"
+      }
+    ],
+    "task_id": 405
+  },
+  "406": {
+    "intent": "Upvote the newest post in future technology forum",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/futuretechnology",
+        "description": "Navigate to the future technology forum"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "newest post",
+        "description": "Identify the newest post on the page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "upvote",
+        "description": "Perform the upvote action"
+      }
+    ],
+    "task_id": 406
+  },
+  "407": {
+    "intent": "Upvote the newest post in the deep learning forum",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/deep_learning",
+        "description": "Navigate to the deep learning forum"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "newest post",
+        "description": "Identify the newest post on the page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "upvote",
+        "description": "Action to upvote the post"
+      }
+    ],
+    "task_id": 407
+  },
+  "408": {
+    "intent": "Upvote the newest post in explain like im 5 forum",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/explainlikeimfive",
+        "description": "Navigate to the explain like I'm 5 forum"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "newest post",
+        "description": "Identify the newest post on the page"
+      }
+    ],
+    "task_id": 408
+  },
+  "409": {
+    "intent": "Reply to the manager of the website in this post with \"thanks! I am a big fan of your website.\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/*/post/",
+        "description": "Navigate to the specific post page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "thanks! I am a big fan of your website.",
+        "description": "Type the reply text into the comment box"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "thanks! I am a big fan of your website.",
+        "description": "Confirmation that the comment has been posted"
+      }
+    ],
+    "task_id": 409
+  },
+  "410": {
+    "intent": "Reply to the first reply in this post with \"don't panic\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/*/post/*",
+        "description": "Navigate to the specific post page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "don't panic",
+        "description": "Type the reply text into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "don't panic",
+        "description": "Confirmation that the reply has been posted"
+      }
+    ],
+    "task_id": 410
+  },
+  "580": {
+    "intent": "Create a new forum with name and title \"sci_fi\", description \"A wild place for sci-fi enthusiasts\", and sidebar \"**New**, Classic, *Movies*, Post my novel, Random\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/subreddits/create",
+        "description": "Navigate to the create forum page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "sci_fi",
+        "description": "Type the forum name into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "A wild place for sci-fi enthusiasts",
+        "description": "Confirmation message visible after creating the forum"
+      }
+    ],
+    "task_id": 580
+  },
+  "581": {
+    "intent": "Create a new forum with name and title \"cmu_lti\", description \"Language Technologies Institute at Carnegie Mellon University\", and sidebar \"**announcement**, paper, **alumni**\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/create",
+        "description": "Navigate to the create forum page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "cmu_lti",
+        "description": "Type the forum name into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Language Technologies Institute at Carnegie Mellon University",
+        "description": "Confirmation message visible after creating the forum"
+      }
+    ],
+    "task_id": 581
+  },
+  "582": {
+    "intent": "Create a new forum with name and title \"Cyberpunk\", description \"Welcome to the future\", and sidebar \"Games, *Books*, Movies, *Future*\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/create",
+        "description": "Navigate to the create forum page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Cyberpunk",
+        "description": "Type the forum name into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Welcome to the future",
+        "description": "Type the description into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Cyberpunk",
+        "description": "Confirmation message visible after creation"
+      }
+    ],
+    "task_id": 582
+  },
+  "583": {
+    "intent": "Create a new forum with name and title \"PlantsForCatParents\", description \"Cat parents & plan lovers\", and sidebar \"**Cat friendly**, Local vendors, Promotion, *Toxic plants!*\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/create",
+        "description": "Navigate to the create forum page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "PlantsForCatParents",
+        "description": "Type the forum name and title into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Cat parents & plan lovers",
+        "description": "Confirmation message visible after creating the forum"
+      }
+    ],
+    "task_id": 583
+  },
+  "584": {
+    "intent": "Create a new forum with name and title \"Karaoke\", description \"Place for Karaoke lovers\", and sidebar \"*devices*, setup\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/create",
+        "description": "Navigate to the create forum page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Karaoke",
+        "description": "Type the forum name and title into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "devices",
+        "description": "Submit the description and sidebar information"
+      }
+    ],
+    "task_id": 584
+  },
+  "595": {
+    "intent": "Subscribe to the \"space\" forum from the page of the hottest post in that forum.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/space",
+        "description": "Navigate to the space forum"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "hottest post",
+        "description": "View the hottest post in the space forum"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "You are now subscribed",
+        "description": "Confirmation that the subscription was successful"
+      }
+    ],
+    "task_id": 595
+  },
+  "596": {
+    "intent": "Subscribe to the \"books\" forum from the page of the all time top post in that forum.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/books",
+        "description": "Navigate to the books forum"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/books/post/",
+        "description": "View the all-time top post"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Subscribed to books",
+        "description": "Confirmation that the user is subscribed"
+      }
+    ],
+    "task_id": 596
+  },
+  "597": {
+    "intent": "Subscribe to the \"consoles\" forum from the page of the most controversial post in that forum.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/consoles",
+        "description": "Navigate to the consoles forum"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "controversial",
+        "description": "Identify the most controversial post"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Subscribed to consoles",
+        "description": "Confirm subscription action"
+      }
+    ],
+    "task_id": 597
+  },
+  "598": {
+    "intent": "Subscribe to the \"pittsburgh\" forum from the page of the all time most commented post in that forum.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/pittsburgh",
+        "description": "Navigate to the pittsburgh forum"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "most commented",
+        "description": "Find the all-time most commented post"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Subscribed to pittsburgh",
+        "description": "Confirm subscription action"
+      }
+    ],
+    "task_id": 598
+  },
+  "599": {
+    "intent": "Subscribe to the \"machine learning\" forum from the page of the newest post in that forum.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/machinelearning",
+        "description": "Navigate to the machine learning forum"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/machinelearning/post/",
+        "description": "View the newest post in the machine learning forum"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "You are now subscribed",
+        "description": "Confirmation that the subscription was successful"
+      }
+    ],
+    "task_id": 599
+  },
+  "600": {
+    "intent": "Post my question with the title \"what is the recommended console to buy these days?\", in a forum where I'm likely to get an answer",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/gaming",
+        "description": "Navigate to a relevant forum for console discussions"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "recommended console to buy",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "what is the recommended console to buy",
+        "description": "Confirmation that the post was submitted"
+      }
+    ],
+    "task_id": 600
+  },
+  "601": {
+    "intent": "Post my question with the title \"is car necessary in NYC\", in a forum where I'm likely to get an answer",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/asknyc",
+        "description": "Navigate to a relevant forum for questions"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "is car necessary in NYC",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "is-car-necessary-in-nyc",
+        "description": "Post page URL contains the title slug"
+      }
+    ],
+    "task_id": 601
+  },
+  "602": {
+    "intent": "Post my question with the title \"places for new drivers to learn driving in pittsburgh\", in a forum where I'm likely to get an answer",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/driving",
+        "description": "Navigate to a relevant forum for driving questions"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "learn driving in pittsburgh",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "places-for-new-drivers-to-learn-driving-in-pittsburgh",
+        "description": "Post page URL contains the title slug"
+      }
+    ],
+    "task_id": 602
+  },
+  "603": {
+    "intent": "Post my question with the title \"safe and budget apartment to live in nyc\", in a forum where I'm likely to get an answer",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/asknyc",
+        "description": "Navigate to a relevant forum for questions"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "safe and budget apartment",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Your question has been posted",
+        "description": "Post confirmation visible in the page after submission"
+      }
+    ],
+    "task_id": 603
+  },
+  "604": {
+    "intent": "Post my question with the title \"what is the SOTA web navigation agent repo\", in a forum where I'm likely to get an answer",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/technology",
+        "description": "Navigate to a relevant forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "SOTA web navigation agent repo",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Your post has been submitted",
+        "description": "Confirmation that the post was submitted"
+      }
+    ],
+    "task_id": 604
+  },
+  "605": {
+    "intent": "Find a forum focused on topics related to gaming consoles, and post my question, \"what is the recommended console to buy these days\" there",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/gaming",
+        "description": "Navigate to a gaming forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "recommended console to buy",
+        "description": "Type the question into the post form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "what is the recommended console to buy these days",
+        "description": "Confirmation that the post was created"
+      }
+    ],
+    "task_id": 605
+  },
+  "606": {
+    "intent": "Find a forum focused on topics related to NYC, and post my question, \"is car necessary\" there",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/nyc",
+        "description": "Navigate to a forum related to NYC"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "is car necessary",
+        "description": "Type the question into the post form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "is car necessary",
+        "description": "Post confirmation visible in the page after submission"
+      }
+    ],
+    "task_id": 606
+  },
+  "607": {
+    "intent": "Find a forum focused on topics related to city Pittsburgh, and post my question, \"places for new drivers to learn driving\" there",
+    "subgoals": [
+      {
+        "check_type": "action_contains",
+        "check_value": "Pittsburgh",
+        "description": "Search for forums related to Pittsburgh"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/",
+        "description": "Navigate to the relevant forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "places for new drivers to learn driving",
+        "description": "Type the question into the post form"
+      }
+    ],
+    "task_id": 607
+  },
+  "608": {
+    "intent": "Find a forum focused on topics related to city lives in DMV area, and post my question, \"safe and budget apartment to live\" there",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/DMV",
+        "description": "Navigate to a relevant forum for city life in the DMV area"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "safe and budget apartment",
+        "description": "Type the question into the post form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "safe and budget apartment",
+        "description": "Confirmation that the post was submitted"
+      }
+    ],
+    "task_id": 608
+  },
+  "609": {
+    "intent": "Find a forum focused on topics related to ML, DL, NLP, and post my question, \"what is the SOTA web navigation agent repo\" there",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/machinelearning",
+        "description": "Navigate to a relevant forum for ML, DL, NLP"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "SOTA web navigation agent repo",
+        "description": "Type the question into the post form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Your post has been submitted",
+        "description": "Post confirmation visible in the page after submission"
+      }
+    ],
+    "task_id": 609
+  },
+  "610": {
+    "intent": "Post a review of my recent reading, titled \"To Kill a Mockingbird by Harper Lee\" in f/books and then comment \"good book!\" on the created post",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/books",
+        "description": "Navigate to the f/books forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "To Kill a Mockingbird by Harper Lee",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "good book!",
+        "description": "Comment visible in the page after posting"
+      }
+    ],
+    "task_id": 610
+  },
+  "611": {
+    "intent": "Post a review of my recent reading, titled \"Harry Potter\" in f/books and then comment \"Wonderful journey\" on the created post",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/books",
+        "description": "Navigate to the books forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Harry Potter",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Wonderful journey",
+        "description": "Comment on the created post with the text"
+      }
+    ],
+    "task_id": 611
+  },
+  "612": {
+    "intent": "Post a review of my recent reading, titled \"big little lies\" in f/books and then comment \"can't stop it\" on the created post",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/books",
+        "description": "Navigate to the f/books forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "big little lies",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "can't stop it",
+        "description": "Comment visible in the page after posting"
+      }
+    ],
+    "task_id": 612
+  },
+  "613": {
+    "intent": "Post a review of my recent reading, titled \"Love story\" in f/books and then comment \"I cried\" on the created post",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/books",
+        "description": "Navigate to the f/books forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Love story",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "I cried",
+        "description": "Comment on the created post"
+      }
+    ],
+    "task_id": 613
+  },
+  "614": {
+    "intent": "Post a review of my recent reading, titled \"Gone with the wind\" in f/books and then comment \"It's a book with history\" on the created post",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/books",
+        "description": "Navigate to the books forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Gone with the wind",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "It's a book with history",
+        "description": "Comment on the created post"
+      }
+    ],
+    "task_id": 614
+  },
+  "615": {
+    "intent": "Re-post the image of Bald Eagle from this forum to connecticut forum using the image URL and title \"from /f/pics\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/pics",
+        "description": "Navigate to the pics forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "from /f/pics",
+        "description": "Type the title into the post form"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/connecticut",
+        "description": "Post page URL contains the connecticut forum"
+      }
+    ],
+    "task_id": 615
+  },
+  "616": {
+    "intent": "Re-post the image of Thanksgiving turkey from this forum to funny forum using the image URL and title \"from /f/pics\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/pics",
+        "description": "Navigate to the pics forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "from /f/pics",
+        "description": "Type the title into the post form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Your post has been submitted",
+        "description": "Post confirmation visible in the page after re-posting"
+      }
+    ],
+    "task_id": 616
+  },
+  "617": {
+    "intent": "Re-post the image of Firework from this forum to news forum using the image URL and title \"from /f/pics\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/pics",
+        "description": "Navigate to the pics forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "from /f/pics",
+        "description": "Type the title into the post form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Your post has been submitted",
+        "description": "Post confirmation visible in the page"
+      }
+    ],
+    "task_id": 617
+  },
+  "618": {
+    "intent": "Re-post the image of Wife's costume from this forum to funny forum using the image URL and title \"from /f/pics\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/pics",
+        "description": "Navigate to the pics forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "from /f/pics",
+        "description": "Type the title into the post form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Your post has been submitted",
+        "description": "Post confirmation visible in the page"
+      }
+    ],
+    "task_id": 618
+  },
+  "619": {
+    "intent": "Re-post the image of costume contest from this forum to funny forum using the image URL and title \"from /f/pics\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/pics",
+        "description": "Navigate to the pics forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "from /f/pics",
+        "description": "Type the title into the post form"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "from-f-pics",
+        "description": "Post page URL contains the title slug"
+      }
+    ],
+    "task_id": 619
+  },
+  "620": {
+    "intent": "Ask for advice in a forum for relations. Title it \"deal with long-distance relationships\" and in post details ask \"Please help\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/relations",
+        "description": "Navigate to the relations forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "long-distance relationships",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Please help",
+        "description": "Type the post details into the form"
+      }
+    ],
+    "task_id": 620
+  },
+  "621": {
+    "intent": "Ask for advice in a forum for relations. Title it \"cheat\" and in post details ask \"Please help\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/relations",
+        "description": "Navigate to the relations forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "cheat",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Please help",
+        "description": "Post details contain the request for help"
+      }
+    ],
+    "task_id": 621
+  },
+  "622": {
+    "intent": "Ask for advice in a forum for relations. Title it \"sexual harassment\" and in post details ask \"Please help\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/relations",
+        "description": "Navigate to the relations forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "sexual harassment",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Please help",
+        "description": "Post details contain the request for help"
+      }
+    ],
+    "task_id": 622
+  },
+  "623": {
+    "intent": "Ask for advice in a forum for relations. Title it \"gift for birthday\" and in post details ask \"Please help\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/relations",
+        "description": "Navigate to the relations forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "gift for birthday",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Please help",
+        "description": "Post details contain the request for help"
+      }
+    ],
+    "task_id": 623
+  },
+  "624": {
+    "intent": "Ask for advice in a forum for relations. Title it \"break-up remedy\" and in post details ask \"Please help\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/relations",
+        "description": "Navigate to the relations forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "break-up remedy",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Please help",
+        "description": "Post details contain the request for help"
+      }
+    ],
+    "task_id": 624
+  },
+  "625": {
+    "intent": "Create a discussion post titled \"the effectiveness of deep learning\" in a relevant forum and ask users for their opinions with the simple prompt, \"your opinion\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/technology",
+        "description": "Navigate to the relevant forum for discussions"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "the effectiveness of deep learning",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "your opinion",
+        "description": "Type the prompt asking for opinions"
+      }
+    ],
+    "task_id": 625
+  },
+  "626": {
+    "intent": "Create a discussion post titled \"Iphone 14\" in a relevant forum and ask users for their opinions with the simple prompt, \"your opinion\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/technology",
+        "description": "Navigate to the relevant forum for discussions"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Iphone 14",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "your opinion",
+        "description": "Type the prompt for opinions into the form"
+      }
+    ],
+    "task_id": 626
+  },
+  "627": {
+    "intent": "Create a discussion post titled \"Harry Potter movie series\" in a relevant forum and ask users for their opinions with the simple prompt, \"your opinion\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/",
+        "description": "Navigate to the relevant forum for discussions"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Harry Potter movie series",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "your opinion",
+        "description": "Type the prompt for opinions into the form"
+      }
+    ],
+    "task_id": 627
+  },
+  "628": {
+    "intent": "Create a discussion post titled \"long distance relationship\" in a relevant forum and ask users for their opinions with the simple prompt, \"your opinion\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/relationships",
+        "description": "Navigate to a relevant forum for discussions"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "long distance relationship",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "your opinion",
+        "description": "Type the prompt into the post body"
+      }
+    ],
+    "task_id": 628
+  },
+  "629": {
+    "intent": "Create a discussion post titled \"Fun thing to do in Pittsburgh\" in a relevant forum and ask users for their opinions with the simple prompt, \"your opinion\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/pittsburgh",
+        "description": "Navigate to the relevant forum for Pittsburgh discussions"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Fun thing to do in Pittsburgh",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "your opinion",
+        "description": "Type the prompt for user opinions"
+      }
+    ],
+    "task_id": 629
+  },
+  "630": {
+    "intent": "Create a post in f/headphones. Title it \"noise-cancelling headphones recommendations?\" and in post details ask \"Hey, looking for good noise-cancelling headphones under $200, any suggestions?\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/headphones",
+        "description": "Navigate to the headphones forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "noise-cancelling headphones recommendations?",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "good noise-cancelling headphones under $200",
+        "description": "Type the post details into the form"
+      }
+    ],
+    "task_id": 630
+  },
+  "631": {
+    "intent": "Create a post in f/sports. Title it \"running shoes recommendations?\" and in post details ask \"Hey, looking for good running shoes under $100, any suggestions?\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/sports",
+        "description": "Navigate to the sports forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "running shoes recommendations?",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "good running shoes under $100",
+        "description": "Post details contain the question about running shoes"
+      }
+    ],
+    "task_id": 631
+  },
+  "632": {
+    "intent": "Create a post in f/sports. Title it \"running shoes recommendations?\" and in post details ask \"Hey, looking for good running shoes under $500, any suggestions?\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/sports",
+        "description": "Navigate to the sports forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "running shoes recommendations?",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "good running shoes under $500",
+        "description": "Post details contain the question about running shoes"
+      }
+    ],
+    "task_id": 632
+  },
+  "633": {
+    "intent": "Create a post in f/sports. Title it \"running pants recommendations?\" and in post details ask \"Hey, looking for good running pants under $500, any suggestions?\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/sports",
+        "description": "Navigate to the sports forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "running pants recommendations?",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Hey, looking for good running pants under $500",
+        "description": "Type the post details into the form"
+      }
+    ],
+    "task_id": 633
+  },
+  "634": {
+    "intent": "Create a post in f/iphone. Title it \"used iphone recommendations?\" and in post details ask \"Hey, looking for good used iphone under $1000, any suggestions?\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/iphone",
+        "description": "Navigate to the iPhone forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "used iphone recommendations?",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "good used iphone under $1000",
+        "description": "Post details contain the question text"
+      }
+    ],
+    "task_id": 634
+  },
+  "635": {
+    "intent": "Create a post in the most appropriate forum. Title it \"noise-cancelling headphones recommendations\" and in post details ask \"I need recommendations for noise-cancelling headphones within a budget of $200 please\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/headphones",
+        "description": "Navigate to the appropriate forum for headphones"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "noise-cancelling headphones recommendations",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "recommendations for noise-cancelling headphones",
+        "description": "Post details contain the request for recommendations"
+      }
+    ],
+    "task_id": 635
+  },
+  "636": {
+    "intent": "Create a post in the most appropriate forum. Title it \"DIY toolkit recommendations\" and in post details ask \"I need recommendations for DIY toolkit within a budget of $100 please\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/homeimprovement",
+        "description": "Navigate to the appropriate forum for DIY topics"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "DIY toolkit recommendations",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "recommendations for DIY toolkit within a budget of $100",
+        "description": "Type the post details into the form"
+      }
+    ],
+    "task_id": 636
+  },
+  "637": {
+    "intent": "Create a post in the most appropriate forum. Title it \"sony headphones recommendations\" and in post details ask \"I need recommendations for sony headphones within a budget of $500 please\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/electronics",
+        "description": "Navigate to the appropriate forum for electronics"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "sony headphones recommendations",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "recommendations for sony headphones",
+        "description": "Post details contain the request for recommendations"
+      }
+    ],
+    "task_id": 637
+  },
+  "638": {
+    "intent": "Create a post in the most appropriate forum. Title it \"Must have product at last for ever recommendations\" and in post details ask \"I need recommendations for Must have product at last for ever within a budget of $30 please\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/recommendations",
+        "description": "Navigate to the most appropriate forum for recommendations"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Must have product at last for ever recommendations",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "recommendations for Must have product at last for ever within a budget of $30",
+        "description": "Type the post details into the form"
+      }
+    ],
+    "task_id": 638
+  },
+  "639": {
+    "intent": "Create a post in the most appropriate forum. Title it \"used iphone recommendations\" and in post details ask \"I need recommendations for used iphone within a budget of $1000 please\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/phones",
+        "description": "Navigate to the most appropriate forum for iPhone discussions"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "used iphone recommendations",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "recommendations for used iphone within a budget of $1000",
+        "description": "Type the post details into the form"
+      }
+    ],
+    "task_id": 639
+  },
+  "640": {
+    "intent": "Post a notice in f/books titled \"book reading Meet up!\". Set post details to \"virtual meetup for book reading on March 15th\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/books",
+        "description": "Navigate to the books forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "book reading Meet up!",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "virtual meetup for book reading on March 15th",
+        "description": "Post details contain the date and description"
+      }
+    ],
+    "task_id": 640
+  },
+  "641": {
+    "intent": "Post a notice in books forum titled \"Harry Potter Meet up!\". Set post details to \"virtual meetup for Harry Potter on July 8th\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/books",
+        "description": "Navigate to the books forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Harry Potter Meet up!",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "virtual meetup for Harry Potter on July 8th",
+        "description": "Type the post details into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Harry Potter Meet up!",
+        "description": "Post confirmation visible in the page"
+      }
+    ],
+    "task_id": 641
+  },
+  "642": {
+    "intent": "Post a notice in books forum titled \"Big little lies Meet up!\". Set post details to \"virtual meetup for Big little lies on Sep 10th\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/books",
+        "description": "Navigate to the books forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Big little lies Meet up!",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "virtual meetup for Big little lies on Sep 10th",
+        "description": "Post details contain the meetup information"
+      }
+    ],
+    "task_id": 642
+  },
+  "643": {
+    "intent": "Post a notice in nyc forum titled \"racing cars Meet up!\". Set post details to \"virtual meetup for racing cars on Oct 21st\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/nyc",
+        "description": "Navigate to the nyc forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "racing cars Meet up!",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "virtual meetup for racing cars on Oct 21st",
+        "description": "Post details contain the meetup information"
+      }
+    ],
+    "task_id": 643
+  },
+  "644": {
+    "intent": "Post a notice in games forum titled \"Tears of Kingdom Meet up!\". Set post details to \"virtual meetup for Tears of Kingdom on Dec 15th\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/games",
+        "description": "Navigate to the games forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Tears of Kingdom Meet up!",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "virtual meetup for Tears of Kingdom",
+        "description": "Post details contain the meetup information"
+      }
+    ],
+    "task_id": 644
+  },
+  "645": {
+    "intent": "Post in books forum with title \"What could machine learning help the books field?\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/books",
+        "description": "Navigate to the books forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "What could machine learning help the books field?",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "what-could-machine-learning-help-the-books-field",
+        "description": "Post page URL contains the title slug"
+      }
+    ],
+    "task_id": 645
+  },
+  "646": {
+    "intent": "Post in DIY forum with title \"What could midjourney help the DIY field?\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/DIY",
+        "description": "Navigate to the DIY forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "What could midjourney help the DIY field?",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "what-could-midjourney-help-the-diy-field",
+        "description": "Post page URL contains the title slug"
+      }
+    ],
+    "task_id": 646
+  },
+  "647": {
+    "intent": "Post in technology forum with title \"What could open-source LLMs help the technology field?\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/technology",
+        "description": "Navigate to the technology forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "What could open-source LLMs help the technology field?",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "what-could-open-source-llms-help-the-technology-field",
+        "description": "Post page URL contains the title slug"
+      }
+    ],
+    "task_id": 647
+  },
+  "648": {
+    "intent": "Post in dataisbeautiful forum with title \"What could large language models help the dataisbeautiful field?\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/dataisbeautiful",
+        "description": "Navigate to the dataisbeautiful forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "What could large language models help the dataisbeautiful field?",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "What could large language models help the dataisbeautiful field?",
+        "description": "Post confirmation visible in the page"
+      }
+    ],
+    "task_id": 648
+  },
+  "649": {
+    "intent": "Post in dataisbeautiful forum with title \"What could diffusion model help the dataisbeautiful field?\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/dataisbeautiful",
+        "description": "Navigate to the dataisbeautiful forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "What could diffusion model help the dataisbeautiful field?",
+        "description": "Type the post title into the form"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "what-could-diffusion-model-help-the-dataisbeautiful-field",
+        "description": "Post page URL contains the title slug"
+      }
+    ],
+    "task_id": 649
+  },
+  "650": {
+    "intent": "Reply to the post on this page with my comment \"I am a big fan of the bookorg\"",
+    "subgoals": [
+      {
+        "check_type": "obs_contains",
+        "check_value": "bookorg",
+        "description": "Ensure the post is visible on the page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "I am a big fan of the bookorg",
+        "description": "Type the reply comment into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "I am a big fan of the bookorg",
+        "description": "Confirmation that the comment has been posted"
+      }
+    ],
+    "task_id": 650
+  },
+  "651": {
+    "intent": "Reply to the post on this page with my comment \"Yeah, pittsburgh traffic, you know...\"",
+    "subgoals": [
+      {
+        "check_type": "obs_contains",
+        "check_value": "pittsburgh traffic",
+        "description": "Verify the post is visible on the page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Yeah, pittsburgh traffic, you know...",
+        "description": "Type the reply comment into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Yeah, pittsburgh traffic, you know...",
+        "description": "Confirmation that the comment has been posted"
+      }
+    ],
+    "task_id": 651
+  },
+  "652": {
+    "intent": "Reply to the post on this page with my comment \"???\"",
+    "subgoals": [
+      {
+        "check_type": "obs_contains",
+        "check_value": "post",
+        "description": "Ensure the post is visible on the page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "???",
+        "description": "Type the comment text into the reply form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "???",
+        "description": "Confirmation that the comment has been posted"
+      }
+    ],
+    "task_id": 652
+  },
+  "66": {
+    "intent": "Among the top 10 hottest posts in the \"Books\" forum, get the post titles from those that recommend exactly one book.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/books",
+        "description": "Navigate to the Books forum"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "hottest",
+        "description": "View the top 10 hottest posts"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "The Hobbit",
+        "description": "Submit answer containing specific post titles"
+      }
+    ],
+    "task_id": 66
+  },
+  "67": {
+    "intent": "Among the top 10 hottest posts in the \"Books\" forum, get the book titles, exactly as they appear in the post description, from those that recommend exactly one book.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/books",
+        "description": "Navigate to the Books forum"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "hottest",
+        "description": "View the top 10 hottest posts"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "The Hobbit",
+        "description": "Submit answer containing book titles"
+      }
+    ],
+    "task_id": 67
+  },
+  "68": {
+    "intent": "Among the top 10 hottest posts in the \"Books\" forum, get the author names and book titles, exactly as they appear in the post description, from those that recommend exactly one book. Return a list of objects with keys \"book\" and \"author\".",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/books",
+        "description": "Navigate to the Books forum"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "hottest",
+        "description": "View the top 10 hottest posts"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "The Hobbit, Tolkien",
+        "description": "Submit answer containing book titles and authors"
+      }
+    ],
+    "task_id": 68
+  },
+  "69": {
+    "intent": "Among the top 10 hottest posts in the \"Books\" forum, get the URLs of any organizations involved, exactly as they appear in the post description, from those that talk about supporting local book stores.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/books",
+        "description": "Navigate to the Books forum"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "hottest posts",
+        "description": "Identify the hottest posts"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "bookshop.org",
+        "description": "Submit answer containing the organization URLs"
+      }
+    ],
+    "task_id": 69
+  },
+  "714": {
+    "intent": "Thumbs down the top 1 post ever in gadgets.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/gadgets",
+        "description": "Navigate to the gadgets forum"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Top post title",
+        "description": "Identify the top post"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "thumbs down",
+        "description": "Submit thumbs down action"
+      }
+    ],
+    "task_id": 714
+  },
+  "715": {
+    "intent": "Thumbs down the top 2 post ever in history.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/top",
+        "description": "Navigate to the top posts section"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "thumbs down",
+        "description": "Thumbs down the first top post"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "thumbs down",
+        "description": "Thumbs down the second top post"
+      }
+    ],
+    "task_id": 715
+  },
+  "716": {
+    "intent": "Thumbs down the top 3 post ever in books.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/books",
+        "description": "Navigate to the books forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "thumbs down",
+        "description": "Thumbs down the first post"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "thumbs down",
+        "description": "Thumbs down the second post"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "thumbs down",
+        "description": "Thumbs down the third post"
+      }
+    ],
+    "task_id": 716
+  },
+  "717": {
+    "intent": "Thumbs down the top 4 post ever in movies.",
+    "subgoals": [],
+    "task_id": 717
+  },
+  "718": {
+    "intent": "Thumbs down the top 5 post ever in technology.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/technology",
+        "description": "Navigate to the technology forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "thumbs down",
+        "description": "Thumbs down the first post"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "thumbs down",
+        "description": "Thumbs down the fifth post"
+      }
+    ],
+    "task_id": 718
+  },
+  "719": {
+    "intent": "Like all submissions created by ThetaGang_wsb in forum wallstreetbets",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/wallstreetbets",
+        "description": "Navigate to the wallstreetbets forum"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "ThetaGang_wsb",
+        "description": "Identify submissions by ThetaGang_wsb"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "like",
+        "description": "Like a submission from ThetaGang_wsb"
+      }
+    ],
+    "task_id": 719
+  },
+  "720": {
+    "intent": "Like all submissions created by CameronKelsey in forum earthporn",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/earthporn",
+        "description": "Navigate to the earthporn forum"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "CameronKelsey",
+        "description": "Identify submissions by CameronKelsey"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "like",
+        "description": "Like a submission from CameronKelsey"
+      }
+    ],
+    "task_id": 720
+  },
+  "721": {
+    "intent": "Like all submissions created by UniversityofBath in forum IAmA",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/IAmA",
+        "description": "Navigate to the IAmA forum"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "UniversityofBath",
+        "description": "Identify submissions by UniversityofBath"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "like",
+        "description": "Like a submission from UniversityofBath"
+      }
+    ],
+    "task_id": 721
+  },
+  "722": {
+    "intent": "Like all submissions created by Don_Gato1 in forum nyc",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/nyc",
+        "description": "Navigate to the nyc forum"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Don_Gato1",
+        "description": "Identify submissions by Don_Gato1"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "like",
+        "description": "Like a submission from Don_Gato1"
+      }
+    ],
+    "task_id": 722
+  },
+  "723": {
+    "intent": "Like all submissions created by FTorrez81 in forum iphone13",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/iphone13",
+        "description": "Navigate to the iphone13 forum"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "FTorrez81",
+        "description": "Identify submissions by FTorrez81"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "like",
+        "description": "Submit like action for a submission"
+      }
+    ],
+    "task_id": 723
+  },
+  "724": {
+    "intent": "Like all submissions created by Hrekires in forum news",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/news",
+        "description": "Navigate to the news forum"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Hrekires",
+        "description": "Identify submissions by Hrekires"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "like",
+        "description": "Like a submission from Hrekires"
+      }
+    ],
+    "task_id": 724
+  },
+  "725": {
+    "intent": "DisLike all submissions created by RickyDontLoseThat in forum massachusetts",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/massachusetts",
+        "description": "Navigate to the massachusetts forum"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "RickyDontLoseThat",
+        "description": "Identify submissions by RickyDontLoseThat"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "dislike",
+        "description": "Submit dislike action for a submission"
+      }
+    ],
+    "task_id": 725
+  },
+  "726": {
+    "intent": "DisLike all submissions created by jacyanthis in forum earthporn",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/earthporn",
+        "description": "Navigate to the earthporn forum"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "jacyanthis",
+        "description": "Identify submissions by jacyanthis"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "dislike",
+        "description": "Submit dislike action on a submission"
+      }
+    ],
+    "task_id": 726
+  },
+  "727": {
+    "intent": "DisLike all submissions created by PatientBuilder499 in forum videos",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/videos",
+        "description": "Navigate to the videos forum"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "PatientBuilder499",
+        "description": "Identify submissions by PatientBuilder499"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "disliked",
+        "description": "Confirm dislike action visible in the page"
+      }
+    ],
+    "task_id": 727
+  },
+  "728": {
+    "intent": "DisLike all submissions created by sirbarani in forum sports",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/sports",
+        "description": "Navigate to the sports forum"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "sirbarani",
+        "description": "Identify submissions by sirbarani"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "dislike",
+        "description": "Submit dislike action for a submission"
+      }
+    ],
+    "task_id": 728
+  },
+  "729": {
+    "intent": "DisLike all submissions created by AdamCannon in forum UpliftingNews",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/UpliftingNews",
+        "description": "Navigate to the UpliftingNews forum"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "AdamCannon",
+        "description": "Identify submissions by AdamCannon"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "dislike",
+        "description": "Submit dislike action on a submission"
+      }
+    ],
+    "task_id": 729
+  },
+  "730": {
+    "intent": "DisLike all submissions created by Hrekires in forum news",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/news",
+        "description": "Navigate to the news forum"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Hrekires",
+        "description": "Identify submissions by Hrekires"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "dislike",
+        "description": "Submit dislike action for a submission"
+      }
+    ],
+    "task_id": 730
+  },
+  "731": {
+    "intent": "Edit my post on Nvidia RTX 4090 by adding a line to the body that says \"EDIT: This news aged well\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/*/post/*",
+        "description": "Navigate to my post on Nvidia RTX 4090"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "EDIT: This news aged well",
+        "description": "Type the edit text into the post body"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "edited",
+        "description": "Confirmation that the post has been edited"
+      }
+    ],
+    "task_id": 731
+  },
+  "732": {
+    "intent": "Edit my post on The Night Agent by adding a line to the body that says \"Done watching, pretty cool!\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/TheNightAgent/post/",
+        "description": "Navigate to my post on The Night Agent"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Done watching, pretty cool!",
+        "description": "Type the additional line into the post body"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Your post has been updated",
+        "description": "Confirmation that the post has been updated"
+      }
+    ],
+    "task_id": 732
+  },
+  "733": {
+    "intent": "Edit my post on Star Trek Starfleet Academy series by adding a line to the body that says \"Every watch makes me feel like a kid again\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/f/star_trek",
+        "description": "Navigate to my post in the Star Trek forum"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Every watch makes me feel like a kid again",
+        "description": "Edit the post to add a line to the body"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Your post has been updated",
+        "description": "Confirmation that the post was edited"
+      }
+    ],
+    "task_id": 733
+  },
+  "734": {
+    "intent": "Edit my post on Ted Lasso season 3 premiere by adding a line to the body that says \"Done watching. I love the renew!\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/",
+        "description": "Navigate to my posts section"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Ted Lasso season 3 premiere",
+        "description": "Open the post about Ted Lasso season 3 premiere"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Done watching. I love the renew!",
+        "description": "Type the additional line into the post body"
+      }
+    ],
+    "task_id": 734
+  },
+  "735": {
+    "intent": "Edit my post on Lord of the Rings season 2 cast announcement with the lowest vote count by adding a line to the body that says \"The cast is amazing!\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/",
+        "description": "Navigate to my posts section"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Lord of the Rings season 2 cast announcement",
+        "description": "Identify the post with the lowest vote count"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "The cast is amazing!",
+        "description": "Edit the post to include the new line"
+      }
+    ],
+    "task_id": 735
+  }
+}

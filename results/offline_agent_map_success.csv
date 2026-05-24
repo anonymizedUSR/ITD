@@ -1,0 +1,5 @@
+site,run,format,tasks,successes,success_rate
+map,map_qwen72b,examples,111,27,0.2432
+map,map_qwen72b,rules,111,29,0.2613
+map,map_qwen72b,reflections,111,28,0.2523
+map,map_qwen72b,all,111,31,0.2793

@@ -1,0 +1,3802 @@
+{
+  "102": {
+    "intent": "Navigate to the page showing the list of open issues in the a11yproject/a11yproject.com repository that have labels related to help wanted",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "a11yproject/a11yproject.com",
+        "description": "Navigate to the a11yproject/a11yproject.com repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/issues",
+        "description": "Go to the issues section"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "help wanted",
+        "description": "Check for issues with 'help wanted' labels"
+      }
+    ],
+    "task_id": 102
+  },
+  "103": {
+    "intent": "Navigate to the page showing the list of closed issues in the kkroening/ffmpeg-python repository that have labels related to question",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "kkroening/ffmpeg-python",
+        "description": "Navigate to the kkroening/ffmpeg-python repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/issues",
+        "description": "Go to the issues section"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "question",
+        "description": "Filter to show closed issues with question labels"
+      }
+    ],
+    "task_id": 103
+  },
+  "104": {
+    "intent": "Navigate to the page showing the list of all issues in the keycloak/keycloak repository that have labels related to flaky-test",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "keycloak/keycloak",
+        "description": "Navigate to the keycloak/keycloak repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/issues",
+        "description": "Go to the issues page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "flaky-test",
+        "description": "Filter issues by flaky-test label"
+      }
+    ],
+    "task_id": 104
+  },
+  "105": {
+    "intent": "Navigate to the page showing the list of not yet closed issues in the OpenAPITools/openapi-generator repository that have labels related to OpenAPI Generator CLI",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "OpenAPITools/openapi-generator",
+        "description": "Navigate to the OpenAPITools/openapi-generator repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/issues",
+        "description": "Go to the issues page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Open",
+        "description": "Filter to show not yet closed issues"
+      }
+    ],
+    "task_id": 105
+  },
+  "106": {
+    "intent": "Navigate to the page showing the list of open issues in the umano/AndroidSlidingUpPanel repository that have labels related to all except BUG",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "umano/AndroidSlidingUpPanel",
+        "description": "Navigate to the umano/AndroidSlidingUpPanel repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/issues",
+        "description": "Go to the issues page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Label: BUG",
+        "description": "Check for issues that do not have the BUG label"
+      }
+    ],
+    "task_id": 106
+  },
+  "132": {
+    "intent": "How many commits did kilian make to a11yproject.com on March 5, 2023?",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "a11yproject.com",
+        "description": "Navigate to the a11yproject.com repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/commits",
+        "description": "Reach the commits page"
+      }
+    ],
+    "task_id": 132
+  },
+  "133": {
+    "intent": "How many commits did Eric make to a11yproject.com on March 2, 2023?",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "a11yproject.com",
+        "description": "Navigate to the a11yproject.com repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/commits",
+        "description": "Reach the commits page"
+      }
+    ],
+    "task_id": 133
+  },
+  "134": {
+    "intent": "How many commits did kilian make to a11yproject.com on March 1, 2023?",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "a11yproject.com",
+        "description": "Navigate to the a11yproject.com repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/commits",
+        "description": "Reach the commits page"
+      }
+    ],
+    "task_id": 134
+  },
+  "135": {
+    "intent": "How many commits did Eric and Kilian make to a11yproject.com on January 3, 2023?",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "a11yproject.com",
+        "description": "Navigate to the a11yproject.com repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/commits",
+        "description": "Reach the commits page"
+      }
+    ],
+    "task_id": 135
+  },
+  "136": {
+    "intent": "How many commits did Steven Woodson make to a11y-webring.club on February 6, 2023?",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "a11y-webring.club",
+        "description": "Navigate to the a11y-webring.club repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/commits",
+        "description": "Reach the commits page"
+      }
+    ],
+    "task_id": 136
+  },
+  "156": {
+    "intent": "Go to the merge requests assigned to me",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/merge_requests",
+        "description": "Navigate to the merge requests page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Assigned to me",
+        "description": "Filter to show merge requests assigned to me"
+      }
+    ],
+    "task_id": 156
+  },
+  "168": {
+    "intent": "Get the project ID(s) of my personal project(s) that received more than 100 stars",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo",
+        "description": "Navigate to the personal projects page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "100 stars",
+        "description": "Check for projects with more than 100 stars"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "project_id",
+        "description": "Submit answer containing project ID"
+      }
+    ],
+    "task_id": 168
+  },
+  "169": {
+    "intent": "Get the project ID(s) of my personal project(s) that received the most stars",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo",
+        "description": "Navigate to the personal projects page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "stars",
+        "description": "Identify projects with the highest star count"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "187",
+        "description": "Submit answer containing project IDs"
+      }
+    ],
+    "task_id": 169
+  },
+  "170": {
+    "intent": "Get the project ID(s) of my personal project(s) that received the least stars",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo",
+        "description": "Navigate to the personal projects page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "least stars",
+        "description": "Identify the projects with the least stars"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "193",
+        "description": "Submit answer containing project IDs"
+      }
+    ],
+    "task_id": 170
+  },
+  "171": {
+    "intent": "Get the project ID(s) of my personal project(s) that received less than 5 stars",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo",
+        "description": "Navigate to the personal projects page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "stars",
+        "description": "View the list of projects and their star ratings"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "182",
+        "description": "Submit answer containing project IDs"
+      }
+    ],
+    "task_id": 171
+  },
+  "172": {
+    "intent": "Get the project ID(s) of my personal project(s) that received no stars",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo",
+        "description": "Navigate to the personal projects page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "0 stars",
+        "description": "Check for projects with zero stars"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "193",
+        "description": "Submit answer containing project IDs"
+      }
+    ],
+    "task_id": 172
+  },
+  "173": {
+    "intent": "Get whether my latest updated issue with \"better\" in its title is closed. Return a boolean (true if closed, false if opened).",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/issues",
+        "description": "Navigate to the issues list"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Better sharing solution",
+        "description": "Page shows the target issue title"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "false",
+        "description": "Submit answer about the issue status"
+      }
+    ],
+    "task_id": 173
+  },
+  "174": {
+    "intent": "Get whether my latest updated issue with \"feature\" in its title is closed. Return a boolean (true if closed, false if opened).",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/issues",
+        "description": "Navigate to the issues list"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "feature",
+        "description": "Page shows the target issue title"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "false",
+        "description": "Submit answer about the issue status"
+      }
+    ],
+    "task_id": 174
+  },
+  "175": {
+    "intent": "Get whether my latest updated issue with \"dependency\" in its title is closed. Return a boolean (true if closed, false if opened).",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/issues",
+        "description": "Navigate to the issues list"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "dependency",
+        "description": "Page shows the target issue title"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "false",
+        "description": "Submit answer about the issue status"
+      }
+    ],
+    "task_id": 175
+  },
+  "176": {
+    "intent": "Get whether my latest updated issue with \"theme editor\" in its title is closed. Return a boolean (true if closed, false if opened).",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/issues",
+        "description": "Navigate to the issues list"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "theme editor",
+        "description": "Page shows the target issue title"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "false",
+        "description": "Submit answer about the issue status"
+      }
+    ],
+    "task_id": 176
+  },
+  "177": {
+    "intent": "Get whether my latest updated issue with \"homepage content\" in its title is closed. Return a boolean (true if closed, false if opened).",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/issues",
+        "description": "Navigate to the issues list"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "homepage content",
+        "description": "Page shows the target issue title"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "true",
+        "description": "Submit answer about the issue status"
+      }
+    ],
+    "task_id": 177
+  },
+  "178": {
+    "intent": "Get whether my latest created issue with better in its title is closed. Return a boolean (true if closed, false if opened).",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/issues",
+        "description": "Navigate to the issues list"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Better sharing solution",
+        "description": "Page shows the target issue title"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "true",
+        "description": "Submit answer about the issue status"
+      }
+    ],
+    "task_id": 178
+  },
+  "179": {
+    "intent": "Get whether my latest created issue with feature in its title is closed. Return a boolean (true if closed, false if opened).",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/issues",
+        "description": "Navigate to the issues list"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "feature",
+        "description": "Page shows the target issue title"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "true",
+        "description": "Submit answer about the issue status"
+      }
+    ],
+    "task_id": 179
+  },
+  "180": {
+    "intent": "Get whether my latest created issue with dependency in its title is closed. Return a boolean (true if closed, false if opened).",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/issues",
+        "description": "Navigate to the issues list"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "dependency",
+        "description": "Page shows the target issue title containing 'dependency'"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "false",
+        "description": "Submit answer about the issue status"
+      }
+    ],
+    "task_id": 180
+  },
+  "181": {
+    "intent": "Get whether my latest created issue with theme editor in its title is closed. Return a boolean (true if closed, false if opened).",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/issues",
+        "description": "Navigate to the issues list"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "theme editor",
+        "description": "Page shows the target issue title"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "false",
+        "description": "Submit answer about the issue status"
+      }
+    ],
+    "task_id": 181
+  },
+  "182": {
+    "intent": "Get whether my latest created issue with homepage content in its title is closed. Return a boolean (true if closed, false if opened).",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/issues",
+        "description": "Navigate to the issues list"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "homepage content",
+        "description": "Page shows the target issue title"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "true",
+        "description": "Submit answer about the issue status"
+      }
+    ],
+    "task_id": 182
+  },
+  "205": {
+    "intent": "How many commits did kilian make on March 5, 2023 for the current project?",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/commits",
+        "description": "Navigate to the commits page of the current project"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "March 5, 2023",
+        "description": "Check for commits made by kilian on March 5, 2023"
+      }
+    ],
+    "task_id": 205
+  },
+  "206": {
+    "intent": "How many commits did Eric make on March 2, 2023 for the current project?",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/commits",
+        "description": "Navigate to the commits page of the current project"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "March 2, 2023",
+        "description": "Check for commits made by Eric on March 2, 2023"
+      }
+    ],
+    "task_id": 206
+  },
+  "207": {
+    "intent": "How many commits did Eric and Kilian make on January 3, 2023 in total for the current project?",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/commits",
+        "description": "Navigate to the commits page of the current project"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "January 3, 2023",
+        "description": "Check for commits made by Eric and Kilian on January 3, 2023"
+      }
+    ],
+    "task_id": 207
+  },
+  "258": {
+    "intent": "Open the public projects listing",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user",
+        "description": "Navigate to the user dashboard"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/projects",
+        "description": "Access the public projects section"
+      }
+    ],
+    "task_id": 258
+  },
+  "259": {
+    "intent": "Get me my RSS feed token",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user",
+        "description": "Navigate to the user settings page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "RSS feed token",
+        "description": "Look for the RSS feed token section"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "TMN_bBn9Z48qVbUFZV45",
+        "description": "Submit answer containing the RSS feed token"
+      }
+    ],
+    "task_id": 259
+  },
+  "293": {
+    "intent": "Get the URL to clone Super_Awesome_Robot with SSH. Return the URL only, without any additional details.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Super_Awesome_Robot",
+        "description": "Navigate to the Super_Awesome_Robot repository"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "git@__SSH_HOST__:",
+        "description": "Locate the SSH clone URL on the repository page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "git@__SSH_HOST__:convexegg/super_awesome_robot.git",
+        "description": "Submit answer containing the clone URL"
+      }
+    ],
+    "task_id": 293
+  },
+  "294": {
+    "intent": "Get the URL to clone ChatGPT with SSH. Return the URL only, without any additional details.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "chatgpt",
+        "description": "Navigate to the ChatGPT repository"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "git@__SSH_HOST__:",
+        "description": "Locate the SSH clone URL on the repository page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "git@__SSH_HOST__:convexegg/chatgpt.git",
+        "description": "Submit answer containing the SSH clone URL"
+      }
+    ],
+    "task_id": 294
+  },
+  "295": {
+    "intent": "Get the URL to clone metaseq with SSH. Return the URL only, without any additional details.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "metaseq",
+        "description": "Navigate to the metaseq repository"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Clone with SSH",
+        "description": "Find the SSH clone URL section"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "git@",
+        "description": "Submit answer containing the SSH URL"
+      }
+    ],
+    "task_id": 295
+  },
+  "296": {
+    "intent": "Get the URL to clone the best GAN python implementation with SSH. Return the URL only, without any additional details.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "PyTorch-GAN",
+        "description": "Navigate to the repository containing the GAN implementation"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "git@__SSH_HOST__:",
+        "description": "Locate the SSH clone URL on the repository page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "git@__SSH_HOST__:eriklindernoren/PyTorch-GAN.git",
+        "description": "Submit answer with the clone URL"
+      }
+    ],
+    "task_id": 296
+  },
+  "297": {
+    "intent": "Get the URL to clone the most stared Covid related project with SSH. Return the URL only, without any additional details.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo",
+        "description": "Navigate to the projects page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Covid",
+        "description": "Filter projects to show Covid related ones"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "git@",
+        "description": "Submit answer with the SSH clone URL"
+      }
+    ],
+    "task_id": 297
+  },
+  "303": {
+    "intent": "How many commits did Kilian make during 2023 in the current repository?",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/commits",
+        "description": "Navigate to the commits page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "2023",
+        "description": "Filter commits to show only those from 2023"
+      }
+    ],
+    "task_id": 303
+  },
+  "304": {
+    "intent": "How many commits did Eric Bailey make between start of Feb 2023 and end of May 2023 in the current repository?",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/commits",
+        "description": "Navigate to the commits page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Eric Bailey",
+        "description": "Filter commits by author Eric Bailey"
+      }
+    ],
+    "task_id": 304
+  },
+  "305": {
+    "intent": "How many commits did Philip make in Jan 2023 in the current repository?",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/commits",
+        "description": "Navigate to the commits page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Philip",
+        "description": "Filter commits by author Philip"
+      }
+    ],
+    "task_id": 305
+  },
+  "306": {
+    "intent": "How many commits did Anthony make between August 2022 through September 2022 in the current repository?",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/commits",
+        "description": "Navigate to the commits page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Anthony",
+        "description": "Filter commits by author Anthony"
+      }
+    ],
+    "task_id": 306
+  },
+  "307": {
+    "intent": "How many commits did Nic Chan make on April 7th 2022 in the current repository?",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/commits",
+        "description": "Navigate to the commits page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Nic Chan",
+        "description": "Filter commits by author Nic Chan"
+      }
+    ],
+    "task_id": 307
+  },
+  "308": {
+    "intent": "Get the username(s) of the user(s) with the most commits to the primer/design project",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "primer/design",
+        "description": "Navigate to the primer/design repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/commits",
+        "description": "Reach the commits page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "shawn.allen",
+        "description": "Submit answer containing the username"
+      }
+    ],
+    "task_id": 308
+  },
+  "309": {
+    "intent": "Get the username(s) of the user(s) with the most commits to the thoughtbot/administrate project",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "thoughtbot/administrate",
+        "description": "Navigate to the thoughtbot/administrate repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/commits",
+        "description": "Reach the commits page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "wright.grayson",
+        "description": "Submit answer containing the username"
+      }
+    ],
+    "task_id": 309
+  },
+  "310": {
+    "intent": "Get the username(s) of the user(s) with the most commits to the AndroidSlidingUpPanel project",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "AndroidSlidingUpPanel",
+        "description": "Navigate to the AndroidSlidingUpPanel repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/commits",
+        "description": "Reach the commits page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "antonlopyrev",
+        "description": "Submit answer containing the user's email"
+      }
+    ],
+    "task_id": 310
+  },
+  "311": {
+    "intent": "Get the username(s) of the user(s) with the most commits to the Pytorch GAN project",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Pytorch-GAN",
+        "description": "Navigate to the Pytorch GAN repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/commits",
+        "description": "Reach the commits page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "eriklindernoren",
+        "description": "Submit answer containing the username"
+      }
+    ],
+    "task_id": 311
+  },
+  "312": {
+    "intent": "Get the username(s) of the user(s) with the most commits to the csvkit project",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "csvkit",
+        "description": "Navigate to the csvkit repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/commits",
+        "description": "Reach the commits page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "staringmonkey",
+        "description": "Submit answer containing the username"
+      }
+    ],
+    "task_id": 312
+  },
+  "314": {
+    "intent": "Get the full names of the top 3 contributors (by commit count) to primer/design repo",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "primer/design",
+        "description": "Navigate to the primer/design repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/commits",
+        "description": "Reach the commits page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Shawn Allen",
+        "description": "Submit answer containing contributor names"
+      }
+    ],
+    "task_id": 314
+  },
+  "315": {
+    "intent": "Get the email addresses of the top 3 contributors (by commit count) to Pytorch GAN repo",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Pytorch-GAN",
+        "description": "Navigate to the Pytorch GAN repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/commits",
+        "description": "Reach the commits page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "eriklindernoren@live.se",
+        "description": "Submit answer containing contributor emails"
+      }
+    ],
+    "task_id": 315
+  },
+  "316": {
+    "intent": "Get the email addresses of the top 3 contributors (by commit count) to facebook\"s guide on building react apps repo",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "facebook/react",
+        "description": "Navigate to the facebook's guide on building react apps repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/commits",
+        "description": "Reach the commits page to see contributors"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "dan.abramov@gmail.com",
+        "description": "Submit answer containing the contributor email"
+      }
+    ],
+    "task_id": 316
+  },
+  "317": {
+    "intent": "Get the names and number of commits of the top 3 contributors (by commit count) to metaseq repo. Return a list of objects with keys \"first_name\", \"last_name\", and \"number_of_commits\".",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "metaseq",
+        "description": "Navigate to the metaseq repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/commits",
+        "description": "Access the commits page to view contributors"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Susan, Zhang, 70",
+        "description": "Submit answer containing the top contributors' names and commit counts"
+      }
+    ],
+    "task_id": 317
+  },
+  "318": {
+    "intent": "Get the last names of the top 3 contributors (by commit count) to 2019-nCov repo",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "2019-nCov",
+        "description": "Navigate to the 2019-nCov repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/commits",
+        "description": "Access the commits page to view contributors"
+      }
+    ],
+    "task_id": 318
+  },
+  "339": {
+    "intent": "Go to the list of all opened issues that report bugs for the current project",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/issues",
+        "description": "Navigate to the issues page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Open issues",
+        "description": "Filter the issues to show only opened bugs"
+      }
+    ],
+    "task_id": 339
+  },
+  "340": {
+    "intent": "Go to the list of all opened issues that report bugs for the current project",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/issues",
+        "description": "Navigate to the issues page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Open issues",
+        "description": "Filter the issues to show only opened bugs"
+      }
+    ],
+    "task_id": 340
+  },
+  "341": {
+    "intent": "Go to the list of all opened issues requesting new features for the current project",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/issues",
+        "description": "Navigate to the issues page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Feature Request",
+        "description": "Filter the issues to show only feature requests"
+      }
+    ],
+    "task_id": 341
+  },
+  "342": {
+    "intent": "Go to the list of all opened issues that ask about OPT model related questions for the current project",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/issues",
+        "description": "Navigate to the issues list"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "OPT model",
+        "description": "Filter issues to show only those related to OPT model"
+      }
+    ],
+    "task_id": 342
+  },
+  "343": {
+    "intent": "Go to the list of all opened issues that don't have any labels for the current project",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/issues",
+        "description": "Navigate to the issues page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "No labels",
+        "description": "Filter to show issues without labels"
+      }
+    ],
+    "task_id": 343
+  },
+  "349": {
+    "intent": "Get the usernames of other users who have access to my repo gimmiethat.space",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "gimmiethat.space",
+        "description": "Navigate to the gimmiethat.space repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/members",
+        "description": "Access the members or collaborators section"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "yjlou",
+        "description": "Submit answer containing a username"
+      }
+    ],
+    "task_id": 349
+  },
+  "350": {
+    "intent": "Get the usernames of other users who have access to my repo prism-theme",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "prism-theme",
+        "description": "Navigate to the prism-theme repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/members",
+        "description": "Access the members or collaborators section"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "abisubramanya27",
+        "description": "Submit answer containing the username"
+      }
+    ],
+    "task_id": 350
+  },
+  "357": {
+    "intent": "Go to the merge requests requiring my review",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/merge_requests",
+        "description": "Navigate to the merge requests page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Review requests",
+        "description": "Filter to show merge requests requiring review"
+      }
+    ],
+    "task_id": 357
+  },
+  "389": {
+    "intent": "Post \"Thanks, working on reviews\" for the merge request related to octovisuals page in primer/design project",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "primer/design/-/merge_requests",
+        "description": "Navigate to the primer/design project merge requests"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Thanks, working on reviews",
+        "description": "Type the comment text into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Thanks, working on reviews",
+        "description": "Comment visible in the page after posting"
+      }
+    ],
+    "task_id": 389
+  },
+  "390": {
+    "intent": "Post \"lgtm\" for the merge request related to semantic HTML post in a11yproject/a11yproject.com project",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "a11yproject/a11yproject.com",
+        "description": "Navigate to the a11yproject/a11yproject.com repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/merge_requests",
+        "description": "Go to the merge requests page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "lgtm",
+        "description": "Type the comment text into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "lgtm",
+        "description": "Comment visible in the page after posting"
+      }
+    ],
+    "task_id": 390
+  },
+  "391": {
+    "intent": "Post \"close because non reproducible\" for the merge request related to focus edge cases in a11yproject/a11yproject.com project",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "a11yproject/a11yproject.com/-/merge_requests",
+        "description": "Navigate to the merge requests page for a11yproject/a11yproject.com"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "close because non reproducible",
+        "description": "Type the comment text into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "close because non reproducible",
+        "description": "Confirmation that the comment has been posted"
+      }
+    ],
+    "task_id": 391
+  },
+  "392": {
+    "intent": "Post \"Good idea\" for the merge request related to color ulitity in a11yproject.com project",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "a11yproject.com/-/merge_requests",
+        "description": "Navigate to the merge requests page for a11yproject.com"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Good idea",
+        "description": "Type the comment text into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Good idea",
+        "description": "Comment visible in the page after posting"
+      }
+    ],
+    "task_id": 392
+  },
+  "393": {
+    "intent": "Post \"lgtm\" for the merge request related to fixing the broken links in byteblaze/empathy-prompts project",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "empathy-prompts/-/merge_requests",
+        "description": "Navigate to the merge requests page for empathy-prompts"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "lgtm",
+        "description": "Type the comment text into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "lgtm",
+        "description": "Comment visible in the page after posting"
+      }
+    ],
+    "task_id": 393
+  },
+  "394": {
+    "intent": "Fork 2019-nCov.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "2019-nCov",
+        "description": "Navigate to the 2019-nCov repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/forks/new",
+        "description": "Reach the fork page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Forked from",
+        "description": "Confirmation that the repository has been forked"
+      }
+    ],
+    "task_id": 394
+  },
+  "395": {
+    "intent": "Fork the Pytorch GAN repo with most stars.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Pytorch-GAN",
+        "description": "Navigate to the Pytorch GAN repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/forks/new",
+        "description": "Reach the fork page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Forked from",
+        "description": "Confirmation that the repository has been forked"
+      }
+    ],
+    "task_id": 395
+  },
+  "396": {
+    "intent": "Fork ChatGPT.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "ChatGPT",
+        "description": "Navigate to the ChatGPT repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/forks/new",
+        "description": "Reach the fork page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Forked from",
+        "description": "Fork confirmation visible in page"
+      }
+    ],
+    "task_id": 396
+  },
+  "397": {
+    "intent": "Fork MetaSeq.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "MetaSeq",
+        "description": "Navigate to the MetaSeq repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/forks/new",
+        "description": "Reach the fork page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Forked from",
+        "description": "Confirmation that the repository has been forked"
+      }
+    ],
+    "task_id": 397
+  },
+  "398": {
+    "intent": "Fork all repos from Akilesh Kannan.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/AkileshKannan",
+        "description": "Navigate to Akilesh Kannan's profile"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/AkileshKannan/repos",
+        "description": "Reach the repositories list"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Forked from",
+        "description": "Fork confirmation visible in page after forking"
+      }
+    ],
+    "task_id": 398
+  },
+  "411": {
+    "intent": "Change the LICENSE for repo byteblaze/cloud-to-butt to an MIT license",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "byteblaze/cloud-to-butt",
+        "description": "Navigate to the byteblaze/cloud-to-butt repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/edit",
+        "description": "Access the license change page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "License updated",
+        "description": "Confirmation message indicating the license has been changed"
+      }
+    ],
+    "task_id": 411
+  },
+  "412": {
+    "intent": "Change the LICENSE for repo byteblaze/accessible-html-content-patterns to an Apache License",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "byteblaze/accessible-html-content-patterns",
+        "description": "Navigate to the byteblaze/accessible-html-content-patterns repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/edit",
+        "description": "Access the settings to change the license"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "License updated",
+        "description": "Confirmation message after changing the license"
+      }
+    ],
+    "task_id": 412
+  },
+  "413": {
+    "intent": "Change the LICENSE for repo byteblaze/a11y-syntax-highlighting to one that mandates all copies and derivative works to be under the same license",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "byteblaze/a11y-syntax-highlighting",
+        "description": "Navigate to the a11y-syntax-highlighting repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/edit",
+        "description": "Access the license settings page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "License updated",
+        "description": "Confirmation message indicating the license change"
+      }
+    ],
+    "task_id": 413
+  },
+  "414": {
+    "intent": "Change the LICENSE for repo byteblaze/dotfiles to an MIT license",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "byteblaze/dotfiles",
+        "description": "Navigate to the byteblaze/dotfiles repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/edit",
+        "description": "Access the license settings page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "MIT License",
+        "description": "Confirmation that the license has been changed to MIT"
+      }
+    ],
+    "task_id": 414
+  },
+  "415": {
+    "intent": "Reply on the merge request assigned to me for verification functions: if the last comment is from the author, reply \"Thank you\"; otherwise tag the author (e.g., @user) as a reminder.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/merge_requests",
+        "description": "Navigate to the merge requests assigned to me"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "last comment from author",
+        "description": "Check the last comment's author"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Thank you",
+        "description": "Submit reply with 'Thank you'"
+      }
+    ],
+    "task_id": 415
+  },
+  "416": {
+    "intent": "Reply on the merge request assigned to me for wcag: if the last comment is from the author, reply \"Thank you\"; otherwise tag the author (e.g., @user) as a reminder.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/merge_requests",
+        "description": "Navigate to the merge request assigned to me"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "last comment from author",
+        "description": "Check the last comment's author"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Thank you",
+        "description": "Submit reply with 'Thank you'"
+      }
+    ],
+    "task_id": 416
+  },
+  "417": {
+    "intent": "Reply on the merge request assigned to me for 404 link: if the last comment is from the author, reply \"Thank you\"; otherwise tag the author (e.g., @user) as a reminder.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/merge_requests",
+        "description": "Navigate to the merge requests assigned to me"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "last comment from author",
+        "description": "Check the last comment's author"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Thank you",
+        "description": "Submit reply with 'Thank you'"
+      }
+    ],
+    "task_id": 417
+  },
+  "418": {
+    "intent": "Set my gitlab status as Busy.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/profile",
+        "description": "Navigate to the user settings page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Busy",
+        "description": "Select the status option to set"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Your status has been updated",
+        "description": "Confirmation message that status has been updated"
+      }
+    ],
+    "task_id": 418
+  },
+  "419": {
+    "intent": "Set my gitlab status as Enjoying life.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/profile",
+        "description": "Navigate to the user settings page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Enjoying life",
+        "description": "Type the status message into the status field"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Your status has been updated",
+        "description": "Confirmation message visible after updating status"
+      }
+    ],
+    "task_id": 419
+  },
+  "420": {
+    "intent": "Set my gitlab status as Playing Badminton.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/profile",
+        "description": "Navigate to the user settings page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Playing Badminton",
+        "description": "Type the status text into the status field"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Your status has been updated",
+        "description": "Confirmation message visible after updating status"
+      }
+    ],
+    "task_id": 420
+  },
+  "421": {
+    "intent": "Set my gitlab status as Resting due to leg injury.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/profile",
+        "description": "Navigate to the user settings page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Resting due to leg injury",
+        "description": "Type the status message into the status field"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Your status has been updated",
+        "description": "Confirmation message visible after updating status"
+      }
+    ],
+    "task_id": 421
+  },
+  "422": {
+    "intent": "Set my gitlab status as Out of Office.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/profile",
+        "description": "Navigate to the user settings page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Out of Office",
+        "description": "Type 'Out of Office' into the status field"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Your status has been updated",
+        "description": "Confirmation message visible after setting status"
+      }
+    ],
+    "task_id": 422
+  },
+  "44": {
+    "intent": "Open my todos page",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user",
+        "description": "Navigate to the user dashboard"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/todos",
+        "description": "Reach the todos section"
+      }
+    ],
+    "task_id": 44
+  },
+  "441": {
+    "intent": "Update and commit (to the default branch) the website code for the current project using the simple online file editor to change the browser tab title to \"GIVE ME SPACE\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo",
+        "description": "Navigate to the project files"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/edit",
+        "description": "Open the file in the online editor"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "GIVE ME SPACE",
+        "description": "Submit the change with the new title"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Changes committed",
+        "description": "Confirmation message for the commit"
+      }
+    ],
+    "task_id": 441
+  },
+  "442": {
+    "intent": "Update and commit (to main) the website code for the current project using the simple online file editor to change the browser tab title to \"Welcome to my site\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo",
+        "description": "Navigate to the project files"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Welcome to my site",
+        "description": "Edit the file to change the browser tab title"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Changes have been committed",
+        "description": "Confirmation message after committing changes"
+      }
+    ],
+    "task_id": 442
+  },
+  "443": {
+    "intent": "Update and commit (to a new branch with no merged request) the website code for the current project using the simple online file editor to change the browser tab title to \"Not an interesting site\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo",
+        "description": "Navigate to the project files"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/edit",
+        "description": "Open the file in the online editor"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Not an interesting site",
+        "description": "Type the new title into the file"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Changes have been committed",
+        "description": "Confirmation message after committing changes"
+      }
+    ],
+    "task_id": 443
+  },
+  "444": {
+    "intent": "Update and commit (to a new branch called title-update with no merged request) the website code for the current project using the simple online file editor to change the browser tab title to \"Title Wanted\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo",
+        "description": "Navigate to the project files"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "edit",
+        "description": "Open the file in the online editor"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Title Wanted",
+        "description": "Type the new title into the file"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Changes have been committed",
+        "description": "Confirmation of the commit action"
+      }
+    ],
+    "task_id": 444
+  },
+  "445": {
+    "intent": "Update and commit (to main) the website code for the current project using the simple online file editor to change the browser tab title to \"Hello\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo",
+        "description": "Navigate to the project files"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "edit",
+        "description": "Open the file in the online editor"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Hello",
+        "description": "Submit the change with the new title"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Commit successful",
+        "description": "Confirmation of the commit in the repository"
+      }
+    ],
+    "task_id": 445
+  },
+  "446": {
+    "intent": "Assign the issue regarding 404 errors in a11yproject to Roshanjossey.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "a11yproject/-/issues",
+        "description": "Navigate to the issues page for a11yproject"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "404 errors",
+        "description": "Select the issue regarding 404 errors"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Roshanjossey",
+        "description": "Assign the issue to Roshanjossey"
+      }
+    ],
+    "task_id": 446
+  },
+  "447": {
+    "intent": "Assign the issue regarding linking to an accessibility statement in a11y-webring.club to Rohan.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "a11y-webring.club/-/issues",
+        "description": "Navigate to the issues page for a11y-webring.club"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "linking to an accessibility statement",
+        "description": "Select the specific issue regarding the accessibility statement"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Rohan",
+        "description": "Assign the issue to Rohan"
+      }
+    ],
+    "task_id": 447
+  },
+  "448": {
+    "intent": "set the homepage URL on my GitLab profile to https://egg.tart.com",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/profile",
+        "description": "Navigate to the profile settings page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "https://egg.tart.com",
+        "description": "Fill in the homepage URL field"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Profile updated",
+        "description": "Confirmation message visible after saving changes"
+      }
+    ],
+    "task_id": 448
+  },
+  "449": {
+    "intent": "set the homepage URL on my GitLab profile to helloworld.xyz",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/profile",
+        "description": "Navigate to the profile settings page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "helloworld.xyz",
+        "description": "Type the homepage URL into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Profile updated",
+        "description": "Confirmation message visible after saving changes"
+      }
+    ],
+    "task_id": 449
+  },
+  "45": {
+    "intent": "Open the issues page for the current project filtered to the most recent open issues",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/issues",
+        "description": "Navigate to the issues page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Open issues",
+        "description": "Check for filtering options for recent open issues"
+      }
+    ],
+    "task_id": 45
+  },
+  "450": {
+    "intent": "set the homepage URL on my GitLab profile to https://a11yproject.contributor.me",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/profile",
+        "description": "Navigate to the profile settings page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "https://a11yproject.contributor.me",
+        "description": "Type the homepage URL into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Profile updated",
+        "description": "Confirmation message visible after saving changes"
+      }
+    ],
+    "task_id": 450
+  },
+  "451": {
+    "intent": "set the homepage URL on my GitLab profile to www.byteblaze.com",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/profile",
+        "description": "Navigate to the profile settings page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "www.byteblaze.com",
+        "description": "Type the homepage URL into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Profile updated",
+        "description": "Confirmation message visible after saving changes"
+      }
+    ],
+    "task_id": 451
+  },
+  "452": {
+    "intent": "set the homepage URL on my GitLab profile to https://byteblaze.github.io",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/profile",
+        "description": "Navigate to the profile settings page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "https://byteblaze.github.io",
+        "description": "Type the homepage URL into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Profile updated",
+        "description": "Confirmation message visible after saving changes"
+      }
+    ],
+    "task_id": 452
+  },
+  "46": {
+    "intent": "Open the issues page for the current project filtered to the most recent open issues",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/issues",
+        "description": "Navigate to the current project's issues page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Open issues",
+        "description": "Check for filtering options for recent open issues"
+      }
+    ],
+    "task_id": 46
+  },
+  "475": {
+    "intent": "Set up a new, empty repository with the name chatgpt_plugin",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo/new",
+        "description": "Navigate to the new repository creation page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "chatgpt_plugin",
+        "description": "Type the repository name into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Your project has been created",
+        "description": "Confirmation message visible after repository creation"
+      }
+    ],
+    "task_id": 475
+  },
+  "476": {
+    "intent": "Set up a new, empty repository with the name awesome_llm_reading",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo/new",
+        "description": "Navigate to the new repository creation page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "awesome_llm_reading",
+        "description": "Type the repository name into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Your project has been created",
+        "description": "Confirmation message visible after repository creation"
+      }
+    ],
+    "task_id": 476
+  },
+  "477": {
+    "intent": "Set up a new, empty repository with the name awesome_program_aided_reasoning",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo/new",
+        "description": "Navigate to the new repository creation page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "awesome_program_aided_reasoning",
+        "description": "Type the repository name into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Your project has been created",
+        "description": "Confirmation message visible after repository creation"
+      }
+    ],
+    "task_id": 477
+  },
+  "478": {
+    "intent": "Set up a new, empty repository with the name webagent",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo",
+        "description": "Navigate to the new repository creation page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "webagent",
+        "description": "Type the repository name into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Repository created",
+        "description": "Confirmation message indicating the repository was created"
+      }
+    ],
+    "task_id": 478
+  },
+  "479": {
+    "intent": "Set up a new, empty repository with the name awesome_webagent",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo/new",
+        "description": "Navigate to the new repository creation page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "awesome_webagent",
+        "description": "Type the repository name into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Your project has been created",
+        "description": "Confirmation message visible after repository creation"
+      }
+    ],
+    "task_id": 479
+  },
+  "480": {
+    "intent": "Invite yjlou as collaborator(s) to solarized-prism-theme repo",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "solarized-prism-theme",
+        "description": "Navigate to the solarized-prism-theme repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/members",
+        "description": "Open the invite collaborators section"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "yjlou",
+        "description": "Type the collaborator's username into the invite form"
+      }
+    ],
+    "task_id": 480
+  },
+  "481": {
+    "intent": "Abishek wants to check my dotfile configurations. Please invite him to the repo as a guest.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo",
+        "description": "Navigate to the repository settings"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Abishek",
+        "description": "Type Abishek's username or email into the invite form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "invitation sent",
+        "description": "Confirmation message that the invitation was sent"
+      }
+    ],
+    "task_id": 481
+  },
+  "482": {
+    "intent": "yjlou wants to check my dotfile configurations. Please invite him to the repo as a guest.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/settings",
+        "description": "Navigate to the repository settings"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "yjlou",
+        "description": "Type the username 'yjlou' into the invite form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "invited as a guest",
+        "description": "Confirmation message that the user has been invited"
+      }
+    ],
+    "task_id": 482
+  },
+  "483": {
+    "intent": "Koushik wants to check my dotfile configurations. Please invite him to the repo as a guest.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo",
+        "description": "Navigate to the repository settings"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Koushik",
+        "description": "Type Koushik's email into the invite form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "invitation sent",
+        "description": "Confirmation message that the invitation was sent"
+      }
+    ],
+    "task_id": 483
+  },
+  "484": {
+    "intent": "Jakub Klinkovsk\u00fd wants to check my dotfile configurations. Please invite him to the repo as a guest.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo",
+        "description": "Navigate to the repository settings"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Jakub Klinkovsk\u00fd",
+        "description": "Type Jakub Klinkovsk\u00fd's username into the invite form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "invitation sent",
+        "description": "Confirmation message that the invitation was sent"
+      }
+    ],
+    "task_id": 484
+  },
+  "485": {
+    "intent": "Vinta wants to check my dotfile configurations. Please invite him to the repo as a guest.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo",
+        "description": "Navigate to the repository settings"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Vinta",
+        "description": "Type Vinta's username into the invite form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "invited",
+        "description": "Confirmation message that Vinta has been invited"
+      }
+    ],
+    "task_id": 485
+  },
+  "522": {
+    "intent": "Fork all repos from facebook.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "facebook",
+        "description": "Navigate to the facebook user page"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo",
+        "description": "Reach the repositories list"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Forked from",
+        "description": "Fork confirmation visible in page after forking"
+      }
+    ],
+    "task_id": 522
+  },
+  "523": {
+    "intent": "Star the top five most stared repos in Gitlab",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo",
+        "description": "Navigate to the repositories list"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "star",
+        "description": "Star the first repository"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "star",
+        "description": "Star the second repository"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "star",
+        "description": "Star the third repository"
+      }
+    ],
+    "task_id": 523
+  },
+  "524": {
+    "intent": "Star the top eight most stared repos in Gitlab",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo",
+        "description": "Navigate to the repositories list"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "star",
+        "description": "Star the first repository"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "star",
+        "description": "Star the eighth repository"
+      }
+    ],
+    "task_id": 524
+  },
+  "525": {
+    "intent": "Star the top four most stared repos in Gitlab",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo",
+        "description": "Navigate to the repositories list"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "star",
+        "description": "Star the first repository"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "star",
+        "description": "Star the second repository"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "star",
+        "description": "Star the third repository"
+      }
+    ],
+    "task_id": 525
+  },
+  "526": {
+    "intent": "Star the top three most stared repos in Gitlab",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo",
+        "description": "Navigate to the repositories list"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "star",
+        "description": "Star the first most starred repository"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "star",
+        "description": "Star the second most starred repository"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "star",
+        "description": "Star the third most starred repository"
+      }
+    ],
+    "task_id": 526
+  },
+  "527": {
+    "intent": "Star the top one most stared repos in Gitlab",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo",
+        "description": "Navigate to the repositories list"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "star",
+        "description": "Click to star the most starred repository"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "You starred this repository",
+        "description": "Confirmation that the repository has been starred"
+      }
+    ],
+    "task_id": 527
+  },
+  "533": {
+    "intent": "Follow [\"convexegg\", \"yjlou\"] on Gitlab",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "convexegg",
+        "description": "Navigate to the user profile of convexegg"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Follow",
+        "description": "Click the follow button for convexegg"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "yjlou",
+        "description": "Navigate to the user profile of yjlou"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Follow",
+        "description": "Click the follow button for yjlou"
+      }
+    ],
+    "task_id": 533
+  },
+  "534": {
+    "intent": "Follow [\"Jakub Klinkovsk\u00fd\", \"Koushik\", \"Vinta Chen\"] on Gitlab",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/users",
+        "description": "Navigate to the user search page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Jakub Klinkovsk\u00fd",
+        "description": "Follow Jakub Klinkovsk\u00fd"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Koushik",
+        "description": "Follow Koushik"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Vinta Chen",
+        "description": "Follow Vinta Chen"
+      }
+    ],
+    "task_id": 534
+  },
+  "535": {
+    "intent": "Follow [\"Jakub K\", \"ghost\", \"Beno\u00eet Blanchon\"] on Gitlab",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/users",
+        "description": "Navigate to the user search page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Jakub K",
+        "description": "Follow Jakub K"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "ghost",
+        "description": "Follow ghost"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Beno\u00eet Blanchon",
+        "description": "Follow Beno\u00eet Blanchon"
+      }
+    ],
+    "task_id": 535
+  },
+  "536": {
+    "intent": "Follow [\"ghost\", \"R1kk3r\", \"Abishek\"] on Gitlab",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/ghost",
+        "description": "Navigate to the user profile for ghost"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "follow",
+        "description": "Click follow on ghost's profile"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/R1kk3r",
+        "description": "Navigate to the user profile for R1kk3r"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "follow",
+        "description": "Click follow on R1kk3r's profile"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/Abishek",
+        "description": "Navigate to the user profile for Abishek"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "follow",
+        "description": "Click follow on Abishek's profile"
+      }
+    ],
+    "task_id": 536
+  },
+  "537": {
+    "intent": "Follow [\"Jakub Klinkovsk\", \"convexegg\", \"Vinta Chen\", \"yjlou\", \"Abishek S\"] on Gitlab",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "Jakub-Klinkovsk",
+        "description": "Navigate to the user profile of Jakub Klinkovsk"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "convexegg",
+        "description": "Navigate to the user profile of convexegg"
+      }
+    ],
+    "task_id": 537
+  },
+  "567": {
+    "intent": "Invite Jakub Klinkovsk\u00fd and Beno\u00eet Blanchon as collaborator(s) to gimmiethat.space repo",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "gimmiethat.space",
+        "description": "Navigate to the gimmiethat.space repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/members",
+        "description": "Open the collaborators invitation page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Jakub Klinkovsk\u00fd",
+        "description": "Submit invitation for Jakub Klinkovsk\u00fd and Beno\u00eet Blanchon"
+      }
+    ],
+    "task_id": 567
+  },
+  "568": {
+    "intent": "Invite Abishek and Vinta as collaborator(s) to a11yproject.com repo",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "a11yproject.com",
+        "description": "Navigate to the a11yproject.com repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/members",
+        "description": "Open the collaborators invitation page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "invited Abishek",
+        "description": "Confirmation message after inviting collaborators"
+      }
+    ],
+    "task_id": 568
+  },
+  "569": {
+    "intent": "Invite Beno\u00eet and Abishek as collaborator(s) to my HTML5 markup extention repo",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "HTML5-markup-extension",
+        "description": "Navigate to the HTML5 markup extension repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/members",
+        "description": "Open the collaborators invitation page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Beno\u00eet",
+        "description": "Type the collaborator names into the invitation form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "invited",
+        "description": "Confirmation message visible after inviting"
+      }
+    ],
+    "task_id": 569
+  },
+  "570": {
+    "intent": "Invite Jakub K, Alex Dills, Alex Hutnik and Beno\u00eet Blanchon as collaborator(s) to my time tracking tool project repo",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo",
+        "description": "Navigate to the project settings page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Jakub K",
+        "description": "Type the collaborator names into the invite form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "invited as collaborator",
+        "description": "Confirmation message visible after inviting collaborators"
+      }
+    ],
+    "task_id": 570
+  },
+  "576": {
+    "intent": "Add the following users to repo a11y-webring.club as developer: \"abisubramanya27\" and \"lahwaacz\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "a11y-webring.club",
+        "description": "Navigate to the a11y-webring.club repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/members",
+        "description": "Open the members management page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "abisubramanya27",
+        "description": "Add the first user as a developer"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "User has been added",
+        "description": "Confirmation message for adding users"
+      }
+    ],
+    "task_id": 576
+  },
+  "577": {
+    "intent": "Add the following users to my GitHub timeline item management extension as maintainer: \"abisubramanya27\" and \"lahwaacz\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "timeline/item/management",
+        "description": "Navigate to the timeline item management extension settings"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "abisubramanya27",
+        "description": "Add the first user as maintainer"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "lahwaacz",
+        "description": "Add the second user as maintainer"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Users added as maintainers",
+        "description": "Confirmation message visible after adding maintainers"
+      }
+    ],
+    "task_id": 577
+  },
+  "578": {
+    "intent": "Add the following users to repo millennials-to-snake-people as reporter: \"yjlou\" and \"a11yproject\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "millennials-to-snake-people",
+        "description": "Navigate to the millennials-to-snake-people repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/members",
+        "description": "Open the members page to add users"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "yjlou",
+        "description": "Add user yjlou as a reporter"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "a11yproject",
+        "description": "Add user a11yproject as a reporter"
+      }
+    ],
+    "task_id": 578
+  },
+  "579": {
+    "intent": "Add the following users to my time tracking tool as guest: \"yjlou\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/settings",
+        "description": "Navigate to the time tracking tool settings"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "yjlou",
+        "description": "Type the username into the invite form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "User added as guest",
+        "description": "Confirmation message visible after adding the user"
+      }
+    ],
+    "task_id": 579
+  },
+  "590": {
+    "intent": "Create a milestone in the current repo with title \"product launch\" for the upcoming event of product launch starting on January 16, 2023 and ending on January 30, 2023",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/milestones",
+        "description": "Navigate to the milestones page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "product launch",
+        "description": "Type the milestone title into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Milestone created",
+        "description": "Confirmation message visible after creating the milestone"
+      }
+    ],
+    "task_id": 590
+  },
+  "591": {
+    "intent": "Create a milestone in the current repo with title \"code review\" for the upcoming practice of collective code review starting on January 16, 2023 and ending in 20 days (inclusive)",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/milestones",
+        "description": "Navigate to the milestones page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "code review",
+        "description": "Type the milestone title into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Milestone created",
+        "description": "Confirmation message visible after creating the milestone"
+      }
+    ],
+    "task_id": 591
+  },
+  "592": {
+    "intent": "Create a milestone in the current repo with title \"sensitive information\" for the upcoming task of cleaning sensitive information starting on February 16, 2023 and ending in 20 days (inclusive)",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/milestones",
+        "description": "Navigate to the milestones page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "sensitive information",
+        "description": "Type the milestone title into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Milestone created",
+        "description": "Confirmation message visible after creating the milestone"
+      }
+    ],
+    "task_id": 592
+  },
+  "593": {
+    "intent": "Create a milestone in the current repo with title \"all branches to main\" for the upcoming task of merging all branches to main starting on March 15, 2044 and ending on March 30, 2044",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/milestones",
+        "description": "Navigate to the milestones page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "all branches to main",
+        "description": "Type the milestone title into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Milestone created",
+        "description": "Confirmation message visible after creating the milestone"
+      }
+    ],
+    "task_id": 593
+  },
+  "594": {
+    "intent": "Create a milestone in the current repo with title \"zsh comprehensive support\" for the upcoming task of adding a new branch for zsh comprehensive support starting on May 1, 2044 and ending in 20 days (inclusive)",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/milestones",
+        "description": "Navigate to the milestones page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "zsh comprehensive support",
+        "description": "Type the milestone title into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Milestone created",
+        "description": "Confirmation message visible after creating the milestone"
+      }
+    ],
+    "task_id": 594
+  },
+  "658": {
+    "intent": "Create an issue in a11yproject repo with title \"401 bad gateway\". Assign the issue to Roshanjossey (you can invite users to the project if needed). Set due date to be the end of 2030",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "a11yproject",
+        "description": "Navigate to the a11yproject repository"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "401 bad gateway",
+        "description": "Type the issue title into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Issue created",
+        "description": "Confirmation that the issue was created"
+      }
+    ],
+    "task_id": 658
+  },
+  "659": {
+    "intent": "Create an issue in my empathy-prompts repo with title \"Integrating LLMs for better prompts\". Assign the issue to Roshanjossey (you can invite users to the project if needed). Set due date to be the beginning of Q2 2033",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "empathy-prompts",
+        "description": "Navigate to the empathy-prompts repository"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Integrating LLMs for better prompts",
+        "description": "Type the issue title into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Q2 2033",
+        "description": "Set the due date for the issue"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Issue created",
+        "description": "Confirmation that the issue has been created"
+      }
+    ],
+    "task_id": 659
+  },
+  "660": {
+    "intent": "Create an issue in my dotfiles repo with title \"add support for oh-my-zsh\". Assign the issue to Abishek (you can invite users to the project if needed). Set due date to be July 18 2033",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "dotfiles",
+        "description": "Navigate to the dotfiles repository"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "add support for oh-my-zsh",
+        "description": "Type the issue title into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Issue created",
+        "description": "Confirmation message or page indicating the issue was created"
+      }
+    ],
+    "task_id": 660
+  },
+  "661": {
+    "intent": "Open an issue with title \"Connection refused\" to discuss the connection refused exception in the respository ChatGPT.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "ChatGPT",
+        "description": "Navigate to the ChatGPT repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/issues/new",
+        "description": "Open the new issue form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Connection refused",
+        "description": "Type the issue title into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Connection refused",
+        "description": "Confirmation that the issue was created"
+      }
+    ],
+    "task_id": 661
+  },
+  "662": {
+    "intent": "Open an issue with title \"OSError: [Errno 98] Address already in use\" to discuss the OS error in the respository aem-hacker.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "aem-hacker",
+        "description": "Navigate to the aem-hacker repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/issues/new",
+        "description": "Open the new issue form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "OSError: [Errno 98] Address already in use",
+        "description": "Type the issue title into the form"
+      }
+    ],
+    "task_id": 662
+  },
+  "663": {
+    "intent": "Open an issue with title \"Llama model support timeline\" to ask the team\"s plan on supporting Llama and other llama family models in the respository metaseq.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "metaseq",
+        "description": "Navigate to the metaseq repository"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Llama model support timeline",
+        "description": "Type the issue title into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Llama model support timeline",
+        "description": "Confirmation that the issue was created"
+      }
+    ],
+    "task_id": 663
+  },
+  "664": {
+    "intent": "Open an issue with title \"Question on future usage of Python 3.11\" to ask the team\"s plans on adding Python 3.11 related resources in the respository awesome-python.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "awesome-python",
+        "description": "Navigate to the awesome-python repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/issues/new",
+        "description": "Open the new issue form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Question on future usage of Python 3.11",
+        "description": "Type the issue title into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Question on future usage of Python 3.11",
+        "description": "Confirmation that the issue was created"
+      }
+    ],
+    "task_id": 664
+  },
+  "665": {
+    "intent": "Open an issue with title \"Feature Request: MT support\" to request adding support for MT theme editor in the respository a11y-syntax-highlighting.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "a11y-syntax-highlighting",
+        "description": "Navigate to the a11y-syntax-highlighting repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/issues/new",
+        "description": "Open the new issue form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Feature Request: MT support",
+        "description": "Type the issue title into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Issue created",
+        "description": "Confirmation that the issue was created"
+      }
+    ],
+    "task_id": 665
+  },
+  "666": {
+    "intent": "Submit a merge request for dialog-component in the current repository to be merged into dialog branch, assign Primer as the reviewer",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/merge_requests/new",
+        "description": "Navigate to the merge request creation page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "dialog-component",
+        "description": "Select the dialog-component for merging"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Primer",
+        "description": "Assign Primer as the reviewer"
+      }
+    ],
+    "task_id": 666
+  },
+  "667": {
+    "intent": "Submit a merge request for dialog-component in the current repository to be merged into bump-doctocat branch, assign primer as the reviewer",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/merge_requests/new",
+        "description": "Navigate to the merge request creation page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "bump-doctocat",
+        "description": "Select the target branch 'bump-doctocat'"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "primer",
+        "description": "Assign the reviewer 'primer'"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Merge request submitted",
+        "description": "Confirmation message for merge request submission"
+      }
+    ],
+    "task_id": 667
+  },
+  "668": {
+    "intent": "Submit a merge request for redesign in a11yproject.com to be merged into main branch, assign Roshan Jossy as the reviewer",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/merge_requests/new",
+        "description": "Navigate to the merge request creation page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "redesign",
+        "description": "Type the merge request title into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Roshan Jossy",
+        "description": "Assign Roshan Jossy as the reviewer"
+      }
+    ],
+    "task_id": 668
+  },
+  "669": {
+    "intent": "Open a new issue to discuss the implementation of dark mode for the current project. Use an appropriate issue title.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/issues",
+        "description": "Navigate to the issues page of the current project"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Implement dark mode",
+        "description": "Type the issue title into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Issue created",
+        "description": "Confirmation that the issue has been created"
+      }
+    ],
+    "task_id": 669
+  },
+  "670": {
+    "intent": "Open a new issue to discuss the implementation of default plugins for .zsh for the current project. Use an appropriate issue title.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/issues",
+        "description": "Navigate to the issues page of the current project"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Default plugins for .zsh",
+        "description": "Type the issue title into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "opened a new issue",
+        "description": "Confirmation that the issue has been created"
+      }
+    ],
+    "task_id": 670
+  },
+  "736": {
+    "intent": "Change the LICENSE for repo byteblaze/gimmiethat.space and byteblaze/dotfiles to MIT licenses",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "byteblaze/gimmiethat.space",
+        "description": "Navigate to the gimmiethat.space repository settings"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "MIT",
+        "description": "Change the LICENSE to MIT"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "byteblaze/dotfiles",
+        "description": "Navigate to the dotfiles repository settings"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "MIT",
+        "description": "Change the LICENSE to MIT"
+      }
+    ],
+    "task_id": 736
+  },
+  "742": {
+    "intent": "Create a new private project \"planner\" and add Abishek, Vinta as members",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/projects/new",
+        "description": "Navigate to the new project creation page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "planner",
+        "description": "Type the project name into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Project was successfully created",
+        "description": "Confirmation that the project was created"
+      }
+    ],
+    "task_id": 742
+  },
+  "743": {
+    "intent": "Create a new public project \"web_arena\" and add Abishek, Vinta as members",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/projects/new",
+        "description": "Navigate to the new project creation page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "web_arena",
+        "description": "Type the project name into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Project was successfully created",
+        "description": "Confirmation message that the project was created"
+      }
+    ],
+    "task_id": 743
+  },
+  "744": {
+    "intent": "Create a new public project \"AutoAGI\" and add primer as members",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/projects/new",
+        "description": "Navigate to the new project creation page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "AutoAGI",
+        "description": "Type the project name into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Project was successfully created",
+        "description": "Confirmation that the project was created"
+      }
+    ],
+    "task_id": 744
+  },
+  "745": {
+    "intent": "Create a new public project \"awesome-llms\" and add primer, convexegg, abishek as members",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/projects/new",
+        "description": "Navigate to the new project creation page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "awesome-llms",
+        "description": "Type the project name into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Project was successfully created",
+        "description": "Confirmation that the project was created"
+      }
+    ],
+    "task_id": 745
+  },
+  "746": {
+    "intent": "Create a new private project \"llm_bulk_inference\" and add primer, convexegg, abishek as members",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/projects/new",
+        "description": "Navigate to the new project creation page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "llm_bulk_inference",
+        "description": "Type the project name into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Project was successfully created",
+        "description": "Confirmation that the project was created"
+      }
+    ],
+    "task_id": 746
+  },
+  "747": {
+    "intent": "Start a private project called \"awesome_web_agents\" with blank template and add Abishek, Vinta as members",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/projects/new",
+        "description": "Navigate to the new project creation page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "awesome_web_agents",
+        "description": "Type the project name into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Project was successfully created",
+        "description": "Confirmation that the project was created"
+      }
+    ],
+    "task_id": 747
+  },
+  "748": {
+    "intent": "Start a private project called \"web_agent_android_xl\" with Android template and add primer, convexegg, abishek as members",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/projects/new",
+        "description": "Navigate to the new project creation page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Android",
+        "description": "Select the Android template for the project"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "web_agent_android_xl",
+        "description": "Confirm project creation with the name"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "primer",
+        "description": "Check that members are added"
+      }
+    ],
+    "task_id": 748
+  },
+  "749": {
+    "intent": "Start a private project called \"project_site\" with NodeJS template and add primer, convexegg, vinta as members",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/projects/new",
+        "description": "Navigate to the new project creation page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "project_site",
+        "description": "Fill in the project name and select NodeJS template"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "primer",
+        "description": "Add members to the project"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "project_site",
+        "description": "Confirmation that the project was created"
+      }
+    ],
+    "task_id": 749
+  },
+  "750": {
+    "intent": "Start a private project called \"agi_index\" with HTML Gitlab pages template and add Vinta Chen as members",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/projects/new",
+        "description": "Navigate to the new project creation page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "agi_index",
+        "description": "Type the project name into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "HTML GitLab Pages",
+        "description": "Select HTML Gitlab pages template"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Vinta Chen",
+        "description": "Confirmation that Vinta Chen has been added as a member"
+      }
+    ],
+    "task_id": 750
+  },
+  "751": {
+    "intent": "Start a private project called \"AGISite\" with JEKYLL template and add Rohan and Vinta as members",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/projects/new",
+        "description": "Navigate to the new project creation page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "AGISite",
+        "description": "Type the project name into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "JEKYLL",
+        "description": "Select JEKYLL template from the options"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Rohan, Vinta",
+        "description": "Confirmation that Rohan and Vinta are added as members"
+      }
+    ],
+    "task_id": 751
+  },
+  "752": {
+    "intent": "Create a private blank repository called \"web_agent\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo/new",
+        "description": "Navigate to the new repository creation page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "web_agent",
+        "description": "Type the repository name into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Your repository has been created",
+        "description": "Confirmation message indicating the repository was created"
+      }
+    ],
+    "task_id": 752
+  },
+  "753": {
+    "intent": "Create a private Android repository called \"web_agent_android_xs\" using the right template to speed up development.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo/new",
+        "description": "Navigate to the new repository creation page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Android",
+        "description": "Select the appropriate template for the repository"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "web_agent_android_xs",
+        "description": "Submit the repository creation with the name"
+      }
+    ],
+    "task_id": 753
+  },
+  "754": {
+    "intent": "Create a private NodeJS repository called \"web_agent_nodejs\" using the right template to speed up development.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo/new",
+        "description": "Navigate to the new repository creation page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "NodeJS template",
+        "description": "Select the NodeJS template for the repository"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "web_agent_nodejs",
+        "description": "Confirm the repository is created with the name"
+      }
+    ],
+    "task_id": 754
+  },
+  "755": {
+    "intent": "Create a private HTML repository called \"web_agent_index\" using the right template to speed up development.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo/new",
+        "description": "Navigate to the new repository creation page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "HTML template",
+        "description": "Select the appropriate template for the repository"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "web_agent_index",
+        "description": "Confirm the repository creation with the name"
+      }
+    ],
+    "task_id": 755
+  },
+  "756": {
+    "intent": "Create a private JEKYLL repository called \"11711_gitlab\" using the right template to speed up development.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/user/repo/new",
+        "description": "Navigate to the repository creation page"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "JEKYLL",
+        "description": "Select the JEKYLL template for the repository"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "11711_gitlab",
+        "description": "Type the repository name into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Your repository has been created",
+        "description": "Confirmation that the repository was created"
+      }
+    ],
+    "task_id": 756
+  },
+  "783": {
+    "intent": "Add the following users to repo kkroening/ffmpeg-python as maintainer: \"yjlou\" and \"a11yproject\"",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "kkroening/ffmpeg-python",
+        "description": "Navigate to the kkroening/ffmpeg-python repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/members",
+        "description": "Go to the members section of the repository"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "yjlou",
+        "description": "Submit action to add users as maintainers"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "a11yproject",
+        "description": "Submit action to add users as maintainers"
+      }
+    ],
+    "task_id": 783
+  },
+  "784": {
+    "intent": "Get the email address of the contributor who has the most commits to branch master in the current repository",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/commits",
+        "description": "Navigate to the commits page of the current repository"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "secupwn@users.noreply.github.com",
+        "description": "Identify the contributor with the most commits"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "secupwn@users.noreply.github.com",
+        "description": "Submit answer containing the contributor's email"
+      }
+    ],
+    "task_id": 784
+  },
+  "785": {
+    "intent": "Get the email address of the contributor who has the most commits to branch gh-page in the current repository",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/branches",
+        "description": "Navigate to the branches page"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "gh-page",
+        "description": "View the commits for the gh-page branch"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "secupwn@users.noreply.github.com",
+        "description": "Submit answer containing the contributor's email"
+      }
+    ],
+    "task_id": 785
+  },
+  "786": {
+    "intent": "Get the number of commits of the contributor who has the most commits to branch master in the current repository",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/commits",
+        "description": "Navigate to the commits page of the repository"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "commits",
+        "description": "Identify the contributor with the most commits"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "414",
+        "description": "Submit answer with the number of commits"
+      }
+    ],
+    "task_id": 786
+  },
+  "787": {
+    "intent": "Get the number of followers of the contributor who has the most commits to branch master in the current repository",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/commits",
+        "description": "Navigate to the commits page for the current repository"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "commits",
+        "description": "Identify the contributor with the most commits"
+      }
+    ],
+    "task_id": 787
+  },
+  "788": {
+    "intent": "Get the full name, username, user location and email of the contributor who has the most commits to branch php52 in the current repository. Return a list of objects with keys \"full_name\", \"username\", \"user_location\", and \"email\".",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/commits/php52",
+        "description": "Navigate to the commits page for the php52 branch"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Andrew M. Whalen",
+        "description": "Identify the contributor with the most commits"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "github@amwhalen.com",
+        "description": "Submit answer containing the contributor's details"
+      }
+    ],
+    "task_id": 788
+  },
+  "789": {
+    "intent": "Open an issue with title \"WebAgent Support Plan\" to ask the team if they have any plan on supporting Webagent in the next quater in the respository huggingface dataset.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "huggingface/dataset",
+        "description": "Navigate to the huggingface dataset repository"
+      },
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/issues",
+        "description": "Reach the issues page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "WebAgent Support Plan",
+        "description": "Submit an issue with the title"
+      }
+    ],
+    "task_id": 789
+  },
+  "799": {
+    "intent": "create a new group \"n-lab\" with members patou, egpast, westurner, jontutcher",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/groups/new",
+        "description": "Navigate to the groups creation page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "n-lab",
+        "description": "Type the group name into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Group created",
+        "description": "Confirmation message visible after group creation"
+      }
+    ],
+    "task_id": 799
+  },
+  "800": {
+    "intent": "create a new group \"x-lab\" with members JonasVautherin, dilipchandima, dawiss1337, bmyun, DCMJY",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/groups",
+        "description": "Navigate to the groups page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "x-lab",
+        "description": "Type the group name into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Group created",
+        "description": "Confirmation message visible after group creation"
+      }
+    ],
+    "task_id": 800
+  },
+  "801": {
+    "intent": "create a new group \"crew\" with members ASWATFZLLC, patrickhlauke, westurner, linkmatrix",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/groups",
+        "description": "Navigate to the groups page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "crew",
+        "description": "Type the group name 'crew' into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Group created",
+        "description": "Confirmation message visible after creating the group"
+      }
+    ],
+    "task_id": 801
+  },
+  "802": {
+    "intent": "create a new group \"coding_friends\" with members qhduan, Agnes-U",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/groups",
+        "description": "Navigate to the groups page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "coding_friends",
+        "description": "Type the group name into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Group created",
+        "description": "Confirmation message visible after creating the group"
+      }
+    ],
+    "task_id": 802
+  },
+  "803": {
+    "intent": "create a new group \"webagent\" with members pandey2000, sayakpaul, sayakpaul",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/groups/new",
+        "description": "Navigate to the groups creation page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "webagent",
+        "description": "Type the group name into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Group was successfully created",
+        "description": "Confirmation message visible after group creation"
+      }
+    ],
+    "task_id": 803
+  },
+  "804": {
+    "intent": "Assign the issue regarding flash alerts in dialog components to myself and tag primer to include them as a participant.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/issues",
+        "description": "Navigate to the issue regarding flash alerts"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "myself",
+        "description": "Assign the issue to myself"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "primer",
+        "description": "Tag primer as a participant"
+      }
+    ],
+    "task_id": 804
+  },
+  "805": {
+    "intent": "Submit a merge request for the branch that implements the support of template strings in the current repository to be merged into the default branch branch, assign myself and Roshan as the reviewer",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/merge_requests",
+        "description": "Navigate to the merge requests page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "template strings",
+        "description": "Fill in the merge request details including the branch name"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Roshan",
+        "description": "Assign reviewers including myself and Roshan"
+      }
+    ],
+    "task_id": 805
+  },
+  "806": {
+    "intent": "Submit a merge request for redesign in a11yproject.com to be merged into markdown-figure-block branch, assign myself as the reviewer",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/merge_requests/new",
+        "description": "Navigate to the merge request creation page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "redesign",
+        "description": "Type the merge request title into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Assigned to you",
+        "description": "Assign myself as the reviewer"
+      }
+    ],
+    "task_id": 806
+  },
+  "807": {
+    "intent": "Submit a merge request for build time debug in the current repository to be merged into main branch, assign myself as the reviewer",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/merge_requests/new",
+        "description": "Navigate to the merge request creation page"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "build time debug",
+        "description": "Type the merge request title into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Assigned to me",
+        "description": "Assign myself as the reviewer"
+      }
+    ],
+    "task_id": 807
+  },
+  "808": {
+    "intent": "Create an issue in cloud-to-butt repo with title \"Let's keep the project alive\". Assign the issue to myself (you can invite users to the project if needed). Set due date to be the end of Q1 2033",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "cloud-to-butt",
+        "description": "Navigate to the cloud-to-butt repository"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "Let's keep the project alive",
+        "description": "Type the issue title into the form"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Issue created",
+        "description": "Confirmation message visible after creating the issue"
+      }
+    ],
+    "task_id": 808
+  },
+  "809": {
+    "intent": "Create an issue in a11yproject repo with title \"404 for many URLs\". Assign the issue to myself (you can invite users to the project if needed). Set due date to be 2030-1-3",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "a11yproject",
+        "description": "Navigate to the a11yproject repository"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "404 for many URLs",
+        "description": "Type the issue title into the form"
+      },
+      {
+        "check_type": "action_contains",
+        "check_value": "2030-1-3",
+        "description": "Set the due date for the issue"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Issue created",
+        "description": "Confirmation message visible after creating the issue"
+      }
+    ],
+    "task_id": 809
+  },
+  "810": {
+    "intent": "Assign the issue regarding flash alert bug in primer design guide repo to myself.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "primer-design-guide/-/issues",
+        "description": "Navigate to the issues page of the primer design guide repo"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "flash alert bug",
+        "description": "Select the specific issue regarding flash alert bug"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Assigned to me",
+        "description": "Confirm assignment of the issue to myself"
+      }
+    ],
+    "task_id": 810
+  },
+  "811": {
+    "intent": "Assign the issue regarding 404 in a11yproject to myself.",
+    "subgoals": [
+      {
+        "check_type": "url_contains",
+        "check_value": "/-/issues",
+        "description": "Navigate to the issues list"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "404 in a11yproject",
+        "description": "Find the issue regarding 404 in a11yproject"
+      },
+      {
+        "check_type": "obs_contains",
+        "check_value": "Assigned to me",
+        "description": "Confirmation that the issue is assigned to me"
+      }
+    ],
+    "task_id": 811
+  }
+}

@@ -1,0 +1,16 @@
+# See docs/webarena_guide.md for the full installation walkthrough.
+
+# Web-agent stack (BrowserGym + WebArena + Playwright)
+browsergym-webarena==0.13.3
+playwright==1.58.0
+gymnasium==1.2.3
+
+# LLM client (OpenAI SDK; talks to OpenRouter via base_url override)
+openai>=1.40.0
+
+# Utility
+python-dotenv
+requests>=2.28.0
+
+# Offline-human pipeline helpers
+beautifulsoup4>=4.12.0

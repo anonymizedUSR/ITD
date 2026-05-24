@@ -1,0 +1,5 @@
+format,n_tasks,n_success,success_rate
+examples,109,27,0.2477
+rules,109,32,0.2936
+reflections,109,28,0.2569
+all,109,31,0.2844

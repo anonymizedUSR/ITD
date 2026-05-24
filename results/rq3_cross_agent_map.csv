@@ -1,0 +1,5 @@
+reuse_format,human_successes,human_tasks,human_sr_pct,agent_successes,agent_tasks,agent_sr_pct,delta_pct
+Examples,27,109,24.8,27,111,24.3,-0.4
+Rules,32,109,29.4,29,111,26.1,-3.2
+Reflections,28,109,25.7,28,111,25.2,-0.5
+Combined,31,109,28.4,31,111,27.9,-0.5
